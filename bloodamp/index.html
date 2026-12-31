@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en" data-project="bloodamp">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloodamp: a player for music and films, written in Blood</title>
+<meta name="description" content="A free player for music and films on macOS, Linux and Windows. The decoders, the window and the letters in it are written in Blood.">
+<link rel="canonical" href="https://slopmaxxing.pro/bloodamp/">
+<meta property="og:title" content="Bloodamp">
+<meta property="og:description" content="A player for music and films, written in Blood. For macOS, Linux and Windows.">
+<meta property="og:url" content="https://slopmaxxing.pro/bloodamp/">
+<meta property="og:image" content="https://slopmaxxing.pro/bloodamp/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/bloodamp.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <nav class="corner" aria-label="Site"><a class="home" href="../">slopmaxxing</a><a href="https://github.com/sithtoast/bloodamp/blob/main/CHANGELOG.md">changelog</a><a href="https://github.com/sithtoast/bloodamp">github</a></nav>
+
+  <div class="hero">
+    <h1 class="wordmark"><svg viewBox="0 0 52 50" fill="currentColor" aria-hidden="true"><rect y="21" width="10" height="29"/><rect x="14" width="10" height="50"/><rect x="28" y="10" width="10" height="40"/><rect x="42" y="31" width="10" height="19"/></svg><span>Bloodamp</span></h1>
+    <p class="lede">a player for <a class="stamp" href="#listen">music</a> and <a class="stamp" href="#films">films</a>, written in <a href="https://blood-lang.org">Blood</a>.<br>it brings its own <a class="stamp" href="#plays">decoders</a>, opens its own window and draws its own letters.</p>
+    <p class="status"><strong>0.5.0</strong>, 30 December 2026. free software, under the GPL.</p>
+
+    <div class="get" id="download">
+      <div class="tabs" role="tablist" aria-label="Download for">
+        <button role="tab" id="t-mac" aria-controls="p-mac" aria-selected="true">macOS</button>
+        <button role="tab" id="t-linux" aria-controls="p-linux">Linux</button>
+        <button role="tab" id="t-win" aria-controls="p-win">Windows</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p-mac" aria-labelledby="t-mac">
+        <a class="grab" href="https://github.com/sithtoast/bloodamp/releases/download/v0.5.0/bloodamp-0.5.0-macos-arm64.zip"><b>Download for macOS</b><span>zip, 3.3 MB</span></a>
+        <p class="needs">needs Apple silicon and macOS 15 or later. signed, and notarized by Apple. unzip it and open Bloodamp.app.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-linux" aria-labelledby="t-linux">
+        <a class="grab" href="https://github.com/sithtoast/bloodamp/releases/download/v0.5.0/bloodamp-0.5.0-linux-x86_64.tar.gz"><b>Download for Linux</b><span>tar.gz, 3.5 MB</span></a>
+        <p class="needs">needs a 64-bit Intel or AMD processor with AVX2, PulseAudio or PipeWire, and X11 or Xwayland for the window. unpack it and run <span style="color:var(--text)">./bloodamp --window</span></p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-win" aria-labelledby="t-win">
+        <a class="grab" href="https://github.com/sithtoast/bloodamp/releases/download/v0.5.0/bloodamp-0.5.0-windows-x86_64.zip"><b>Download for Windows</b><span>zip, 7.1 MB</span></a>
+        <p class="needs">needs 64-bit Windows 10 (version 1703) or later and a processor with AVX2. it isn't signed, so Windows may warn you the first time. unzip the whole folder and open bloodamp.exe.</p>
+      </div>
+      <p class="also"><a class="out" href="https://github.com/sithtoast/bloodamp/releases">all releases</a><a class="out" href="https://github.com/sithtoast/bloodamp">source code</a></p>
+    </div>
+  </div>
+
+  <section class="band" id="listen" aria-labelledby="h-listen">
+    <header><h2 id="h-listen">Music</h2><div><p>a spectrum, a list and two sliders. drop files or whole folders on it. songs at the same sample rate follow each other without a gap.</p></div></header>
+    <div class="listen">
+      <div>
+        <dl class="keys">
+          <dt><kbd>space</kbd></dt><dd>pause</dd>
+          <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>back or forward 5 seconds</dd>
+          <dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>louder, softer</dd>
+          <dt><kbd>n</kbd> <kbd>b</kbd></dt><dd>next, previous</dd>
+          <dt><kbd>0</kbd></dt><dd>start of the song</dd>
+          <dt><kbd>o</kbd></dt><dd>browse files*</dd>
+          <dt><kbd>u</kbd></dt><dd>open a web address*</dd>
+          <dt><kbd>p</kbd></dt><dd>save the list as a playlist*</dd>
+        </dl>
+        <p class="note">*only in the real one. the others work here once you've clicked the player. on Linux and macOS it plays in the terminal too, with <span class="soft">bloodamp FILE</span>.</p>
+      </div>
+      <div>
+        <div class="amp" id="amp" role="group" aria-label="Demo player" tabindex="0">
+          <p class="bar" id="amp-bar">Bloodamp</p>
+          <div class="in">
+            <h3 id="amp-title">The Transfusions – Type O Positive</h3>
+            <p class="kind">AAC, 44.1 kHz, stereo</p>
+            <canvas id="amp-bars" aria-hidden="true"></canvas>
+            <div class="seek"><span id="amp-at">0:00</span><input id="amp-seek" type="range" min="0" max="1000" value="0" aria-label="Position"><span id="amp-long">0:32</span></div>
+            <div class="ctl">
+              <span id="amp-n">1 of 4</span>
+              <div>
+                <button id="amp-prev" aria-label="Previous"><svg viewBox="0 0 20 20"><path d="M3 4h2v12H3zM17 4v12L6 10z"/></svg></button>
+                <button id="amp-play" class="play" aria-label="Play"><svg viewBox="0 0 20 20"><path d="M6 3.5v13L17 10z"/></svg></button>
+                <button id="amp-next" aria-label="Next"><svg viewBox="0 0 20 20"><path d="M15 4h2v12h-2zM3 4v12l11-6z"/></svg></button>
+              </div>
+              <label><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3.5L11 3.5v13l-4.5-4H3z"/></svg><input id="amp-vol" type="range" min="0" max="100" value="60" aria-label="Volume"></label>
+            </div>
+          </div>
+          <ul id="amp-list"></ul>
+        </div>
+        <p class="note">a copy of Bloodamp's window, in JavaScript. the tunes were made for this page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="films" aria-labelledby="h-films">
+    <header><h2 id="h-films">Films</h2><div><p><span class="stamp">1.9 ms</span> a picture, with 33.3 ms to do it: an H.265 film at 1080p, decoded by a Mac's video chip.</p><p>that's Bloodamp's own count, in the corner of the picture. press <kbd>t</kbd> in a film to see it.</p></div></header>
+    <figure class="shot"><img src="media/film.jpg" width="1920" height="1122" loading="lazy" alt="Bloodamp on a Mac playing a red fractal zoom full window. A panel lists the file, picture size, decoder, 1.9 milliseconds a picture and no skipped pictures."></figure>
+  </section>
+
+  <section class="band" id="plays" aria-labelledby="h-plays">
+    <header><h2 id="h-plays">What it plays</h2><div><p>a file is recognized by what's in it, whatever its name.</p></div></header>
+    <div>
+      <div class="tabs" role="tablist" aria-label="What it plays">
+        <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">Music</button>
+        <button role="tab" id="t-pics" aria-controls="p-pics">Pictures</button>
+        <button role="tab" id="t-sound" aria-controls="p-sound">Film sound</button>
+        <button role="tab" id="t-web" aria-controls="p-web">Web</button>
+      </div>
+      <ul class="kinds" role="tabpanel" id="p-music" aria-labelledby="t-music"><li>FLAC</li><li>WAV</li><li>MP3</li><li>MP2</li><li>Opus</li><li>Vorbis</li><li>AAC</li><li>HE-AAC</li><li>ALAC</li><li>MOD</li><li>S3M</li><li>XM</li><li>IT</li><li>M3U<small>and other playlists</small></li></ul>
+      <ul class="kinds" role="tabpanel" id="p-pics" aria-labelledby="t-pics"><li>H.264</li><li>H.265</li><li>AV1</li><li>VP9</li><li>VP8</li><li>MPEG-4<small>Xvid, DivX</small></li><li>VC-1</li><li>HDR10 and HLG<small>shown on common screens</small></li><li>MP4</li><li>MOV</li><li>MKV</li><li>WebM</li><li>SRT<small>subtitles</small></li></ul>
+      <ul class="kinds" role="tabpanel" id="p-sound" aria-labelledby="t-sound"><li>AC-3</li><li>E-AC-3</li><li>DTS</li><li>DTS-HD MA</li><li>TrueHD</li><li>MLP</li><li>AAC</li><li>FLAC</li><li>Opus</li><li>Vorbis</li><li>MP3</li><li>up to 7.1 channels</li></ul>
+      <ul class="kinds" role="tabpanel" id="p-web" aria-labelledby="t-web"><li>files by their address</li><li>radio stations<small>and back to what was just on</small></li><li>HLS<small>the sound of it</small></li></ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-chip">
+    <header><h2 id="h-chip">The video chip</h2><div><p>most computers have a chip that decodes films. Bloodamp uses it where it can. if the chip fails, the processor goes on from the same picture.</p></div></header>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="h-chip"><table>
+      <thead><tr><th scope="col">system</th><th scope="col">H.264</th><th scope="col">H.265</th><th scope="col">VP9</th><th scope="col">AV1</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">macOS</th><td><b>yes</b>, unless interlaced</td><td><b>yes</b></td><td class="no">no</td><td><b>yes</b>, from the M3 on</td></tr>
+        <tr><th scope="row">Linux, NVIDIA</th><td><b>yes</b></td><td><b>yes</b></td><td><b>yes</b></td><td><b>yes</b></td></tr>
+        <tr><th scope="row">Linux, AMD or Intel</th><td><b>yes</b>, unless interlaced</td><td><b>yes</b></td><td><b>yes</b></td><td><b>yes</b></td></tr>
+        <tr><th scope="row">Windows</th><td class="no">not yet</td><td class="no">not yet</td><td class="no">not yet</td><td class="no">not yet</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">older chips know fewer kinds. NVIDIA's was only tried with a stand-in for its driver so far.</p>
+  </section>
+
+  <section class="band" aria-labelledby="h-parts">
+    <header><h2 id="h-parts">What it's made of</h2><div><p>about 22,000 lines of Blood with the tests, and no C code of its own. most of the work is in three packages that anyone can use.</p></div></header>
+    <div class="parts">
+      <div><h3><a class="out" href="https://github.com/sithtoast/angiogram">Angiogram</a></h3><p>decodes the pictures. it began as the decoders in here. on Linux it has a little C, to pass calls on to the video chip's driver.</p></div>
+      <div><h3><a class="out" href="https://github.com/sithtoast/korotkoff">Korotkoff</a></h3><p>decodes the sound. DTS and TrueHD are in <a href="https://github.com/sithtoast/korotkoff-lgpl">a package beside it</a>, for the sake of their licence.</p></div>
+      <div><h3><a class="out" href="https://github.com/sithtoast/ferritin">Ferritin</a></h3><p>has the graphics chip draw the window, through Metal on a Mac and Vulkan elsewhere.</p></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-not">
+    <header><h2 id="h-not">Not yet</h2><div><p>it's young. the <a class="out" href="https://github.com/sithtoast/bloodamp#what-it-doesnt-do-yet">full list</a> is longer.</p></div></header>
+    <ul class="nope">
+      <li>decoding with the video chip on Windows</li>
+      <li>an equalizer</li>
+      <li>AVI and WMV files</li>
+      <li>the pictures in HLS streams, and DASH</li>
+      <li>subtitles that are pictures, as on Blu-rays and DVDs</li>
+      <li>subtitles in Arabic, Hebrew, Hindi or Thai</li>
+      <li>web encryption that outside experts have checked. don't rely on it for anything secret.</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot"><a href="../">slopmaxxing</a> · <a href="https://github.com/sithtoast/bloodamp">github</a> · <a href="https://github.com/sithtoast/bloodamp/issues">report a problem</a> · <a href="https://github.com/sithtoast/bloodamp/blob/main/LICENSE">GPL-3.0</a></footer>
+<script src="../js/tabs.js"></script>
+<script src="../js/amp.js"></script>
+</body>
+</html>

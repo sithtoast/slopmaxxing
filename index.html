@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slopmaxxing: things sithtoast makes for fun</title>
+<meta name="description" content="Fun projects by sithtoast: media players, a Doom engine and other things, mostly written in Blood.">
+<link rel="canonical" href="https://slopmaxxing.pro/">
+<meta property="og:title" content="slopmaxxing">
+<meta property="og:description" content="Fun projects by sithtoast, mostly written in Blood.">
+<meta property="og:url" content="https://slopmaxxing.pro/">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Climate+Crisis:YEAR@1979..2050&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <nav class="corner" aria-label="Elsewhere"><a href="https://github.com/sithtoast">github</a></nav>
+  <div class="hero">
+    <h1 class="wordmark" id="wordmark">slopmaxxing</h1>
+    <div class="dial"><label for="slop">slop</label><input id="slop" type="range" min="1979" max="2050" value="2008"><output for="slop" id="slop-out">41%</output></div>
+    <p class="lede">things <a href="https://github.com/sithtoast">sithtoast</a> makes <span class="stamp">for fun</span>. lately that means writing them in <a class="stamp" href="https://blood-lang.org">Blood</a>, a language that's still in early pre-alpha.</p>
+  </div>
+
+  <section class="band" aria-labelledby="h-new">
+    <header><h2 id="h-new">On the slab</h2><div><p>the one with a page of its own so far.</p></div></header>
+    <div class="feature">
+      <div>
+        <h3><a class="name" href="bloodamp/"><span>Bloodamp</span></a></h3>
+        <p>a player for music and films. it brings its own decoders, its own window and its own letters. for macOS, Linux and Windows.</p>
+        <a class="go" href="bloodamp/">see Bloodamp</a>
+      </div>
+      <a href="bloodamp/" tabindex="-1" aria-hidden="true"><img src="bloodamp/media/film.jpg" width="1920" height="1122" alt=""></a>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-more">
+    <header><h2 id="h-more">Also bleeding</h2><div><p>more Blood projects. these go straight to GitHub.</p></div></header>
+    <!-- When a project gets its own page, point its link there. -->
+    <ul class="more">
+      <li><a href="https://github.com/sithtoast/blibbed"><b>blibbed</b><span>a Doom engine. plays Doom, Doom II, Final Doom and Heretic from your own copy.</span><i>game</i></a></li>
+      <li><a href="https://github.com/sithtoast/heparin"><b>heparin</b><span>live TV and recordings from your provider's playlist, and channels made of your own films.</span><i>server</i></a></li>
+      <li><a href="https://github.com/sithtoast/palscape-blood"><b>palscape-blood</b><span>Palscape clients: one for the terminal, and native windows on Linux and Windows.</span><i>chat</i></a></li>
+      <li><a href="https://github.com/sithtoast/angiogram"><b>angiogram</b><span>decodes, deinterlaces and encodes video.</span><i>library</i></a></li>
+      <li><a href="https://github.com/sithtoast/korotkoff"><b>korotkoff</b><span>decodes AAC, AC-3, FLAC, MP3, Opus, Vorbis and more.</span><i>library</i></a></li>
+      <li><a href="https://github.com/sithtoast/cannula"><b>cannula</b><span>opens MKV, WebM, MP4 and MOV files and takes out their packets.</span><i>library</i></a></li>
+      <li><a href="https://github.com/sithtoast/ferritin"><b>ferritin</b><span>draws with the graphics chip, with no C or Objective-C.</span><i>library</i></a></li>
+    </ul>
+  </section>
+</main>
+<footer class="foot"><a href="https://github.com/sithtoast">github</a> · <a href="bloodamp/">bloodamp</a></footer>
+<script>
+  // The slop dial: how far the wordmark has melted.
+  const mark = document.getElementById('wordmark'), dial = document.getElementById('slop'), out = document.getElementById('slop-out')
+  const show = y => {
+    mark.style.setProperty('--year', y)
+    out.value = y >= 2050 ? 'maxxed' : Math.round((y - 1979) / 71 * 100) + '%'
+  }
+  dial.addEventListener('input', () => { cancelAnimationFrame(melting); show(+dial.value) })
+  let melting = 0
+  const REST = 29 // years of melting it settles at; 71 is all of it
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    dial.value = 1979; show(1979)
+    document.fonts.load('40px "Climate Crisis"').finally(() => {
+      let from
+      const step = t => {
+        from ??= t
+        const p = Math.min((t - from) / 1800, 1), y = 1979 + REST * p * p * (3 - 2 * p)
+        dial.value = y; show(y)
+        if (p < 1) melting = requestAnimationFrame(step)
+      }
+      melting = requestAnimationFrame(step)
+    })
+  }
+</script>
+</body>
+</html>

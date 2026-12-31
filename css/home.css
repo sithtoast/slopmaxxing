@@ -1,0 +1,30 @@
+.wordmark {
+  --year: 2008;
+  font: 400 min(8.1vw, 6.5rem)/1 "Climate Crisis", Impact, sans-serif;
+  font-variation-settings: "YEAR" var(--year);
+  color: var(--ink); text-transform: uppercase; white-space: nowrap;
+}
+.dial { display: flex; align-items: center; gap: 1.1em; margin-top: 1.5em; color: var(--faint); }
+.dial input { appearance: none; -webkit-appearance: none; width: min(260px, 45vw); height: 32px; margin: 0; background: linear-gradient(var(--rule), var(--rule)) center/100% 1px no-repeat; cursor: ew-resize; }
+.dial input::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 24px; background: var(--ink); border: 0; border-radius: 0; }
+.dial input::-moz-range-thumb { width: 14px; height: 24px; background: var(--ink); border: 0; border-radius: 0; }
+
+.feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(24px, 4vw, 56px); align-items: center; --ink: #d92638; --ink-text: #f4596a; }
+.feature .name { display: flex; align-items: flex-end; gap: .16em; font: 400 clamp(3rem, 6vw, 5rem)/.95 "Anton", Impact, sans-serif; color: var(--ink); text-transform: uppercase; }
+.feature .name span { filter: url(#ink); }
+.feature .name:hover { color: var(--text); }
+.feature p { margin-top: 1.3em; color: var(--soft); max-width: 44ch; }
+.feature .go { display: inline-block; margin-top: 1.1em; padding: 6px 0; }
+.feature img { width: 100%; border-radius: 8px; }
+
+.more { border-top: 1px solid #2b2825; }
+.more a { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr) auto; column-gap: 24px; padding: .95em 0; border-bottom: 1px solid #2b2825; color: var(--soft); }
+.more b { font-weight: 500; color: var(--text); }
+.more i { font-style: normal; color: var(--faint); }
+.more a:hover b { color: var(--ink-text); }
+.more a:hover, .more a:hover i { color: var(--text); }
+@media (max-width: 760px) {
+  .feature { grid-template-columns: minmax(0, 1fr); }
+  .more a { grid-template-columns: minmax(0, 1fr) auto; }
+  .more span { grid-column: 1 / -1; grid-row: 2; }
+}
