@@ -1,0 +1,52 @@
+.altar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 40px clamp(32px, 6vw, 96px); align-items: center; }
+/* sizes that are a multiple of 24 keep these letters sharp */
+h1, .one h2 { font-family: "Jacquard 24", "Old English Text MT", serif; font-weight: 400; letter-spacing: 0; text-transform: none; }
+h1 { font-size: 168px; line-height: .78; color: #f6dcd6; max-width: 4.2em; }
+.sign { display: block; width: 100%; height: auto; max-height: 78vh; overflow: visible; }
+.sign a { transition: opacity .15s; }
+.sign g:has(a:is(:hover, :focus-visible)) a:not(:hover, :focus-visible) { opacity: .45; }
+.sign a:focus-visible { outline: none; }
+.sign a:focus-visible .side { stroke: #ffe694; }
+.halo { animation: float 5s ease-in-out infinite alternate; }
+@keyframes float { from { transform: translateY(-5px); } to { transform: translateY(7px); } }
+
+.one h2 { display: flex; align-items: center; gap: .22em; font-size: 72px; line-height: 1; color: #f6dcd6; }
+.one h2 svg { flex: none; width: 48px; height: 48px; padding: 8px; background: #f3d3cd; }
+.band > header { grid-template-columns: minmax(0, 23rem) minmax(0, 1fr); align-items: start; }
+.one .status a { white-space: nowrap; margin-right: 1.2em; }
+.pair { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 40px clamp(32px, 5vw, 72px); align-items: start; }
+.pair .words > * + * { margin-top: 1.8em; }
+.look { margin-top: 1.4em; }
+.look video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: #000; }
+.look figcaption { margin-top: 1em; color: var(--soft); }
+pre { margin: 0; padding: 1.15em 1.4em; background: var(--lift); font: inherit; overflow-x: auto; line-height: 1.8; }
+pre i { font-style: normal; color: var(--faint); }
+.does { color: var(--soft); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .7em 1.6em; }
+.does dt { color: var(--text); }
+.chips { margin-top: 2.8em; }
+
+/* the torn picture, and the mended one over it */
+.comb { --at: 50%; position: relative; touch-action: pan-y; }
+.comb img { width: 100%; image-rendering: pixelated; }
+.comb .over { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.comb::after { content: ""; position: absolute; inset: 0 auto 0 var(--at); width: 2px; margin-left: -1px; background: #ffe694; pointer-events: none; }
+.comb input { appearance: none; -webkit-appearance: none; position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: none; cursor: ew-resize; }
+.comb input::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 48px; background: #ffe694; border: 0; }
+.comb input::-moz-range-thumb { width: 14px; height: 48px; background: #ffe694; border: 0; border-radius: 0; }
+
+/* the listening test */
+.ears { background: var(--lift); padding: clamp(18px, 2.4vw, 30px); }
+.ears > * + * { margin-top: 1.2em; }
+.ears .row { display: flex; flex-wrap: wrap; align-items: center; gap: .6em 1.2em; }
+.ears canvas { display: block; width: 100%; height: 130px; }
+.press { min-height: 42px; padding: .3em 1.1em; background: #2b2825; }
+.press:hover { background: var(--ink); color: var(--on-ink); }
+.said { min-height: 3.4em; color: var(--ink-text); }
+
+@media (max-width: 1080px) { h1 { font-size: 120px; } }
+@media (max-width: 900px) {
+  .altar, .pair { grid-template-columns: minmax(0, 1fr); }
+  .sign { order: -1; max-width: 300px; margin-inline: auto; }
+}
+@media (max-width: 760px) { .band > header { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { h1 { font-size: 96px; } .one h2 { font-size: 48px; } .one h2 svg { width: 40px; height: 40px; } }

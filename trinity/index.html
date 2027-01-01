@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-project="trinity">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The holy trinity: Ferritin, Angiogram and Korotkoff, for Blood</title>
+<meta name="description" content="Three packages for the Blood programming language. Ferritin draws with the graphics chip, Angiogram does video, and Korotkoff does sound.">
+<link rel="canonical" href="https://slopmaxxing.pro/trinity/">
+<meta property="og:title" content="The holy trinity">
+<meta property="og:description" content="Ferritin draws, Angiogram does video, and Korotkoff does sound. Three packages for Blood.">
+<meta property="og:url" content="https://slopmaxxing.pro/trinity/">
+<meta property="og:image" content="https://slopmaxxing.pro/trinity/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/trinity.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true">
+  <filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <!-- The pictures on the cube, each on a side of 100 by 100. -->
+  <symbol id="magnet" viewBox="-36 -36 72 80" overflow="visible"><path d="M-21-12V8a21 21 0 0 0 42 0V-12" fill="none" stroke="#a81a2a" stroke-width="17"/><path d="M-29.500-30h17v18h-17zM12.500-30h17v18h-17z" fill="#4b4f5c"/></symbol>
+  <symbol id="film" viewBox="0 0 100 100" overflow="visible"><path d="M30 22 76 50 30 78z" fill="#a81a2a" stroke="#a81a2a" stroke-width="7" stroke-linejoin="round"/></symbol>
+  <symbol id="sound" viewBox="0 0 100 100" overflow="visible"><path d="M20 40v20M35 24v52M50 34v32M65 18v64M80 40v20" stroke="#8d1423" stroke-width="9" stroke-linecap="round"/></symbol>
+</svg>
+<main>
+  <nav class="corner" aria-label="Site"><a class="home" href="../">slopmaxxing</a><a href="https://github.com/sithtoast">github</a></nav>
+
+  <div class="hero altar">
+    <div>
+      <h1>The Holy Trinity</h1>
+      <p class="lede">three packages for <a href="https://blood-lang.org">Blood</a>. <a class="stamp" href="#ferritin">Ferritin</a> draws, <a class="stamp" href="#angiogram">Angiogram</a> does the video and <a class="stamp" href="#korotkoff">Korotkoff</a> does the sound. together they're most of a film player.</p>
+      <p class="status">free software, under the MIT licence. no FFmpeg in any of them.</p>
+    </div>
+    <!-- The sign, with the numbers of Bloodamp's src/trinity.blood. -->
+    <svg class="sign" viewBox="180 70 664 890" role="group" aria-label="The sign of the three: a drop of blood with a halo, and in it a cube with a side for each package">
+      <defs>
+        <radialGradient id="blood" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="matrix(465 0 0 637.500 425.200 517)"><stop stop-color="#ee3648"/><stop offset=".55" stop-color="#b81c2e"/><stop offset="1" stop-color="#6d0c1a"/></radialGradient>
+        <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="282" x2="742" y1="0" y2="0"><stop stop-color="#e09a1c"/><stop offset=".5" stop-color="#ffe694"/><stop offset="1" stop-color="#e09a1c"/></linearGradient>
+      </defs>
+      <path class="halo" d="M282 236v-4a230 62 0 0 1 460 0v4" fill="none" stroke="url(#gold)" stroke-width="30"/>
+      <path d="M512 92C560 270 822 420 822 632A310 310 0 0 1 202 632C202 420 464 270 512 92z" fill="url(#blood)"/>
+      <path class="halo" d="M282 232a230 62 0 0 0 460 0" fill="none" stroke="url(#gold)" stroke-width="30"/>
+      <path d="M252 610C258 520 318 440 380 378" fill="none" stroke="#fff1ec" stroke-opacity=".5" stroke-width="24" stroke-linecap="round"/>
+      <g stroke="#7a0f1e" stroke-width="3" stroke-linejoin="round">
+        <a href="#ferritin" aria-label="Ferritin, the magnet"><path class="side" transform="matrix(1.732 1 -1.732 1 512 440)" d="M0 0h100v100H0z" fill="#fff6f2"/><g stroke="none" transform="matrix(2.4494 0 0 1.4142 512 540)"><use href="#magnet" x="-36" y="-36" width="72" height="80"/></g></a>
+        <a href="#angiogram" aria-label="Angiogram, the film"><g transform="matrix(1.732 1 0 2 338.800 540)"><path class="side" d="M0 0h100v100H0z" fill="#f3d3cd"/><use href="#film" width="100" height="100" stroke="none"/></g></a>
+        <a href="#korotkoff" aria-label="Korotkoff, the sound"><g transform="matrix(1.732 -1 0 2 512 640)"><path class="side" d="M0 0h100v100H0z" fill="#dba9a4"/><use href="#sound" width="100" height="100" stroke="none"/></g></a>
+      </g>
+    </svg>
+  </div>
+
+  <section class="band one" id="ferritin" aria-labelledby="h-fe">
+    <header>
+      <h2 id="h-fe"><svg aria-hidden="true"><use href="#magnet"/></svg>Ferritin</h2>
+      <div><p>ferritin is the protein that stores iron. this one draws with Metal, in Blood alone: every call goes straight to macOS, with no C or Objective-C between them.</p>
+      <p class="status"><strong data-release="ferritin version">0.3.5</strong>, <time data-release="ferritin date" datetime="2026-12-30">30 December 2026</time>.<br><a class="out" href="https://github.com/sithtoast/ferritin">github</a> <a class="out" href="https://github.com/sithtoast/ferritin#use-it">how to add it</a></p></div>
+    </header>
+    <div class="pair">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Ferritin's examples">
+          <button role="tab" id="t-swarm" aria-controls="p-swarm" aria-selected="true">Swarm</button>
+          <button role="tab" id="t-smoke" aria-controls="p-smoke">Smoke</button>
+          <button role="tab" id="t-glow" aria-controls="p-glow">Glow</button>
+          <button role="tab" id="t-fire" aria-controls="p-fire">Fire</button>
+          <button role="tab" id="t-cube" aria-controls="p-cube">Cube</button>
+        </div>
+        <figure class="look" role="tabpanel" id="p-swarm" aria-labelledby="t-swarm"><video src="media/swarm.mp4" poster="media/swarm.webp" width="960" height="720" muted loop playsinline controls preload="none" aria-label="A cone of small cubes that circle"></video><figcaption>ten thousand small cubes, drawn with one call.</figcaption></figure>
+        <figure class="look" role="tabpanel" id="p-smoke" aria-labelledby="t-smoke"><video src="media/smoke.mp4" poster="media/smoke.webp" width="960" height="720" muted loop playsinline controls preload="none" aria-label="Rising smoke with sparks"></video><figcaption>smoke that can be seen through, and sparks that light it up.</figcaption></figure>
+        <figure class="look" role="tabpanel" id="p-glow" aria-labelledby="t-glow"><video src="media/glow.mp4" poster="media/glow.webp" width="960" height="720" muted loop playsinline controls preload="none" aria-label="Five glowing triangles that go round"></video><figcaption>triangles, drawn on a texture first and blurred there.</figcaption></figure>
+        <figure class="look" role="tabpanel" id="p-fire" aria-labelledby="t-fire"><video src="media/fire.mp4" poster="media/fire.webp" width="960" height="720" muted loop playsinline controls preload="none" aria-label="Fire in large pixels"></video><figcaption>320 by 200 in 256 colours, as in 1994. the processor makes the fire, and the chip colours it in.</figcaption></figure>
+        <figure class="look" role="tabpanel" id="p-cube" aria-labelledby="t-cube"><video src="media/cube.mp4" poster="media/cube.webp" width="960" height="720" muted loop playsinline controls preload="none" aria-label="Two cubes turning, one through the other"></video><figcaption>two cubes, one through the other, with depth.</figcaption></figure>
+        <p class="note">its own examples, really drawn by Ferritin and saved as clips. on a Mac you can build them and turn the cube yourself.</p>
+      </div>
+      <div class="words">
+<pre tabindex="0"><i># ten thousand of them, in one go</i>
+frame.use_pipeline(pipeline)
+frame.set_buffer(0, corners, 0)
+frame.set_buffer(1, places, 0)
+frame.draw_indexed_many(
+    sides, 0, 36, 10_000)
+frame.finish()?</pre>
+        <ul class="nope yes">
+          <li>windows, keys and the mouse, and writing in languages like Japanese</li>
+          <li>textures, depth, see-through things, and light that's brighter than white</li>
+          <li>what has to be let go of is checked: forget it, and the program doesn't compile</li>
+          <li>on Windows and Linux it draws with Vulkan. that's still an experiment, and on Linux your program brings the window.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band one" id="angiogram" aria-labelledby="h-an">
+    <header>
+      <h2 id="h-an"><svg aria-hidden="true"><use href="#film"/></svg>Angiogram</h2>
+      <div><p>an angiogram is a picture of blood vessels. this one gets the pictures out of a film, and back in. it finds the video chip by itself, and mostly works without one.</p>
+      <p class="status"><strong data-release="angiogram version">0.10.0</strong>, <time data-release="angiogram date" datetime="2026-12-31">31 December 2026</time>.<br><a class="out" href="https://github.com/sithtoast/angiogram">github</a> <a class="out" href="https://github.com/sithtoast/angiogram#add-it">how to add it</a></p></div>
+    </header>
+    <div class="pair">
+      <div>
+        <div class="comb" id="comb"><img src="media/woven.webp" width="1320" height="990" loading="lazy" alt="Two coloured cubes, torn into stripes at every edge"><img class="over" src="media/whole.webp" width="1320" height="990" loading="lazy" alt="The same cubes with clean edges"><input type="range" min="0" max="100" value="50" aria-label="How much of the picture is mended"></div>
+        <p class="note">old TV sends every other line first, and the rest a moment later. when things move, that tears them. drag across: on the left, Angiogram has made one whole moment of it. Ferritin drew the cubes.</p>
+      </div>
+      <div class="words">
+<pre tabindex="0"><i># packets in, pictures out</i>
+for packet in packets {
+    d.push(packet.data, packet.at,
+        packet.decode_at)?
+    while d.take()? is .Some(p) {
+        show(p.pixels, p.width,
+            p.height, p.at)
+    }
+}</pre>
+        <ul class="nope yes">
+          <li>if a chip can't do a film, or stops on the way, Blood goes on from the last keyframe, for nearly every kind</li>
+          <li>programs start without a chip or its driver, too</li>
+          <li>HDR and films with 10 bits</li>
+          <li>a little C comes along, to call drivers that are only found while the program runs</li>
+        </ul>
+      </div>
+    </div>
+    <div class="scroll chips" tabindex="0" role="region" aria-label="What Angiogram does where"><table>
+      <thead><tr><td></td><th scope="col">Mac</th><th scope="col">Linux, NVIDIA</th><th scope="col">Linux, AMD or Intel</th><th scope="col">Windows</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">decode H.264, H.265</th><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b></td></tr>
+        <tr><th scope="row">decode AV1</th><td><b>chip</b>, from the M3 on</td><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b></td></tr>
+        <tr><th scope="row">decode VP9</th><td>Blood</td><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b></td></tr>
+        <tr><th scope="row">decode VP8, MPEG-4, VC-1</th><td>Blood</td><td><b>chip</b></td><td>Blood</td><td>Blood</td></tr>
+        <tr><th scope="row">decode MPEG-2</th><td>macOS</td><td><b>chip</b></td><td class="no">no</td><td class="no">no</td></tr>
+        <tr><th scope="row">deinterlace</th><td>Blood</td><td>Blood</td><td>Blood</td><td>Blood</td></tr>
+        <tr><th scope="row">encode H.264, H.265</th><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b>, NVIDIA's</td></tr>
+        <tr><th scope="row">encode AV1</th><td class="no">no</td><td><b>chip</b></td><td><b>chip</b></td><td><b>chip</b>, NVIDIA's</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">chip: the video chip, if it and its driver can. Blood: Angiogram does it itself, on the processor. not all of this was tried with a real chip, and <a class="out" href="https://github.com/sithtoast/angiogram/blob/main/docs/chips.md">its docs</a> say what was.</p>
+  </section>
+
+  <section class="band one" id="korotkoff" aria-labelledby="h-ko">
+    <header>
+      <h2 id="h-ko"><svg aria-hidden="true"><use href="#sound"/></svg>Korotkoff</h2>
+      <div><p>Korotkoff sounds are what you listen for when you take someone's blood pressure. this one decodes sound, makes AAC and FLAC, and reads and writes tags. there's no C in it, and it needs no permissions.</p>
+      <p class="status"><strong data-release="korotkoff version">0.5.0</strong>, <time data-release="korotkoff date" datetime="2026-12-30">30 December 2026</time>.<br><a class="out" href="https://github.com/sithtoast/korotkoff">github</a> <a class="out" href="https://github.com/sithtoast/korotkoff#readme">how to add it</a></p></div>
+    </header>
+    <div class="pair">
+      <div>
+        <div class="ears" id="ears">
+          <p>the same tune twice. one is FLAC, with every sample as it was. the other is AAC, less than a fifth of the size. Korotkoff made both. can you hear which is which?</p>
+          <div class="row"><button class="press" id="ears-play">play</button>
+          <div class="tabs" role="group" aria-label="Which one you hear"><button value="0" aria-pressed="true">First</button><button value="1" aria-pressed="false">Second</button></div></div>
+          <canvas aria-hidden="true"></canvas>
+          <div class="row"><span>the AAC is</span><button class="press" value="0">the first</button><button class="press" value="1">the second</button></div>
+          <p class="said" role="status"></p>
+        </div>
+        <p class="note">"Clot Step" by the Transfusions, who were made up for this site. you can switch while it plays.</p>
+      </div>
+      <div class="words">
+<pre tabindex="0"><i># a whole file, by what's in it</i>
+let s = korotkoff.open(
+    std.sys.Fs.read("song.mp3")?)?
+let sound: Vec&lt;f32&gt; = []
+while s.next(mut sound) > 0 {}</pre>
+        <dl class="does">
+          <dt>decodes</dt><dd>AAC, HE-AAC, AC-3, E-AC-3, ALAC, FLAC, MP2, MP3, Opus, Vorbis and WAV</dd>
+          <dt>encodes</dt><dd>FLAC, and AAC with one or two channels</dd>
+          <dt>tags</dt><dd>in FLAC, Ogg, MP3, MP2 and WAV, pictures too. the sound stays the same, bit by bit.</dd>
+          <dt>beside it</dt><dd>DTS and TrueHD, in <a href="https://github.com/sithtoast/korotkoff-lgpl">a package of their own</a>, for the sake of their licence</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-use">
+    <header><h2 id="h-use">Who uses them</h2><div><p>none of them needs the others. to open the film's file, there's a fourth package, <a class="out" href="https://github.com/sithtoast/cannula">Cannula</a>.</p><p>in Bloodamp, press <span style="color:var(--text)">i</span> to see the sign and the three.</p></div></header>
+    <div><table class="fits">
+      <thead><tr><td></td><th scope="col">Ferritin</th><th scope="col">Angiogram</th><th scope="col">Korotkoff</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="../bloodamp/">Bloodamp</a>, a player for music and films</th><td><b>yes</b></td><td><b>yes</b></td><td><b>yes</b></td></tr>
+        <tr><th scope="row"><a href="../heparin/">Heparin</a>, TV at home</th><td class="no">no</td><td><b>yes</b></td><td><b>yes</b></td></tr>
+        <tr><th scope="row"><a href="https://github.com/sithtoast/blibbed">Blibbed</a>, a Doom engine</th><td><b>yes</b></td><td class="no">no</td><td class="no">no</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="band" aria-labelledby="h-not">
+    <header><h2 id="h-not">Not yet</h2><div><p>each README has the whole list.</p></div></header>
+    <ul class="nope">
+      <li>Ferritin: opening a window on Linux by itself</li>
+      <li>Angiogram: encoding on Windows with AMD's or Intel's chips, and encoding HDR or 10 bits anywhere</li>
+      <li>Korotkoff: the moving sounds of Atmos. you get the 5.1 or 7.1 that's in there too.</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot"><a href="../">slopmaxxing</a> · <a href="https://github.com/sithtoast/ferritin">ferritin</a> · <a href="https://github.com/sithtoast/angiogram">angiogram</a> · <a href="https://github.com/sithtoast/korotkoff">korotkoff</a></footer>
+<script src="../js/tabs.js"></script>
+<script src="../js/trinity.js"></script>
+</body>
+</html>

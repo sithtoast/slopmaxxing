@@ -27,7 +27,7 @@
   <div class="hero">
     <h1 class="wordmark"><svg viewBox="0 0 52 50" fill="currentColor" aria-hidden="true"><rect y="21" width="10" height="29"/><rect x="14" width="10" height="50"/><rect x="28" y="10" width="10" height="40"/><rect x="42" y="31" width="10" height="19"/></svg><span>Bloodamp</span></h1>
     <p class="lede">a player for <a class="stamp" href="#listen">music</a> and <a class="stamp" href="#films">films</a>, written in <a href="https://blood-lang.org">Blood</a>.<br>it brings its own <a class="stamp" href="#plays">decoders</a>, opens its own window and draws its own letters.</p>
-    <p class="status"><strong>0.6.0</strong>, 30 December 2026. free software, under the GPL.</p>
+    <p class="status"><strong data-release="version">0.7.0</strong>, <time data-release="date" datetime="2027-01-01">1 January 2027</time>. free software, under the GPL.</p>
 
     <div class="get" id="download">
       <div class="tabs" role="tablist" aria-label="Download for">
@@ -36,15 +36,15 @@
         <button role="tab" id="t-win" aria-controls="p-win">Windows</button>
       </div>
       <div class="panel" role="tabpanel" id="p-mac" aria-labelledby="t-mac">
-        <a class="grab" href="https://github.com/sithtoast/bloodamp/releases/download/v0.6.0/bloodamp-0.6.0-macos-arm64.zip"><b>Download for macOS</b><span>zip, 3.4 MB</span></a>
+        <a class="grab" data-release="macos-arm64.zip" href="https://github.com/sithtoast/bloodamp/releases/download/v0.7.0/bloodamp-0.7.0-macos-arm64.zip"><b>Download for macOS</b><span>zip, 3.4 MB</span></a>
         <p class="needs">needs Apple silicon and macOS 15 or later. signed, and notarized by Apple. unzip it and open Bloodamp.app.</p>
       </div>
       <div class="panel" role="tabpanel" id="p-linux" aria-labelledby="t-linux">
-        <a class="grab" href="https://github.com/sithtoast/bloodamp/releases/download/v0.6.0/bloodamp-0.6.0-linux-x86_64.tar.gz"><b>Download for Linux</b><span>tar.gz, 3.5 MB</span></a>
+        <a class="grab" data-release="linux-x86_64.tar.gz" href="https://github.com/sithtoast/bloodamp/releases/download/v0.7.0/bloodamp-0.7.0-linux-x86_64.tar.gz"><b>Download for Linux</b><span>tar.gz, 3.6 MB</span></a>
         <p class="needs">needs a 64-bit Intel or AMD processor with AVX2, PulseAudio or PipeWire, and X11 or Xwayland for the window. unpack it and run <span style="color:var(--text)">./bloodamp --window</span></p>
       </div>
       <div class="panel" role="tabpanel" id="p-win" aria-labelledby="t-win">
-        <a class="grab" href="https://github.com/sithtoast/bloodamp/releases/download/v0.6.0/bloodamp-0.6.0-windows-x86_64.zip"><b>Download for Windows</b><span>zip, 7.2 MB</span></a>
+        <a class="grab" data-release="windows-x86_64.zip" href="https://github.com/sithtoast/bloodamp/releases/download/v0.7.0/bloodamp-0.7.0-windows-x86_64.zip"><b>Download for Windows</b><span>zip, 7.3 MB</span></a>
         <p class="needs">needs 64-bit Windows 10 (version 1703) or later and a processor with AVX2. it isn't signed, so Windows may warn you the first time. unzip the whole folder and open bloodamp.exe.</p>
       </div>
       <p class="also"><a class="out" href="https://github.com/sithtoast/bloodamp/releases">all releases</a><a class="out" href="https://github.com/sithtoast/bloodamp">source code</a></p>
@@ -124,20 +124,21 @@
         <tr><th scope="row">Windows</th><td><b>yes</b>, unless interlaced</td><td><b>yes</b></td><td><b>yes</b></td><td><b>yes</b></td></tr>
       </tbody>
     </table></div>
-    <p class="note">older chips know fewer kinds. it was tried with real chips from NVIDIA, AMD and Intel on Linux, and from AMD and Intel on Windows. still to be tried: AV1 with NVIDIA's, and NVIDIA's on Windows.</p>
+    <p class="note">older chips know fewer kinds. Bloodamp was tried with real chips from AMD and Intel, on Linux and Windows. on Linux, people report that it works with NVIDIA's, too. on Windows, nobody has said so yet. its decoder, <a href="https://github.com/sithtoast/angiogram">Angiogram</a>, was tried by itself with real ones: a Quadro P2000 on Linux, for all but AV1, and an RTX 5090, 5070 and 3090 Ti on Windows, for all four kinds.</p>
   </section>
 
   <section class="band" aria-labelledby="h-parts">
-    <header><h2 id="h-parts">What it's made of</h2><div><p>about 22,000 lines of Blood with the tests, and no C code of its own. most of the work is in three packages that anyone can use.</p></div></header>
-    <div class="parts">
+    <header><h2 id="h-parts">What it's made of</h2><div><p>about 21,000 lines of Blood with the tests, and no C code of its own. most of the work is in packages that anyone can use. three of them are <a href="../trinity/">the holy trinity</a>.</p></div></header>
+    <div class="parts four">
       <div><h3><a class="out" href="https://github.com/sithtoast/angiogram">Angiogram</a></h3><p>decodes the pictures. it began as the decoders in here. on Linux and Windows it has a little C, to pass calls on to the video chip's driver.</p></div>
       <div><h3><a class="out" href="https://github.com/sithtoast/korotkoff">Korotkoff</a></h3><p>decodes the sound. DTS and TrueHD are in <a href="https://github.com/sithtoast/korotkoff-lgpl">a package beside it</a>, for the sake of their licence.</p></div>
       <div><h3><a class="out" href="https://github.com/sithtoast/ferritin">Ferritin</a></h3><p>has the graphics chip draw the window, through Metal on a Mac and Vulkan elsewhere.</p></div>
+      <div><h3><a class="out" href="https://github.com/sithtoast/cannula">Cannula</a></h3><p>opens MKV, WebM, MP4 and MOV files. it began as the readers in here.</p></div>
     </div>
   </section>
 
   <section class="band" aria-labelledby="h-not">
-    <header><h2 id="h-not">Not yet</h2><div><p>it's young. the <a class="out" href="https://github.com/sithtoast/bloodamp#what-it-doesnt-do-yet">full list</a> is longer.</p></div></header>
+    <header><h2 id="h-not">Not yet</h2><div><p>it's young. the <a class="out" href="https://github.com/sithtoast/bloodamp/blob/main/docs/limits.md">full list</a> is longer.</p></div></header>
     <ul class="nope">
       <li>an equalizer</li>
       <li>AVI and WMV files</li>

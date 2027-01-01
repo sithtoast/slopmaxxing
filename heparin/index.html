@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" data-project="heparin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heparin: TV at home that doesn't freeze, written in Blood</title>
+<meta name="description" content="Live TV and recordings from your provider's playlist, and channels made of your own films, for every screen at home. Free software, written in Blood.">
+<link rel="canonical" href="https://slopmaxxing.pro/heparin/">
+<meta property="og:title" content="Heparin">
+<meta property="og:description" content="Live TV and recordings from your provider's playlist, and channels made of your own films, for every screen at home.">
+<meta property="og:url" content="https://slopmaxxing.pro/heparin/">
+<meta property="og:image" content="https://slopmaxxing.pro/heparin/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/heparin.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <nav class="corner" aria-label="Site"><a class="home" href="../">slopmaxxing</a><a href="https://github.com/sithtoast/heparin/blob/main/heparin/CHANGELOG.md">changelog</a><a href="https://github.com/sithtoast/heparin">github</a></nav>
+
+  <div class="hero">
+    <div class="top"><h1>Heparin</h1><canvas id="drop" aria-hidden="true"></canvas></div>
+    <p class="lede">live TV and <a class="stamp" href="#does">recordings</a> from your provider's playlist, and <a class="stamp" href="#own">channels</a> made of your own films, for every screen at home. written in <a href="https://blood-lang.org">Blood</a>.<br>heparin is the medicine that keeps blood from clotting. this keeps TV from <a class="stamp" href="#does">freezing</a>.</p>
+    <p class="status"><strong data-release="version">0.38.2</strong>, <time data-release="date" datetime="2026-12-31">31 December 2026</time>. free software, under the GPL. it comes without any channels: you bring the playlist.</p>
+  </div>
+
+  <section class="band" aria-labelledby="h-guide">
+    <header><h2 id="h-guide">Channel 0</h2><div><p>the guide is a channel like the others, so it's in every player, and you can pause it or record it. your own computer draws it, and only while someone watches.</p></div></header>
+    <div>
+      <div class="tabs" role="tablist" aria-label="How the guide channel looks">
+        <button role="tab" id="gt-amiga" aria-controls="g-amiga" aria-selected="true">Amiga</button>
+        <button role="tab" id="gt-satellite" aria-controls="g-satellite">Satellite box</button>
+        <button role="tab" id="gt-hotdog" aria-controls="g-hotdog">Hot Dog Stand</button>
+        <button role="tab" id="gt-web" aria-controls="g-web">Web on TV</button>
+        <button role="tab" id="gt-recorder" aria-controls="g-recorder">Early recorder</button>
+      </div>
+      <figure class="look" role="tabpanel" id="g-amiga" aria-labelledby="gt-amiga"><video src="media/guide-amiga.mp4" poster="media/guide-amiga.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="The guide channel, Amiga look: a clock, what's on now, and the listings going by"></video><figcaption><b>Amiga:</b> the first one, as on cable TV in 1987, when an Amiga often made the guide.</figcaption></figure>
+      <figure class="look" role="tabpanel" id="g-satellite" aria-labelledby="gt-satellite"><video src="media/guide-satellite.mp4" poster="media/guide-satellite.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="The guide channel, Satellite box look: a clock, what's on now, and the listings going by"></video><figcaption><b>Satellite box:</b> a blue satellite box, from around 2000.</figcaption></figure>
+      <figure class="look" role="tabpanel" id="g-hotdog" aria-labelledby="gt-hotdog"><video src="media/guide-hotdog.mp4" poster="media/guide-hotdog.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="The guide channel, Hot Dog Stand look: a clock, what's on now, and the listings going by"></video><figcaption><b>Hot Dog Stand:</b> the red and yellow colours that Windows 3.1 really came with.</figcaption></figure>
+      <figure class="look" role="tabpanel" id="g-web" aria-labelledby="gt-web"><video src="media/guide-web.mp4" poster="media/guide-web.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="The guide channel, Web on TV look: a clock, what's on now, and the listings going by"></video><figcaption><b>Web on TV:</b> slate and gold, like the boxes that put the web on TVs.</figcaption></figure>
+      <figure class="look" role="tabpanel" id="g-recorder" aria-labelledby="gt-recorder"><video src="media/guide-recorder.mp4" poster="media/guide-recorder.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="The guide channel, Early recorder look: a clock, what's on now, and the listings going by"></video><figcaption><b>Early recorder:</b> violet and blue, after the first recorders with a hard disk.</figcaption></figure>
+      <p class="note">recorded from Heparin 0.37.2, with made-up channels.</p>
+    </div>
+  </section>
+
+  <section class="band" id="own" aria-labelledby="h-own">
+    <header><h2 id="h-own">Your own channels</h2><div><p>a folder with films or episodes becomes a channel that runs round the clock. it's in the guide, it's where the guide says it is, and it's in every player.</p></div></header>
+    <div class="plan">
+      <div class="words">
+        <p>it takes MKV, WebM, MP4 and MOV, with HDR and surround sound, from folders or from your Plex server.</p>
+        <p>shows can have set times on set days. films can have breaks, and it looks for a quiet, dark moment for each. your trailers fill the time that's left.</p>
+        <p>it also suggests channels, by genre, network or decade.</p>
+      </div>
+      <div>
+        <div class="tabs" id="order" role="group" aria-label="Order of the episodes"><button value="name" aria-pressed="true">By name</button><button value="turns" aria-pressed="false">Take turns</button><button value="mixed" aria-pressed="false">Shuffled</button></div>
+        <label class="round"><input type="checkbox" id="round">start on the hour and half hour</label>
+        <ul class="evening" id="evening" aria-label="The evening's plan"></ul>
+        <p class="note">a small copy of the idea, with made-up shows. the real one plans three days.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-pages">
+    <header><h2 id="h-pages">The pages</h2><div><p>watching, the guide, recordings and settings are all in the browser, in six themes. the small badges say what the video and sound are, and whose video chip is at work.</p></div></header>
+    <div>
+      <div class="tabs" role="tablist" aria-label="Theme of the pages">
+        <button role="tab" id="wt-amiga" aria-controls="w-amiga" aria-selected="true">Amiga</button>
+        <button role="tab" id="wt-satellite" aria-controls="w-satellite">Satellite box</button>
+        <button role="tab" id="wt-hotdog" aria-controls="w-hotdog">Hot Dog Stand</button>
+        <button role="tab" id="wt-web" aria-controls="w-web">Web on TV</button>
+        <button role="tab" id="wt-recorder" aria-controls="w-recorder">Early recorder</button>
+        <button role="tab" id="wt-clean" aria-controls="w-clean">Clean</button>
+      </div>
+      <figure class="look" role="tabpanel" id="w-amiga" aria-labelledby="wt-amiga"><img src="media/watch-amiga.webp" width="2000" height="1250" loading="lazy" alt="The Watch page in the Amiga theme, playing a channel made of films in a folder"></figure>
+      <figure class="look" role="tabpanel" id="w-satellite" aria-labelledby="wt-satellite"><img src="media/watch-satellite.webp" width="2000" height="1250" loading="lazy" alt="The Watch page in the Satellite box theme, playing a channel made of films in a folder"></figure>
+      <figure class="look" role="tabpanel" id="w-hotdog" aria-labelledby="wt-hotdog"><img src="media/watch-hotdog.webp" width="2000" height="1250" loading="lazy" alt="The Watch page in the Hot Dog Stand theme, playing a channel made of films in a folder"></figure>
+      <figure class="look" role="tabpanel" id="w-web" aria-labelledby="wt-web"><img src="media/watch-web.webp" width="2000" height="1250" loading="lazy" alt="The Watch page in the Web on TV theme, playing a channel made of films in a folder"></figure>
+      <figure class="look" role="tabpanel" id="w-recorder" aria-labelledby="wt-recorder"><img src="media/watch-recorder.webp" width="2000" height="1250" loading="lazy" alt="The Watch page in the Early recorder theme, playing a channel made of films in a folder"></figure>
+      <figure class="look" role="tabpanel" id="w-clean" aria-labelledby="wt-clean"><img src="media/watch-clean.webp" width="2000" height="1250" loading="lazy" alt="The Watch page in the Clean theme, playing a channel made of films in a folder"></figure>
+    </div>
+  </section>
+
+  <section class="band" id="does" aria-labelledby="h-does">
+    <header><h2 id="h-does">What it does</h2><div><p>each channel that's on has a program of its own, so trouble with one doesn't touch the others.</p></div></header>
+    <div class="parts">
+      <div><h3>Keeps going</h3><p>a cushion of 4 seconds hides outages. a channel can have up to 5 backups, which take over when it fails.</p></div>
+      <div><h3>Shares</h3><p>any number of players can watch a channel, and your provider sees one connection.</p></div>
+      <div><h3>Goes back</h3><p>the last hour of what's on is kept while someone watches, or up to 12 if you like. pause it, or go back in it.</p></div>
+      <div><h3>Records</h3><p>by time, or one show or every episode from the guide. the video is stored as it comes, under names that Plex expects.</p></div>
+      <div><h3>Tidies up</h3><p>hide, rename and renumber channels, many at once. it can take the numbers from your provider's PDF.</p></div>
+      <div><h3>Plays anywhere at home</h3><p>in the browser, in an app for iPhone and iPad that you build with Xcode, and in whatever takes a playlist, such as VLC or Jellyfin. new: it can be a TV tuner for Plex, if you have a Plex Pass.</p></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-where">
+    <header><h2 id="h-where">Where it runs</h2><div><p>on a Mac, or in a container on Linux, such as on Unraid. it does its own decoding and converting, with no FFmpeg.</p></div></header>
+    <div>
+      <div><table class="fits">
+        <thead><tr><td></td><th scope="col">Mac</th><th scope="col">Linux, NVIDIA</th><th scope="col">Linux, no NVIDIA</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">watching, recording, going back</th><td><b>yes</b></td><td><b>yes</b></td><td><b>yes</b></td></tr>
+          <tr><th scope="row">MPEG-2 and H.265 channels in the browser</th><td><b>yes</b></td><td><b>yes</b></td><td class="no">no</td></tr>
+          <tr><th scope="row">the guide channel</th><td><b>yes</b></td><td><b>yes</b></td><td class="no">no</td></tr>
+          <tr><th scope="row">channels of your own films</th><td><b>yes</b></td><td><b>yes</b></td><td class="no">no</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">on Linux it's known to work with a Quadro P2000 on Unraid, the guide channel included. chips from AMD and Intel aren't used yet.</p>
+    </div>
+  </section>
+
+  <section class="band" id="get" aria-labelledby="h-get">
+    <header><h2 id="h-get">Get it</h2><div><p>for Linux there's a ready-made container. on a Mac you build it with <a href="https://blood-lang.org">Blood</a>, and <a class="out" href="https://github.com/sithtoast/heparin/blob/main/heparin/README.md">the manual</a> says which version.</p></div></header>
+    <div class="get">
+      <div class="tabs" role="tablist" aria-label="Get it for"><button role="tab" id="t-unraid" aria-controls="p-unraid" aria-selected="true">Unraid</button><button role="tab" id="t-box" aria-controls="p-box">Linux with Docker</button><button role="tab" id="t-mac" aria-controls="p-mac">Mac</button></div>
+      <div class="panel" role="tabpanel" id="p-unraid" aria-labelledby="t-unraid">
+<pre tabindex="0"><i># in Unraid's terminal</i>
+curl -fsSL https://raw.githubusercontent.com/sithtoast/heparin/main/heparin/docker/my-heparin.xml \
+  -o /boot/config/plugins/dockerMan/templates-user/my-heparin.xml</pre>
+        <p class="needs">then Docker &gt; Add Container, and choose heparin as the template. open port 8090 of the server at /settings and put in your playlist. <a class="out" href="https://github.com/sithtoast/heparin/blob/main/heparin/README.md#in-a-container-on-linux">the manual</a> says what an NVIDIA chip needs.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-box" aria-labelledby="t-box">
+<pre tabindex="0">docker run -d --name heparin --restart unless-stopped \
+  -p 8090:8090 -e TZ=America/New_York -e HEPARIN_PASSWORD='...' \
+  -v /path/to/data:/config -v /path/to/recordings:/recordings \
+  ghcr.io/sithtoast/heparin:latest</pre>
+        <p class="needs">needs a 64-bit Intel or AMD processor. put in your own password, folders and time zone. then open port 8090 of the server at /settings and put in your playlist.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-mac" aria-labelledby="t-mac">
+<pre tabindex="0">git clone https://github.com/sithtoast/heparin.git
+cd heparin
+git clone https://github.com/sithtoast/angiogram.git
+blood build heparin.main -o heparin/build/heparin
+heparin/build/heparin heparin/tv.json</pre>
+        <p class="needs">then open 127.0.0.1:8090/settings and put in your playlist. to look around without one, <span style="color:var(--text)">python3 heparin/test/demo.py</span> makes up some channels. that needs FFmpeg.</p>
+      </div>
+      <p class="also"><a class="out" href="https://github.com/sithtoast/heparin">source code</a><a class="out" href="https://github.com/sithtoast/heparin/blob/main/heparin/README.md">the manual</a></p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-not">
+    <header><h2 id="h-not">Not yet</h2><div><p>the <a class="out" href="https://github.com/sithtoast/heparin/blob/main/heparin/README.md#what-it-cant-do-yet">full list</a> is in the README.</p></div></header>
+    <ul class="nope">
+      <li>converting video on Linux without an NVIDIA chip</li>
+      <li>being found by Plex. you type in its address, and only one real Plex has tried it so far.</li>
+      <li>channels that come as HLS</li>
+      <li>watching away from home</li>
+      <li>skipping ads</li>
+      <li>subtitles on channels of your own films, and AVI files</li>
+      <li>an Apple TV app that's been tried. it's written, but has only been compiled so far.</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot"><a href="../">slopmaxxing</a> · <a href="https://github.com/sithtoast/heparin">github</a> · <a href="https://github.com/sithtoast/heparin/issues">report a problem</a> · <a href="https://github.com/sithtoast/heparin/blob/main/LICENSE">GPL-3.0</a></footer>
+<script src="../js/tabs.js"></script>
+<script src="../js/heparin.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+/* sizes that are a multiple of 16 keep Heparin's letters sharp */
+.top { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: stretch; background: #0a1730; }
+.top h1 { font: 400 160px/1 "Heparin Letters", ui-monospace, monospace; color: var(--text); padding: 16px 32px 16px 24px; background: var(--ground); margin-left: -24px; }
+.top canvas { display: block; width: 100%; height: 192px; image-rendering: pixelated; }
+@media (max-width: 1080px) { .top h1 { font-size: 128px; } }
+@media (max-width: 760px) {
+  .top { grid-template-columns: minmax(0, 1fr); background: none; }
+  .top h1 { font-size: 96px; padding: 0 0 16px; margin: 0; } .top canvas { height: 144px; }
+}
+@media (max-width: 400px) { .top h1 { font-size: 80px; } }
+
+.look { margin-top: 1.6em; }
+.look video, .look img { display: block; width: 100%; height: auto; }
+.look video { aspect-ratio: 16 / 9; background: #000; }
+.look figcaption { margin-top: 1em; color: var(--soft); max-width: 68ch; }
+.look figcaption b { font-weight: 500; color: var(--text); }
+
+/* the toy that plans an evening */
+.plan { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px clamp(32px, 6vw, 88px); align-items: start; }
+.plan .words > * + * { margin-top: 1.2em; }
+.plan .words { color: var(--soft); max-width: 48ch; }
+.plan .round { display: flex; align-items: center; gap: .8em; min-height: 40px; margin-top: 1em; color: var(--soft); cursor: pointer; width: fit-content; }
+.plan .round input { appearance: none; -webkit-appearance: none; width: 20px; height: 20px; margin: 0; border: 1px solid var(--rule); background: none; cursor: pointer; }
+.plan .round input:checked { background: var(--ink); border-color: var(--ink); box-shadow: inset 0 0 0 4px var(--ground); }
+.evening { margin-top: 1.2em; font: 400 16px/20px "Heparin Letters", ui-monospace, monospace; background: #003676; border: 2px solid #fff; color: #fff; }
+.evening li { display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; min-height: 32px; border-bottom: 2px solid #000022; }
+.evening li:last-child { border: 0; }
+.evening li > * { padding: 6px 10px; }
+.evening time { background: #fff; color: #0055aa; }
+.evening span { background: var(--of, #0055aa); }
+.evening small { font-size: 16px; color: #bcd8f4; background: var(--of, #0055aa); }
+.evening .fill { color: #bcd8f4; } .evening .fill span, .evening .fill small { background: none; }
+@media (max-width: 900px) { .plan { grid-template-columns: minmax(0, 1fr); } }
+
+pre { margin: 0; padding: 1.15em 1.6em; background: var(--lift); font: inherit; overflow-x: auto; line-height: 1.9; }
+pre i { font-style: normal; color: var(--faint); }
