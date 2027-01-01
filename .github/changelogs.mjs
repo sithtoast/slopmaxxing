@@ -9,7 +9,7 @@ const PROJECTS = [
   { name: 'Ferritin', page: 'trinity/#ferritin', look: 'trinity', font: 'Jacquard+24' },
   { name: 'Angiogram', page: 'trinity/#angiogram', look: 'trinity', font: 'Jacquard+24' },
   { name: 'Korotkoff', page: 'trinity/#korotkoff', look: 'trinity', font: 'Jacquard+24' },
-  { name: 'blibbed' },
+  { name: 'Blibbed', page: 'blibbed/', look: 'blibbed', sign: 'blibbed/media/name.png' },
   { name: 'palscape-blood' },
   { name: 'cannula' },
 ].map(p => ({ file: 'CHANGELOG.md', ...p, slug: p.name.toLowerCase(), repo: `sithtoast/${p.name.toLowerCase()}` }))
@@ -107,7 +107,7 @@ async function all(path) {
 }
 
 function show(project, parts, tags, releases) {
-  const { name, slug, repo, file, page, look, font } = project
+  const { name, slug, repo, file, page, look, font, sign } = project
   const github = `https://github.com/${repo}`
   const versions = parts.filter(p => p.version), latest = versions[0].version
   const home = page ? `../../${page}` : github
@@ -155,7 +155,7 @@ function show(project, parts, tags, releases) {
 <svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <main>
   <header class="top">
-    <div class="bar"><a class="name" href="${home}"><span>${name}</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="${github}">github</a></nav></div>
+    <div class="bar"><a class="name" href="${home}">${sign ? `<img src="../../${sign}" alt="${name}">` : `<span>${name}</span>`}</a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="${github}">github</a></nav></div>
     <div class="title"><h1>changelog</h1><p>${versions.length} version${versions.length === 1 ? '' : 's'} · latest <a href="#v${latest}">${latest}</a></p></div>
     <p class="about">what's new in each version of ${name}, newest first. <span>it's written in <a href="${github}/blob/HEAD/${file}">${file.split('/').at(-1)}</a>, and this page follows within about an hour.</span></p>${versions.some(v => v.breaking) ? `
     <p class="warn"><strong class="hot">breaking</strong> marks what programs that use it have to change.</p>` : ''}

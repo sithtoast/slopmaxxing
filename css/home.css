@@ -17,6 +17,7 @@
 .of-heparin .name span { filter: none; }
 .of-trinity .name { font: 400 clamp(72px, 7.5vw, 96px)/.8 "Jacquard 24", "Old English Text MT", serif; text-transform: none; }
 .of-trinity .name span { filter: none; }
+.of-blibbed .name img { width: 366px; max-width: 100%; border-radius: 0; image-rendering: pixelated; }
 .feature .name:hover { color: var(--text); }
 .feature p { margin-top: 1.3em; color: var(--soft); max-width: 44ch; }
 .feature .go { display: inline-block; margin-top: 1.1em; padding: 6px 0; }

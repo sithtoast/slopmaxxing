@@ -5,6 +5,7 @@ import { ask, dayInWords, get } from './github.mjs'
 
 const PROJECTS = [
   { name: 'Bloodamp', page: 'bloodamp/index.html', repo: 'sithtoast/bloodamp', changelog: 'CHANGELOG.md', newest: newestRelease },
+  { name: 'Blibbed', page: 'blibbed/index.html', repo: 'sithtoast/blibbed', changelog: 'CHANGELOG.md', newest: newestRelease },
   // Heparin has no releases on GitHub. What people get is the container, so its version counts.
   { name: 'Heparin', page: 'heparin/index.html', repo: 'sithtoast/heparin', changelog: 'heparin/CHANGELOG.md', newest: newestContainer },
   // The packages have no releases, only tags, and share a page. So what's marked there begins with their name.

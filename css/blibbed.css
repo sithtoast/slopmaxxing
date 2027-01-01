@@ -1,0 +1,36 @@
+/* the letters are 183 by 54 dots. whole multiples of that keep them sharp. */
+.wordmark { line-height: 0; }
+.wordmark button { display: block; width: 915px; max-width: 100%; cursor: pointer; }
+.wordmark :is(img, canvas) { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+@media (max-width: 1040px) { .wordmark button { width: 732px; } }
+@media (max-width: 800px) { .wordmark button { width: 549px; } }
+@media (max-width: 600px) { .wordmark button { width: 366px; } }
+
+kbd { font: inherit; display: inline-block; min-width: 2em; padding: 0 .5em; text-align: center; color: var(--text); background: var(--lift); border-bottom: 2px solid var(--rule); }
+.cmd { color: var(--text); }
+
+/* the same view twice, one over the other. the game's dots are taller than wide, so 320 by 200 is shown as 4:3. */
+.comb { --at: 50%; position: relative; touch-action: pan-y; }
+.comb img { width: 100%; height: auto; aspect-ratio: 4 / 3; image-rendering: pixelated; }
+.comb .over { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.comb::after { content: ""; position: absolute; inset: 0 auto 0 var(--at); width: 2px; margin-left: -1px; background: var(--ink-text); pointer-events: none; }
+.comb input { appearance: none; -webkit-appearance: none; position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: none; cursor: ew-resize; }
+.comb input::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 48px; background: var(--ink-text); border: 0; }
+.comb input::-moz-range-thumb { width: 14px; height: 48px; background: var(--ink-text); border: 0; border-radius: 0; }
+.ends { display: flex; justify-content: space-between; margin-top: .8em; color: var(--soft); }
+.look video { display: block; width: 100%; height: auto; aspect-ratio: 848 / 480; background: #000; }
+
+/* bars: each as long as its number, next to the longest of its group */
+.race { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2em clamp(32px, 6vw, 88px); margin-top: 2em; }
+.race h3 { font-size: 1em; font-weight: 400; color: var(--soft); }
+.race dl { margin-top: 1.3em; }
+.race dt { color: var(--text); }
+.race dd { display: flex; align-items: center; gap: .8em; margin-bottom: .5em; color: var(--soft); white-space: nowrap; }
+.race dd::before { content: ""; height: 14px; width: calc((100% - 5.4em) * var(--n) / var(--most)); background: var(--rule); }
+.race .us { color: var(--ink-text); }
+.race .us::before { background: var(--ink); }
+.race .note { grid-column: 1 / -1; margin-top: 0; }
+
+.kinds { display: flex; flex-wrap: wrap; gap: .35em 1.1em; font-size: clamp(1.25rem, 2.5vw, 2rem); line-height: 1.4; font-weight: 500; max-width: 34em; }
+.kinds small { font-size: .5em; font-weight: 400; color: var(--faint); margin-left: .4em; }
+@media (max-width: 760px) { .race { grid-template-columns: minmax(0, 1fr); } }

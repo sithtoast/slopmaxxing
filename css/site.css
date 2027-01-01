@@ -15,6 +15,7 @@
 html[data-project="bloodamp"], .of-bloodamp { --ink: #d92638; --ink-text: #f4596a; }
 html[data-project="heparin"], .of-heparin { --ink: #4a8df0; --ink-text: #7db0ff; }
 html[data-project="trinity"], .of-trinity { --ink: #f0c9c2; --ink-text: #f3d3cd; }
+html[data-project="blibbed"], .of-blibbed { --ink: #86bd32; --ink-text: #a8d95a; }
 @font-face { font-family: "Heparin Letters"; src: url("../heparin/media/letters.ttf") format("truetype"); font-display: swap; }
 
 *, *::before, *::after { box-sizing: border-box; }

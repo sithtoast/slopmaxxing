@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-project="blibbed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blibbed: a stupidly fast Doom engine, written in Blood</title>
+<meta name="description" content="A free engine for Doom, Doom II, Final Doom and Heretic on macOS, Linux and Windows. It was moved from C to Blood piece by piece, until no C was left.">
+<link rel="canonical" href="https://slopmaxxing.pro/blibbed/">
+<meta property="og:title" content="Blibbed">
+<meta property="og:description" content="A stupidly fast Doom engine, written in Blood. For macOS, Linux and Windows.">
+<meta property="og:url" content="https://slopmaxxing.pro/blibbed/">
+<meta property="og:image" content="https://slopmaxxing.pro/blibbed/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/blibbed.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <nav class="corner" aria-label="Site"><a class="home" href="../">slopmaxxing</a><a href="../changelog/blibbed/">changelog</a><a href="https://github.com/sithtoast/blibbed">github <span class="stars" data-stars="sithtoast/blibbed">1</span></a></nav>
+
+  <div class="hero">
+    <h1 class="wordmark"><button id="melt" aria-label="Blibbed. Melt it." title="melt it"><img src="media/name.png" width="183" height="54" alt="Blibbed"></button></h1>
+    <p class="lede">blood and gibbed: a stupidly <a class="stamp" href="#speed">fast</a> Doom engine, written in <a href="https://blood-lang.org">Blood</a>.<br>it plays <a class="stamp" href="#games">Doom</a>, Doom II, Final Doom and <a class="stamp" href="#games">Heretic</a> from your own copy, <a class="stamp" href="#looks">as in 1994</a> or crisper.</p>
+    <p class="status"><strong data-release="version">0.28.0</strong>, <time data-release="date" datetime="2026-12-28">28 December 2026</time>. free software, under the GPL. it comes without any games: you bring those.</p>
+
+    <div class="get" id="download">
+      <div class="tabs" role="tablist" aria-label="Download for">
+        <button role="tab" id="t-mac" aria-controls="p-mac" aria-selected="true">macOS</button>
+        <button role="tab" id="t-linux" aria-controls="p-linux">Linux</button>
+        <button role="tab" id="t-win" aria-controls="p-win">Windows</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p-mac" aria-labelledby="t-mac">
+        <a class="grab" data-release="macos-arm64.zip" href="https://github.com/sithtoast/blibbed/releases/download/v0.28.0/blibbed-0.28.0-macos-arm64.zip"><b>Download for macOS</b><span>zip, 1.5 MB</span></a>
+        <p class="needs">needs Apple silicon and macOS 15 or later. signed, and notarized by Apple. unzip it and open Blibbed.app.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-linux" aria-labelledby="t-linux">
+        <a class="grab" data-release="linux-x86_64.tar.gz" href="https://github.com/sithtoast/blibbed/releases/download/v0.28.0/blibbed-0.28.0-linux-x86_64.tar.gz"><b>Download for Linux</b><span>tar.gz, 1.7 MB</span></a>
+        <p class="needs">needs a 64-bit Intel or AMD processor with AVX2, glibc 2.34 or later, PulseAudio or PipeWire, and X11 or Xwayland. unpack it and run <span class="cmd">./blibbed</span></p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-win" aria-labelledby="t-win">
+        <a class="grab" data-release="windows-x86_64.zip" href="https://github.com/sithtoast/blibbed/releases/download/v0.28.0/blibbed-0.28.0-windows-x86_64.zip"><b>Download for Windows</b><span>zip, 1.5 MB</span></a>
+        <p class="needs">needs 64-bit Windows 10 or 11 and a processor with AVX2. it isn't signed, so Windows may warn you the first time. unzip it and open blibbed.exe.</p>
+      </div>
+      <p class="also"><a class="out" href="https://github.com/sithtoast/blibbed/releases">all releases</a><a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/playing.md">how to play</a><a class="out" href="https://github.com/sithtoast/blibbed">source code</a></p>
+    </div>
+  </div>
+
+  <section class="band" id="looks" aria-labelledby="h-looks">
+    <header><h2 id="h-looks">1994, or crispy</h2><div><p>it looks and plays as in 1994 until you press <kbd>Alt</kbd> <kbd>C</kbd>. then the picture is twice as fine, the dark comes on smoothly, and it moves as often as your screen can show.</p></div></header>
+    <div>
+      <div class="comb" id="comb"><img src="media/old.webp" width="320" height="200" alt="A red hall with candles and three horned monsters, and a big gun with fiery hands in front, in coarse pixels"><img class="over" src="media/crispy.webp" width="640" height="400" alt="The same hall, twice as fine and with smoother light"><input type="range" min="0" max="100" value="50" aria-label="How much of the picture is in Crispy mode"></div>
+      <p class="ends" aria-hidden="true"><span>crispy</span><span>1994</span></p>
+      <p class="note">drawn by Blibbed, playing <a class="out" href="https://freedoom.github.io">Freedoom</a>: a free game for Doom engines, with its own levels and monsters. <a href="media/FREEDOOM.txt">its licence</a></p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-wide">
+    <header><h2 id="h-wide">Wide</h2><div><p>in Crispy mode a wide window shows more of the level, up to 32:9, where there would be black bars. the rules, demos and saved games stay the same.</p></div></header>
+    <figure class="look"><video src="media/walk.mp4" poster="media/walk.webp" width="848" height="480" muted loop playsinline controls preload="none" aria-label="A fight with horned monsters that throw fire, in a red hall with candles"></video></figure>
+  </section>
+
+  <section class="band" id="speed" aria-labelledby="h-speed">
+    <header><h2 id="h-speed">How fast</h2><div><p>it's compared with two well-known engines that show about the same: Chocolate Doom, as in 1994, and Crispy Doom. less is better.</p></div></header>
+    <div>
+      <div class="tabs" role="tablist" aria-label="Measured on"><button role="tab" id="s-mac" aria-controls="r-mac" aria-selected="true">a Mac</button><button role="tab" id="s-win" aria-controls="r-win">a Windows PC</button></div>
+      <div class="race" role="tabpanel" id="r-mac" aria-labelledby="s-mac">
+        <div><h3>for each frame, as fast as it goes</h3>
+          <dl style="--most:1.21"><dt>Blibbed</dt><dd class="us" style="--n:.25"><span>0.25 ms</span></dd><dt>Chocolate Doom</dt><dd style="--n:.75"><span>0.75 ms</span></dd></dl>
+          <dl style="--most:1.21"><dt>Blibbed, crispy</dt><dd class="us" style="--n:.44"><span>0.44 ms</span></dd><dt>Crispy Doom</dt><dd style="--n:1.21"><span>1.21 ms</span></dd></dl></div>
+        <div><h3>of one processor core, while you play</h3>
+          <dl style="--most:38.3"><dt>Blibbed</dt><dd class="us" style="--n:8.8"><span>8.8%</span></dd><dt>Chocolate Doom</dt><dd style="--n:12.2"><span>12.2%</span></dd></dl>
+          <dl style="--most:38.3"><dt>Blibbed, crispy</dt><dd class="us" style="--n:22.1"><span>22.1%</span></dd><dt>Crispy Doom</dt><dd style="--n:38.3"><span>38.3%</span></dd></dl></div>
+        <p class="note">a MacBook Pro with an M5 Pro, at 35 frames a second as in 1994 and 120 when crispy.</p>
+      </div>
+      <div class="race" role="tabpanel" id="r-win" aria-labelledby="s-win">
+        <div><h3>for each frame, as fast as it goes</h3>
+          <dl style="--most:.72"><dt>Blibbed</dt><dd class="us" style="--n:.15"><span>0.15 ms</span></dd><dt>Chocolate Doom</dt><dd style="--n:.28"><span>0.28 ms</span></dd></dl>
+          <dl style="--most:.72"><dt>Blibbed, crispy</dt><dd class="us" style="--n:.34"><span>0.34 ms</span></dd><dt>Crispy Doom</dt><dd style="--n:.72"><span>0.72 ms</span></dd></dl></div>
+        <div><h3>of one processor core, while you play</h3>
+          <dl style="--most:17.6"><dt>Blibbed</dt><dd class="us" style="--n:3"><span>3.0%</span></dd><dt>Chocolate Doom</dt><dd style="--n:3.8"><span>3.8%</span></dd></dl>
+          <dl style="--most:17.6"><dt>Blibbed, crispy</dt><dd class="us" style="--n:11.5"><span>11.5%</span></dd><dt>Crispy Doom</dt><dd style="--n:17.6"><span>17.6%</span></dd></dl></div>
+        <p class="note">a PC with a Core Ultra 7 270K Plus, at 35 frames a second as in 1994 and 240 when crispy.</p>
+      </div>
+      <p class="note">processor time in Doom II's own demos, measured on 26 December 2026. Crispy Doom does more than Crispy mode does, also where you don't see it. the graphics chip's work isn't counted, and Linux isn't measured yet. <a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/speed.md">how it was measured</a></p>
+    </div>
+  </section>
+
+  <section class="band" id="games" aria-labelledby="h-games">
+    <header><h2 id="h-games">What it plays</h2><div><p>it finds the games you have from Steam and lets you pick one. WADs of your own go in a folder.</p></div></header>
+    <div>
+      <ul class="kinds"><li>Doom</li><li>Doom II</li><li>TNT: Evilution<small>Final Doom</small></li><li>The Plutonia Experiment<small>Final Doom</small></li><li>Heretic<small>1.3, for DOS</small></li><li>Sigil</li><li>Sigil II</li><li>DeHackEd patches</li><li>your own levels<small>for the original Doom and Doom II</small></li></ul>
+      <p class="note">add-ons that need a newer engine, such as Legacy of Rust, don't work. Heretic takes no add-ons yet.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-more">
+    <header><h2 id="h-more">What else it does</h2><div><p>at first everything is as in 1994. the rest is there when you want it.</p></div></header>
+    <div class="parts">
+      <div><h3>Plays with others</h3><p>two to four, together or against each other. players with Chocolate Doom and Crispy Doom can join, too. what you send isn't encrypted, so play with people you trust.</p></div>
+      <div><h3>Ten extras</h3><p>in Crispy mode: a crosshair, see-through fireballs, lamps that shine in the dark, Barons that bleed green, and six more.</p></div>
+      <div><h3>The graphics chip</h3><p>a trial: on a Mac and on Windows it can draw the level as fine as your window is. <kbd>Alt</kbd> <kbd>G</kbd> goes there and back.</p></div>
+      <div><h3>Your keys</h3><p>those of 1994 at first. one key changes them to <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> and the mouse, or you choose each yourself.</p></div>
+      <div><h3>Demos</h3><p>it records what you do, and plays it again. the files are those of Doom 1.9 and Heretic 1.3.</p></div>
+      <div><h3>Another game</h3><p><kbd>F10</kbd> and then <kbd>C</kbd> goes from one game to another while you play. save first.</p></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-moved">
+    <header><h2 id="h-moved">No C left</h2><div><p>it began as the C of the real engine. that was moved to Blood piece by piece, and after each piece, every frame had to match the C.</p></div></header>
+    <div class="parts">
+      <div><h3>Doom</h3><p>the demos, and scripts that open every menu, play level after level and press keys at random. every picture, and the state of every monster and door, came out the same.</p></div>
+      <div><h3>Heretic</h3><p>480 scripted games. every picture, sound, saved game and demo came out the same as the original's.</p></div>
+      <div><h3>The music</h3><p>all 137 songs of Doom, Doom II and Final Doom, four minutes of each, the same to the last sample. the FM chip that plays them is Blood, too.</p></div>
+    </div>
+    <p class="note">the window, the mouse and the sound are Blood as well. it needs no SDL and no other game library. <a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/development.md">how it was moved</a></p>
+  </section>
+
+  <section class="band" aria-labelledby="h-not">
+    <header><h2 id="h-not">Not yet</h2><div><p><a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/playing.md">how to play</a> says more about what works.</p></div></header>
+    <ul class="nope">
+      <li>Crispy mode in Heretic, and add-ons for it</li>
+      <li>the graphics chip on Linux</li>
+      <li>levels made for Boom, and those in the formats of Hexen and UDMF</li>
+      <li>the newest version of Heretic's WAD</li>
+      <li>games with others that real people have tried over the Internet. so far it was scripts.</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot"><a href="../">slopmaxxing</a> · <a href="https://github.com/sithtoast/blibbed">github</a> · <a href="https://github.com/sithtoast/blibbed/issues">report a problem</a> · <a href="https://github.com/sithtoast/blibbed/blob/main/LICENSE">GPL-2.0</a></footer>
+<script src="../js/tabs.js"></script>
+<script src="../js/blibbed.js"></script>
+</body>
+</html>

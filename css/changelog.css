@@ -12,6 +12,8 @@ body { background: linear-gradient(90deg, color-mix(in srgb, var(--ink) 9%, var(
 [data-project="heparin"] .name { font: 400 64px/.9 "Heparin Letters", ui-monospace, monospace; }
 [data-project="trinity"] .name { font: 400 72px/.8 "Jacquard 24", "Old English Text MT", serif; }
 
+[data-project="blibbed"] .name img { width: 183px; image-rendering: pixelated; }
+
 .title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.5rem; margin-top: clamp(40px, 5vw, 60px); }
 .title h1 { font-size: clamp(2.1rem, 4vw, 2.9rem); font-weight: 420; line-height: 1.1; }
 .title p { color: var(--faint); font-size: .88em; }
