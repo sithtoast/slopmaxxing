@@ -1,5 +1,5 @@
-// Puts the newest released versions on the pages: `node .github/versions.mjs`.
-// It fills in what's marked with data-release. All other words on the pages are written by hand.
+// Puts the newest released versions and the numbers of stars on the pages: `node .github/versions.mjs`.
+// It fills in what's marked with data-release or data-stars. All other words on the pages are written by hand.
 import { readFile, writeFile } from 'node:fs/promises'
 
 const PROJECTS = [
@@ -10,6 +10,8 @@ const PROJECTS = [
   ...['Ferritin', 'Angiogram', 'Korotkoff'].map(name => (
     { name, page: 'trinity/index.html', mark: `${name.toLowerCase()} `, repo: `sithtoast/${name.toLowerCase()}`, changelog: 'CHANGELOG.md', newest: newestTag })),
 ]
+
+const PAGES = ['index.html', ...new Set(PROJECTS.map(p => p.page))]
 
 const root = new URL('../', import.meta.url)
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -84,4 +86,30 @@ for (const project of PROJECTS) {
     console.error(`${project.name}: ${e.message}. Its page wasn't changed.`)
     process.exitCode = 1
   }
+}
+
+// Stars are marked with their repository, on any page. One that can't be counted keeps the number it had.
+// None at all is hidden, until there's a first one.
+const STARS = /<span class="stars" data-stars="([^"]+)"(?: hidden)?>\d+<\/span>/g
+const counted = new Map()
+for (const page of PAGES) {
+  const file = new URL(page, root), html = await readFile(file, 'utf8')
+  for (const [, repo] of html.matchAll(STARS)) {
+    if (counted.has(repo)) continue
+    counted.set(repo, null)
+    try {
+      const { stargazers_count: stars } = await ask(repo)
+      if (!Number.isInteger(stars)) throw new Error('GitHub gave no number of stars')
+      counted.set(repo, stars)
+      console.log(`${repo}: ${stars} stars`)
+    } catch (e) {
+      console.error(`${repo}: ${e.message}. Its stars weren't changed.`)
+      process.exitCode = 1
+    }
+  }
+  const filled = html.replace(STARS, (all, repo) => {
+    const stars = counted.get(repo)
+    return stars === null ? all : `<span class="stars" data-stars="${repo}"${stars ? '' : ' hidden'}>${stars}</span>`
+  })
+  if (filled !== html) await writeFile(file, filled)
 }

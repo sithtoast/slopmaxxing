@@ -36,6 +36,9 @@ button { font: inherit; font-variation-settings: inherit; color: inherit; backgr
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .out::after { content: "\2197"; margin-left: .35em; font-size: .9em; }
 .soft { color: var(--soft); }
+.stars { color: var(--faint); font-weight: 400; white-space: nowrap; }
+.stars::before { content: "\2605\00a0"; content: "\2605\00a0" / "stars: "; }
+a:hover .stars { color: inherit; }
 .defs { position: absolute; width: 0; height: 0; }
 
 /* a word printed with too much ink */

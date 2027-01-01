@@ -1,4 +1,4 @@
-# Keeps the versions on the pages up to date. To not wait for the hour:
+# Keeps the versions and the numbers of stars on the pages up to date. To not wait for the hour:
 #   gh workflow run versions.yml -R sithtoast/slopmaxxing
 name: Newest versions
 on:
@@ -23,5 +23,5 @@ jobs:
           git diff --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -am 'Newest versions'
+          git commit -am 'Newest versions and stars'
           git push
