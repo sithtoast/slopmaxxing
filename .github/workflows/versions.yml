@@ -7,14 +7,12 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
 concurrency: versions
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      GH_TOKEN: ${{ github.token }}
       GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
@@ -27,5 +25,3 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -am 'Newest versions'
           git push
-          # A push from a workflow doesn't make GitHub build the site, so ask for it.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
