@@ -1,0 +1,157 @@
+<!doctype html>
+<!-- Made by .github/changelogs.mjs. Changes made here are lost. -->
+<html lang="en" data-project="trinity">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferritin changelog</title>
+<meta name="description" content="What's new in each version of Ferritin. The latest is 0.3.5.">
+<link rel="canonical" href="https://slopmaxxing.pro/changelog/ferritin/">
+<meta property="og:title" content="Ferritin changelog">
+<meta property="og:description" content="What's new in each version of Ferritin. The latest is 0.3.5.">
+<meta property="og:url" content="https://slopmaxxing.pro/changelog/ferritin/">
+<meta property="og:image" content="https://slopmaxxing.pro/trinity/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="../../trinity/media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/changelog.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <header class="top">
+    <div class="bar"><a class="name" href="../../trinity/#ferritin"><span>Ferritin</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/ferritin">github</a></nav></div>
+    <div class="title"><h1>changelog</h1><p>8 versions · latest <a href="#v0.3.5">0.3.5</a></p></div>
+    <p class="about">what's new in each version of Ferritin, newest first. <span>it's written in <a href="https://github.com/sithtoast/ferritin/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.3.5">0.3.5</a></li><li><a href="#v0.3.4">0.3.4</a></li><li><a href="#v0.3.3">0.3.3</a></li><li><a href="#v0.3.2">0.3.2</a></li><li><a href="#v0.3.1">0.3.1</a></li><li><a href="#v0.3.0">0.3.0</a></li><li><a href="#v0.2.0">0.2.0</a></li><li><a href="#v0.1.0">0.1.0</a></li></ul></nav>
+  </header>
+  <section class="version" id="v0.3.5">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.5">0.3.5</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/0d4e62a3a7376801af57b7670c5e22198b753721">0d4e62a</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.3.5">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.3.4...v0.3.5">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>On a PC with several graphics chips, a program can choose: <code>ferritin.any.find_chips</code> gives them all, with the name, kind and maker of each, and <code>open_on</code> opens one. <code>Device.info</code> says which one a device is. With Vulkan by itself, these are <code>find_vulkan_chips</code>, <code>open_vulkan_on</code> and <code>VkDevice.info</code>.</li>
+<li><code>open</code> and <code>open_vulkan</code> pass over chips that can't draw, and only take a driver that draws with the processor if there's no chip. Until now they took the first that Vulkan had, whatever it was.</li>
+<li>With Vulkan, <code>Surface.begin</code> takes how many milliseconds it may wait for the display, as in <code>surface.begin(color, 100)</code>. On Linux, a window that nobody can see could hold up a program for a second each time. Without that number it waits up to a second as before, and on macOS always.</li>
+<li>Real graphics chips have drawn on Linux: all tests passed on one from AMD and one from Intel.</li>
+<li>The example <code>waits</code> lists the graphics chips, and measures how long a window's pictures keep a program waiting.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.4">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.4">0.3.4</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/592b90aee7e5c0db33aca47d7f1b08e88ecb7456">592b90a</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.3.4">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.3.3...v0.3.4">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Shaders that are written once can do more, with <code>compile_once</code> and <code>ferritin.shading.spirv</code>:<ul><li>Buffers can be handed to functions, and read from any place and as another type, as in <code>(const device Thing *)(buffer + 8)</code>.</li>
+<li>A fragment function can give a struct with a <code>[[color(0)]]</code>, and say how far its pixel is with <code>[[depth(any)]]</code>, <code>greater</code> or <code>less</code>. <code>ferritin.any</code> refuses a pipeline without depth for that on every system, as Metal does.</li>
+<li><code>ushort</code>, also in buffers, <code>typedef</code>, and textures with <code>access::read</code>.</li></ul></li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.3">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.3">0.3.3</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/d2ecae446634837f40c05d77e3777b1220694fc3">d2ecae4</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.3.3">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.3.2...v0.3.3">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Shaders for <code>ferritin.any</code> can be written once: <code>compile_once</code> takes them in a part of Metal's language, matrices too, and makes the SPIR-V for Vulkan itself while the program runs. What doesn't work is refused on every system, with its line. <code>compile</code> still takes both.</li>
+<li><code>ferritin.shading.spirv</code> makes SPIR-V of such shaders without a graphics chip, for programs that use Vulkan by itself.</li>
+<li>On macOS, when Metal has a lot to say about shaders that don't compile, the error of <code>Device.compile</code> has all of it. Until now, if that was more than 8 KB, the error only said that Metal gave no reason. A <code>*</code> between a matrix and a whole number was enough for that.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.2">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.2">0.3.2</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/e5d942de17cc1feb7895ff5d0ff9c5e7547523ec">e5d942d</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.3.2">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.3.1...v0.3.2">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>The experiment with Vulkan also draws on Linux, on x86-64 and ARM64, and so does <code>ferritin.any</code>: in a picture in memory, and with <code>surface</code> in a window of X11 that the program opened by itself, also with Wayland if Xwayland shows it. Ferritin opens no windows there yet, so <code>window</code> fails, and there are no keys and no mouse. A program also starts on a PC without Vulkan, where <code>open</code> fails. So far it was only tried with Vulkan that draws with the processor, and on x86-64 only by the tests.</li>
+<li>The example <code>guest</code> draws in a window of another program, on Linux and Windows.</li>
+<li>Textures can have 16 bits for each part with Vulkan and <code>ferritin.any</code> too, as they can on macOS: <code>R16</code> and <code>Rg16</code> for films with 10 bits or more, and <code>Rgba16Float</code>, which can be drawn on and holds light brighter than white. <code>write_shorts</code> and <code>write_samples</code> fill them. With Vulkan, <code>R16</code> and <code>Rg16</code> depend on the chip, and making one fails if it has none.</li>
+<li>Windows can show light brighter than white with <code>ferritin.any</code> and with Vulkan on Windows, on screens for HDR: <code>window_with</code> and <code>surface_with</code> take <code>Showing { bright: true }</code>. <code>white</code> says how much light white is there, to multiply by, as Windows lets people choose that. It's always 1 on macOS. <code>brightness</code> says how many times brighter than white the screen can be, as <code>ferritin.Window</code> does. On Windows <code>window_with</code> fails where the screen or the driver can't, and on Linux always. If HDR is turned off on Windows while such a window is open, <code>begin</code> fails until it's on again. The example <code>any_light</code> shows it.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.1">0.3.1</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/e112c0e18ee712633c6d53b42e5a2d8933ad7e0b">e112c0e</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.3.1">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.3.0...v0.3.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Textures can have smaller copies of themselves, or mipmaps, on macOS, so that they don't flicker where they're drawn small. <code>texture_with</code> makes such a texture, with <code>Extra { smaller: true }</code>, and <code>fill_smaller</code> fills the copies after the texture was written or drawn on. A shader reads them if its sampler has a <code>mip_filter</code>. Other textures stay as they were.</li>
+<li>The same on Windows, with Vulkan, and with <code>ferritin.any</code> on macOS and Windows. With Vulkan, the smooth samplers read the copies and mix the two that fit best, and those for the nearest pixel don't. <code>Device.compile</code> in <code>ferritin.any</code> says how a shader chooses on each system.</li>
+<li>On macOS, a program that writes to several buffers and textures for each picture takes less of the processor. Writes of less than 1 MB now wait for the next frame that is finished, and go to the chip together with it. What a frame shows stays the same.</li>
+<li>The same on Windows, with Vulkan and <code>ferritin.any</code>: there, five small writes for each picture took about as much of the processor as the rest of a small program, and now nearly nothing.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.0">0.3.0</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/b3035deec7a184aeaaccad99673f0b0f09334ee2">b3035de</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.3.0">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.2.0...v0.3.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>A program for Windows that uses Vulkan or <code>ferritin.any</code> now also starts on a PC without Vulkan. There, <code>open</code> and <code>open_vulkan</code> fail with an <code>Error</code>, so that the program can draw in another way. Until now Windows didn't even start it.</li>
+<li><code>ferritin.any</code> can draw in a window that the program opened by itself, with <code>Device.surface</code> and <code>Surface</code>: in a <code>HWND</code> on Windows, and with a layer on macOS. That and everything else but its own windows can be done in any thread, one at a time.</li>
+<li>A frame can have eight textures at a time with Vulkan and <code>ferritin.any</code>, where it had four, next to its four buffers. Shaders for 0.2.0 stay as they are: only textures 4 to 7 are new, and <code>Device.compile</code> says where SPIR-V finds them. <code>ferritin.any.MOST</code> is now two constants, <code>MOST_TEXTURES</code> and <code>MOST_BUFFERS</code>, and a program that uses it has to change to one of those.</li>
+<li>Pictures and textures with Vulkan and <code>ferritin.any</code> can be as big as the chip takes, up to 16384 pixels wide and high, where 4096 was the most. <code>most_pixels</code> says how many that is: 4096 with a few old chips, so ask before making a bigger one.</li>
+<li>On macOS, a surface that was resized while a window showed it no longer keeps its memory after <code>close</code>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.2.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.2.0">0.2.0</a></h2>
+        <p><time datetime="2026-12-26">26 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/29fd6abb5a8c885767298e5d9315f3c990b6e446">29fd6ab</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.2.0">code</a> <a class="out" href="https://github.com/sithtoast/ferritin/compare/v0.1.0...v0.2.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>The package is called <code>ferritin</code> now. Until now it was <code>ichor</code>, as are other projects in Blood. A program that uses it has to change the name in its <code>package.blood</code>, in its code, and in <code>allow_callbacks</code>, where it's <code>ferritin_window_closing</code>. It's at https://github.com/sithtoast/ferritin.</li>
+<li><code>draw_many</code> and <code>draw_indexed_many</code> draw the same thing many times with one call, and there's an example with ten thousand cubes.</li>
+<li><code>pipeline_with</code> makes pipelines that mix a colour with what's there, for glass, smoke, soft edges and light, with depth or without. There's an example with smoke and sparks.</li>
+<li>Textures with 16 bits: <code>R16</code> and <code>Rg16</code>, for films with 10 bits or more, and <code>Rgba16Float</code>, which can be drawn on and holds light brighter than white. <code>write_shorts</code> and <code>write_samples</code> fill them. There's an example with lamps.</li>
+<li>Windows can show light brighter than white on screens for HDR, with a surface of <code>Rgba16Float</code>. <code>Window.brightness</code> says how bright that can be.</li>
+<li>The experiment with Vulkan, on Windows only, also draws: <code>open_vulkan</code> draws triangles in a window or in a picture in memory, with shaders in SPIR-V. The window hears the keys and the mouse, with the same events as on macOS. Shaders can read up to four textures, which are written and drawn on as with Metal, and up to four buffers. Depth, mixing colours and drawing many copies work as with Metal too. The examples are <code>vulkan</code>, <code>vulkan_picture</code>, <code>vulkan_glow</code>, <code>vulkan_cube</code> and <code>vulkan_smoke</code>.</li>
+<li><code>ferritin.any</code> has one set of names for macOS and Windows, over Metal and that experiment, so that a program is the same for both, but for its shaders. The example <code>any_cube</code> is the cube.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.1.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.1.0">0.1.0</a></h2>
+        <p><time datetime="2026-12-26">26 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/ferritin/commit/c4e89cd2cee78db7d42300cb2cc6cb89733259d6">c4e89cd</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/ferritin/tree/v0.1.0">code</a></p>
+    </div></div>
+    <div class="notes">
+<p>The first release, for macOS.</p>
+<ul><li>Draws triangles with Metal, in a window or in a picture in memory.</li>
+<li>Textures of one, two or four bytes a pixel, which can be replaced for each frame, whole or in part.</li>
+<li>Textures can be drawn on, with depth or without, and then used like any other.</li>
+<li>Buffers for what is too big to hand over with each draw, which can be replaced for each frame, whole or in part, and triangles that share corners.</li>
+<li>Depth, so that what's behind something else stays hidden.</li>
+<li>Keys and the mouse: what was done with them, in order, and what is held. The mouse can be locked, to look around with it, or hidden.</li>
+<li>Text with accents that take two keys, and in languages like Japanese, with what isn't finished yet.</li>
+<li>Other threads than the first can draw, and what they draw shows without more work. Only windows are for the first.</li>
+<li>Examples: a triangle that turns, two cubes that go through each other and can be turned, fire in 256 colours, triangles that glow, and one to write in.</li>
+<li>An experiment with Vulkan, on Windows only: <code>vulkan_clear</code> clears a picture in memory and gives its pixels.</li></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot">changelogs: <a href="../bloodamp/">bloodamp</a> · <a href="../heparin/">heparin</a> · <span aria-current="page">ferritin</span> · <a href="../angiogram/">angiogram</a> · <a href="../korotkoff/">korotkoff</a> · <a href="../blibbed/">blibbed</a> · <a href="../palscape-blood/">palscape-blood</a> · <a href="../cannula/">cannula</a></footer>
+</body>
+</html>

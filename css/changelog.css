@@ -1,0 +1,59 @@
+/* The changelog pages, laid out like blood-lang.org/changelog: versions stay at the left while their notes go by. */
+body { background: linear-gradient(90deg, color-mix(in srgb, var(--ink) 9%, var(--ground)), var(--ground) 52%) var(--ground); overflow-x: clip; }
+.hot { color: var(--ink-text); }
+
+.bar { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 32px; padding-top: clamp(28px, 4.5vw, 56px); }
+.bar .corner { padding: 0; }
+.name { font-size: 1.6rem; font-weight: 640; line-height: 1; color: var(--ink); }
+.name:hover { color: var(--text); }
+[data-project="bloodamp"] .name { font: 400 3.4rem/.95 "Anton", Impact, sans-serif; text-transform: uppercase; }
+[data-project="bloodamp"] .name span { display: inline-block; filter: url(#ink); }
+/* as elsewhere, sizes that keep these letters sharp */
+[data-project="heparin"] .name { font: 400 64px/.9 "Heparin Letters", ui-monospace, monospace; }
+[data-project="trinity"] .name { font: 400 72px/.8 "Jacquard 24", "Old English Text MT", serif; }
+
+.title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.5rem; margin-top: clamp(40px, 5vw, 60px); }
+.title h1 { font-size: clamp(2.1rem, 4vw, 2.9rem); font-weight: 420; line-height: 1.1; }
+.title p { color: var(--faint); font-size: .88em; }
+.title a { color: var(--soft); }
+.title a:hover { color: var(--text); }
+.about { margin-top: .9em; max-width: 68ch; }
+.about span, .warn { color: var(--soft); }
+.warn { margin-top: .7em; max-width: 68ch; font-size: .9em; }
+.warn strong { font-weight: 500; }
+.versions { margin-top: 2em; padding-bottom: clamp(36px, 5vw, 56px); }
+.versions h2 { font-size: .74em; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.versions ul { display: flex; flex-wrap: wrap; gap: 0 1.5em; margin-top: .3em; max-width: 62rem; font-size: .84em; }
+.versions a { display: inline-block; padding: .28em 0; color: var(--soft); }
+.versions li:first-child a, .versions a:hover { color: var(--text); }
+
+.version { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 1.4rem 32px; padding: clamp(36px, 5vw, 60px) 0; border-top: 1px solid #2b2825; scroll-margin-top: 16px; }
+.rail > div { position: sticky; top: 28px; display: grid; gap: .35em; font-size: .84em; color: var(--faint); }
+.rail h2 { display: flex; flex-wrap: wrap; align-items: center; gap: .3em .7em; margin-bottom: .1em; font-size: 1.62rem; font-weight: 420; line-height: 1.2; color: var(--text); }
+.rail a { color: var(--soft); }
+.rail h2 a { color: inherit; }
+.rail a:hover, .version:target h2 a { color: var(--ink-text); }
+.rail .stamp, .breaking { font-size: .74rem; }
+.breaking { padding: 0 .45em; line-height: 1.5; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-text); border: 1px solid color-mix(in srgb, var(--ink) 60%, var(--ground)); }
+.links { display: flex; flex-wrap: wrap; gap: 0 1.3em; }
+
+.notes { min-width: 0; max-width: 74ch; color: var(--soft); }
+.notes > * + * { margin-top: 1.1em; }
+.notes > p { color: var(--text); }
+.notes h3 { font-size: 1em; font-weight: 500; letter-spacing: .05em; text-transform: uppercase; color: var(--text); }
+.notes * + h3 { margin-top: 2em; }
+.notes h3 + * { margin-top: .6em; }
+.notes h3.hot, .notes strong.hot { color: var(--ink-text); }
+.notes strong { font-weight: 500; color: var(--text); }
+.notes ol { margin: 0; padding-left: 2.4ch; }
+.notes ul > li { position: relative; padding-left: 2ch; }
+.notes ul > li::before { content: "-" / ""; position: absolute; left: 0; color: var(--ink); }
+.notes li + li, .notes li > :is(ul, ol, p, pre) { margin-top: .55em; }
+.notes code { padding: .08em .35em; background: #1c1917; color: var(--text); font: inherit; font-size: .9em; font-variation-settings: inherit; }
+.notes pre { padding: 1em 1.2em; background: var(--lift); overflow-x: auto; }
+.notes pre code { padding: 0; background: none; }
+
+@media (max-width: 860px) {
+  .version { grid-template-columns: minmax(0, 1fr); }
+  .rail > div { position: static; }
+}

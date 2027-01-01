@@ -1,0 +1,672 @@
+<!doctype html>
+<!-- Made by .github/changelogs.mjs. Changes made here are lost. -->
+<html lang="en" data-project="heparin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heparin changelog</title>
+<meta name="description" content="What's new in each version of Heparin. The latest is 0.38.2.">
+<link rel="canonical" href="https://slopmaxxing.pro/changelog/heparin/">
+<meta property="og:title" content="Heparin changelog">
+<meta property="og:description" content="What's new in each version of Heparin. The latest is 0.38.2.">
+<meta property="og:url" content="https://slopmaxxing.pro/changelog/heparin/">
+<meta property="og:image" content="https://slopmaxxing.pro/heparin/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="../../heparin/media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/changelog.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <header class="top">
+    <div class="bar"><a class="name" href="../../heparin/"><span>Heparin</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/heparin">github</a></nav></div>
+    <div class="title"><h1>changelog</h1><p>51 versions · latest <a href="#v0.38.2">0.38.2</a></p></div>
+    <p class="about">what's new in each version of Heparin, newest first. <span>it's written in <a href="https://github.com/sithtoast/heparin/blob/HEAD/heparin/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.38.2">0.38.2</a></li><li><a href="#v0.38.1">0.38.1</a></li><li><a href="#v0.38.0">0.38.0</a></li><li><a href="#v0.37.3">0.37.3</a></li><li><a href="#v0.37.2">0.37.2</a></li><li><a href="#v0.37.1">0.37.1</a></li><li><a href="#v0.37.0">0.37.0</a></li><li><a href="#v0.36.2">0.36.2</a></li><li><a href="#v0.36.1">0.36.1</a></li><li><a href="#v0.36.0">0.36.0</a></li><li><a href="#v0.35.1">0.35.1</a></li><li><a href="#v0.35.0">0.35.0</a></li><li><a href="#v0.34.0">0.34.0</a></li><li><a href="#v0.33.1">0.33.1</a></li><li><a href="#v0.33.0">0.33.0</a></li><li><a href="#v0.32.0">0.32.0</a></li><li><a href="#v0.31.0">0.31.0</a></li><li><a href="#v0.30.1">0.30.1</a></li><li><a href="#v0.30.0">0.30.0</a></li><li><a href="#v0.29.0">0.29.0</a></li><li><a href="#v0.28.0">0.28.0</a></li><li><a href="#v0.27.0">0.27.0</a></li><li><a href="#v0.26.0">0.26.0</a></li><li><a href="#v0.25.1">0.25.1</a></li><li><a href="#v0.25.0">0.25.0</a></li><li><a href="#v0.24.0">0.24.0</a></li><li><a href="#v0.23.0">0.23.0</a></li><li><a href="#v0.22.0">0.22.0</a></li><li><a href="#v0.21.0">0.21.0</a></li><li><a href="#v0.20.0">0.20.0</a></li><li><a href="#v0.19.0">0.19.0</a></li><li><a href="#v0.18.0">0.18.0</a></li><li><a href="#v0.17.0">0.17.0</a></li><li><a href="#v0.16.0">0.16.0</a></li><li><a href="#v0.15.2">0.15.2</a></li><li><a href="#v0.15.1">0.15.1</a></li><li><a href="#v0.15.0">0.15.0</a></li><li><a href="#v0.14.0">0.14.0</a></li><li><a href="#v0.13.0">0.13.0</a></li><li><a href="#v0.12.0">0.12.0</a></li><li><a href="#v0.11.2">0.11.2</a></li><li><a href="#v0.11.1">0.11.1</a></li><li><a href="#v0.11.0">0.11.0</a></li><li><a href="#v0.10.0">0.10.0</a></li><li><a href="#v0.9.0">0.9.0</a></li><li><a href="#v0.8.0">0.8.0</a></li><li><a href="#v0.7.0">0.7.0</a></li><li><a href="#v0.6.0">0.6.0</a></li><li><a href="#v0.5.1">0.5.1</a></li><li><a href="#v0.5.0">0.5.0</a></li><li><a href="#v0.4.0">0.4.0</a></li></ul></nav>
+  </header>
+  <section class="version" id="v0.38.2">
+    <div class="rail"><div>
+        <h2><a href="#v0.38.2">0.38.2</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2026-12-31">31 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/187ca796a96c4ab443f9e884ce5c06e02dc17adf">187ca79</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.38.2">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.38.1...v0.38.2">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Only the manual is new: Plex does show the tuner's shows as HD, but not before it has read its guide again.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.38.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.38.1">0.38.1</a></h2>
+        <p><time datetime="2026-12-31">31 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/4ff75795063a269f766b3fcab44b3beb4d712f22">4ff7579</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.38.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.38.0...v0.38.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Plex showed all channels from the tuner as SD, as it was never told otherwise. Heparin now says which ones are HD, in the list of channels and for each show in the guide. It goes by the picture a channel had when it was last on. One that was never on counts as HD, unless its name says SD. Have Plex look for the channels again and refresh its guide after the update.</li>
+<li>The tuner works with a real Plex: it found the channels, read the guide and played them. Until Plex has read the guide, it may only show a gray screen. The manual says so now, and what to do if the new tuner isn't in the list at first.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.38.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.38.0">0.38.0</a></h2>
+        <p><time datetime="2026-12-31">31 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/812c4e5b19646df1ef834f0940abfdcf7d9a4ff1">812c4e5</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.38.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.37.3...v0.38.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: Heparin can act as a TV tuner, so that Plex can show and record your channels. It's off until you switch it on under <strong>Settings &gt; Live TV in Plex</strong>, which also says what that opens to others at home. <a href="https://github.com/sithtoast/heparin/blob/HEAD/heparin/README.md#live-tv-in-plex">The manual</a> says how to add it in Plex. <strong>It hasn't been tried with a real Plex yet.</strong></li>
+<li>New on the Channels page, once that's on: a <strong>Plex</strong> button for each channel, and <strong>For Plex</strong> for many at once. Your own channels and the guide channel can be chosen, too.</li>
+<li>Plex gets a guide of its own with just those channels. Times without listings are filled, as Plex may leave out a channel that has none.</li>
+<li>Nothing changes without Plex: Heparin watches and records by itself, as before.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.37.3">
+    <div class="rail"><div>
+        <h2><a href="#v0.37.3">0.37.3</a></h2>
+        <p><time datetime="2026-12-31">31 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/dc37823b7565f072877ee975ed7dbd79aa4a3b29">dc37823</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.37.3">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.37.2...v0.37.3">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: the container is on GitHub's registry, as <code>ghcr.io/sithtoast/heparin</code>, so Unraid can look for new versions and install them. If you made yours from a file, put that name with <code>:latest</code> in <strong>Repository</strong> once.</li>
+<li>The licenses of all that's in the container are in it, too, and notes about the computer that built it no longer are.</li>
+<li>The README is new, with pictures and measured speed. The manual no longer says that Plex takes playlists, as it doesn't.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.37.2">
+    <div class="rail"><div>
+        <h2><a href="#v0.37.2">0.37.2</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/f2f95fa45921ff0960073c8d4928d6c06a9afe78">f2f95fa</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.37.2">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.37.1...v0.37.2">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Korotkoff can check a FLAC file's sound against the sum in it. Heparin doesn't use that yet, so nothing changes for you.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.37.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.37.1">0.37.1</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/69c709bd9cf0006709225440d5a2dd0cb68b4eb6">69c709b</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.37.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.37.0...v0.37.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Films of yours with FLAC sound of 32 bits play. Until now that was refused.</li>
+<li>Sound is decoded by Korotkoff 0.5.0. Everything else sounds as before.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.37.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.37.0">0.37.0</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/2d2185cea6269dc66d27fc113c0c91f7be94f516">2d2185c</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.37.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.36.2...v0.37.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>What opens film files is now a package of its own, Cannula, which Bloodamp can use as well. About lists it.</li>
+<li>MPEG-4 films in MKV that are of the simplest kind (Simple Profile) can be shown, too.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.36.2">
+    <div class="rail"><div>
+        <h2><a href="#v0.36.2">0.36.2</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/8ef3dcb057caf6416115baeaab36cdadbeda6173">8ef3dcb</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.36.2">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.36.1...v0.36.2">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: Heparin is on <a href="https://github.com/sithtoast/heparin">GitHub</a>, under the GNU General Public License, version 3 or later.</li>
+<li>Fixed: at the very first start, it no longer needs a settings file. If there's none with that name, Heparin makes it.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.36.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.36.1">0.36.1</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/f214e1ce4cadda68b6216a84399bb90dd174a915">f214e1c</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.36.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.36.0...v0.36.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Fixed: when a browser can't decode a channel, the Watch page no longer starts it over and over. After four refusals within about a minute it says so, and only tries again every half minute.</li>
+<li>New: Firefox on Linux then also says what helps. It has no H.264 decoder of its own there, and the one that comes with Fedora can't play many TV channels. <code>libavcodec-freeworld</code> from RPM Fusion can.</li>
+<li>New: the log has the browser's own reason, and which kind of video it was.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.36.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.36.0">0.36.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/a85972611aa0d040a7391562f61624df1a84d63e">a859726</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.36.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.35.1...v0.36.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: a colored badge in the player says whose video chip works for what you watch: green for NVIDIA, red for AMD, blue for Intel and light gray for Apple. With <code>encoding only</code>, the processor decodes the film and the chip does the rest. There's none when no chip is used, as on channels that are passed on as they come. It's on the Watch page, in the full-screen panel and in the Apple TV app. AMD's and Intel's colors are ready, but Heparin doesn't use their chips yet.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.35.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.35.1">0.35.1</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/a567c2257647d7f9e2892b15e60825d54eca628a">a567c22</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.35.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.35.0...v0.35.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Fixed: big films from a friend's Plex server, such as copies of Blu-rays in VC-1, often didn't begin when you came to the channel in the middle of them. It said “it takes too long” or “the server doesn't answer”, though the film was on its way. Heparin now first fetches what it needs to begin, and waits up to 36 seconds as long as the connection is fast enough for the film.</li>
+<li>New: if the connection is too slow for a film, it says so after 12 seconds, with both speeds: “the server sends only about 13 Mbit/s, and this film needs 29”.</li>
+<li>Fixed: while the next film was got ready, the one that was on could run out if a friend's connection was only just fast enough. What's on now comes first. Some parts of a film were also fetched twice.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.35.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.35.0">0.35.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/e0ee9170449710bf13ef826be812091598048585">e0ee917</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.35.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.34.0...v0.35.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: <strong>My channels</strong> has a list, <strong>Plex connections</strong>. For your own Plex server and each one that's shared with you and in use, it says whether it answers, and what's playing from it on which channel. The servers are only asked when you open the page or press <strong>Check again</strong>.</li>
+<li>Fixed: MKV files made from old Xvid and DivX films can be shown. Before, it said “its pictures are XVID of a kind that can't be shown yet”. Such files have an old name for MPEG-4, and their times in another order. Files that were left out for it are looked at again.</li>
+<li>Fixed: while a channel waits for a film from a friend's server and shows “In a moment”, it sent its picture a little too slowly. Players could stop for a moment, or the channel began anew.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.34.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.34.0">0.34.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/fb9434473fd99e402e5389c8fa75b06461af1393">fb94344</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.34.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.33.1...v0.34.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: on your own channels, a badge says where the film or episode comes from: <code>Folder</code>, <code>Plex</code>, or <code>Shared by</code> and who that is. It's next to the badges for video and sound, on the Watch page, in the panel that <strong>Info</strong> or the <code>i</code> key brings up in full screen, and on Apple TV. The app doesn't have to be updated for it.</li>
+<li>Fixed: when a friend's Plex server answers that it can't send a film (error 500, for example), and the channel has nothing of yours to show instead, it goes on with the next film after some seconds. Until now it said so on a card for as long as the film would have taken, and asked that server again every 30 seconds. As before, the film is left out for a day and then gets another chance.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.33.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.33.1">0.33.1</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/4ae8b3853b2b27876f03e81ffec62d8fc78ee6b8">4ae8b38</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.33.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.33.0...v0.33.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Fixed: a film that's there more than once, in two Plex libraries or in several versions, was listed with the kinds of all its files, but the channel got only the first of them. A channel for VC-1 could so say that nothing in it is of the right kind. Now it gets the file that fits. Channels that say so have to be made again once.</li>
+<li>New: a channel says what kinds of files it leaves out.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.33.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.33.0">0.33.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/69ba36ae7aa144808edd35620d8c0cdef320c95c">69ba36a</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.33.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.32.0...v0.33.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: a channel can show only some kinds of files, such as those in VC-1, with DTS sound, or in MKV. That's handy for trying out what your video chip can do. The page with all films and shows has lists for the kinds of video, sound and file, and a channel that you make there keeps to what you chose, also within a show. For channels that you have already it's under <strong>My channels &gt; Edit &gt; Kinds of files</strong>. With Plex, the lists appear after Heparin has looked through your films again, which it does once by itself when you open My channels.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.32.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.32.0">0.32.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/60db934c4999db07ecdbf0fe4a43b0050f9b0bfb">60db934</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.32.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.31.0...v0.32.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: when a film or an episode on one of your own channels can't be played, Heparin says what's on instead, and why. The Watch page and the panel over the picture have it for as long as it's so. <strong>My channels &gt; Replaced</strong> lists what happened in the last 30 days, and the log has each one once. Until now, the log only had it for films that others share, and for your own files the reason was lost.</li>
+<li>New: the player on the Watch page can have icons instead of words on its buttons: <strong>Settings &gt; Watching</strong>.</li>
+<li>New: <strong>Last channel</strong> in the player goes back to the channel you watched before, and pressing it again goes forth. The <code>l</code> key does the same. On Apple TV, the player's bar has a button for it.</li>
+<li>Changed: a file that's missing or damaged is called that. Until now, a damaged MP4 was called an MKV.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.31.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.31.0">0.31.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/279cac04d5262c378eca8cc15b18769c7bc19958">279cac0</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.31.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.30.1...v0.31.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: in the container, an NVIDIA chip also decodes your films in MPEG-4 (DivX and Xvid), VC-1 and VP9, if it can. That leaves the processor more time. Newer chips do VP8 and AV1, too. If the chip can't do a film, or stops on the way, Heparin goes on without it, and nothing should be missing. So far this was only tested with a made-up driver, and not with a real chip. If a film looks wrong now, please say which.</li>
+<li><strong>Settings &gt; About</strong> has the added kinds after &quot;It decodes&quot;.</li>
+<li>On a Mac, films are decoded as before, and look the same to the last bit.</li>
+<li>Angiogram is 0.6.0, which can also encode AV1 with an RTX 40 or newer. Heparin doesn't use that.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.30.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.30.1">0.30.1</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/15007dd90fc87b3de8d814c4c769a50087aaa843">15007dd</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.30.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.30.0...v0.30.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Changed: Angiogram is 0.5.1, which reaches NVIDIA's driver in another way, so that other projects can build it for Linux, too. Nothing should look different.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.30.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.30.0">0.30.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/125c84384a35fc5d4a1e83f2090a4b3571e28f83">125c843</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.30.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.29.0...v0.30.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: small badges say what kind of video and sound is playing, such as <code>1080i</code>, <code>MPEG-2</code> and <code>AC-3 5.1</code>, with <code>4K</code> and <code>HDR</code> where that's so. They're below the title on the Watch page, and in the panel that <strong>Info</strong> or the <code>i</code> key brings up in full screen. On Apple TV, <strong>What's on</strong> in the player's bar shows them. They're about what the channel sends or what your file is, and change with each film. <code>converted</code> after them means that Heparin converts the video, as browsers can't play it as it comes.</li>
+<li>The NVIDIA chip is confirmed now: with a Quadro P2000 on Unraid, the guide channel and a channel of films play smoothly.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.29.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.29.0">0.29.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/f31325b3d871ee2d778de1af0141092832532d1f">f31325b</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.29.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.28.0...v0.29.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Changed: the decoders for AV1, VP9, VP8 and H.265 without a video chip are part of Angiogram now, which is 0.5.0, and no longer of films. Your films look the same, to the last bit.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.28.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.28.0">0.28.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/0b5666bec1ab348cdb52c76388f313b2c17ded0c">0b5666b</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.28.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.27.0...v0.28.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Changed: films with AAC+ sound (HE-AAC) have their high tones now, and those with version 2 of it are in stereo. Until now they sounded dull.</li>
+<li>Changed: Dolby, MP2 and MP3 sound of channels is decoded by Korotkoff, as that of films already was. Until now, a second copy of the same decoders did it. It sounds the same, to the last bit.</li>
+<li>Korotkoff is 0.4.0 now, which has both what the published 0.3.0 can do and the AAC encoder that was only in Heparin.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.27.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.27.0">0.27.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/16c002ddec7a6b31beffa8c31a15a5fd127d11b4">16c002d</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.27.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.26.0...v0.27.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: <strong>Settings &gt; About</strong> says which video chip is used, what it decodes and encodes, and in the container which driver it has. It also has the version of Blood that Heparin is made with, and those of the Blood packages in it. The log has the same when Heparin starts.</li>
+<li>New: when a server has NVIDIA's driver but the container can't reach it, About and the log say that <code>--runtime=nvidia</code> is missing.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.26.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.26.0">0.26.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/6af3b8fb6575a687843598f8ec4dc49fcbf5ccdb">6af3b8f</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.26.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.25.1...v0.26.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: in a container on Linux, Heparin can convert video with an NVIDIA chip. With one, there's also the guide channel, channels of your own films, and channels in MPEG-2 or HEVC in browsers and in the app. On Unraid, it only takes <code>--runtime=nvidia</code> in the container's Extra Parameters; the README has the steps. So far this was tested with a made-up driver, and not with a real chip.</li>
+<li>New: in the container, the log and the bottom of the Settings page say which chip converts video, or why none can. Without one, everything else goes on as before.</li>
+<li>New: Unraid's template has a field for the folder with your own films.</li>
+<li>Changed: when a channel can't be converted for a browser, the Watch page says so on every kind of computer, and points to the log. Until now, a Mac could show a player error instead.</li>
+<li>On a Mac, video is converted as before.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.25.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.25.1">0.25.1</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/19fdc20cdcbdfa227d8d5d73c67e5393d3359a4b">19fdc20</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.25.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.25.0...v0.25.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Fixed: Unraid could look for the container's image on Docker Hub, where it isn't, although it had been loaded from the file. The image had two names, and Unraid only looks at the first.</li>
+<li>New: the image has Unraid's template in it, so there's only one file to copy. The README has the command.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.25.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.25.0">0.25.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/52daacf14f72b9ce9426f66bdb7b8bfa51ad3e2d">52daacf</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.25.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.24.0...v0.25.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: in a container on Linux, channels with Dolby (AC-3 and E-AC-3), MP2 or MP3 sound have sound in browsers and in the app, too. Until now they were silent there. The AAC that this takes comes from an encoder of its own, all in Blood. On a Mac, macOS goes on doing that.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.24.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.24.0">0.24.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/0c4cc063118e5d91b1ff423c923ef9cdcd2e81bc">0c4cc06</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.24.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.23.0...v0.24.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: Heparin runs in a container on Linux with an Intel or AMD processor, such as on Unraid. The README says how to build it and set it up. It has everything that needs no converting: playlists, guides, watching, going back, recording, and the pages. It can't convert yet, so there's no guide channel and there are no channels of your own films there, browsers can't show channels in MPEG-2 or HEVC, and they play channels with Dolby or MP2 sound without sound. The page says so when that happens. Other players get all channels as they are. The Mac version still has all of it.</li>
+<li>New: Settings, My channels and the log can be opened from other computers with a password, if the program is started with one in <code>HEPARIN_PASSWORD</code>. Without one, they stay on this computer as before.</li>
+<li>Fixed: a browser that joined just as a channel changed its kind of sound or picture could get a stream that it couldn't play, and had to start again.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.23.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.23.0">0.23.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/dbd0850828ebcdfb624729671549ea3b0453deae">dbd0850</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.23.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.22.0...v0.23.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: <strong>Channels &gt; Change names</strong> takes a phrase out of many names at once, or puts another in its place, such as <code>US Some Channel</code> to <code>Some Channel</code>. Only whole words count, you see all names before anything changes, and <strong>Go back to the names before</strong> undoes it.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.22.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.22.0">0.22.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/d81d0a091202958eb7b7811b8b2866159cc09f6b">d81d0a0</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.22.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.21.0...v0.22.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: the Channels page can show only the channels that got no number from a provider's list, to hide them together. After <strong>Numbers from a list</strong>, choose <strong>Without a number from the list</strong> above the channels, or press the button for it in the list's window before any number is set.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.21.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.21.0">0.21.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/63357f323cf2e3718f38975c587b7219b5f29de6">63357f3</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.21.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.20.0...v0.21.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: the addresses of playlists and guides are covered on the Settings page, as they often have a password. <strong>Show</strong> next to each one uncovers it, until you save or load the page again. Files on this computer can still be read.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.20.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.20.0">0.20.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/cf99cdb1d5d420eeac2c743ea1cdcdb381abee72">cf99cdb</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.20.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.19.0...v0.20.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: <strong>Channels &gt; Numbers from a list</strong> gives your channels the numbers of a provider's list. Choose the provider's PDF or a text file, or paste the list. The program finds your channels in it by name, and shows each one with its old and new number before anything changes. Matches that it isn't sure of are marked and not ticked.</li>
+<li>New: <strong>Go back to the numbers before</strong> in the same place undoes that.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.19.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.19.0">0.19.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/8fa6a27c43146643f7bbcc8d7fa44789599935ff">8fa6a27</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.19.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.18.0...v0.19.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: several playlists at once, also from different providers. <strong>Settings &gt; Channels &gt; Add another playlist</strong> gives each one a name, its own guide, its own groups, and how many channels its provider allows at the same time. Channels and numbers of the first one stay as they are.</li>
+<li>New: with several playlists, the Channels page can show the channels of one of them, and says which one a channel is from. The same channel of another playlist can be a backup, under <strong>Edit</strong>.</li>
+<li>When a playlist can't be read, the others go on, and it keeps the channels that it had.</li>
+<li>Guides packed as <code>.xml.gz</code> worked before, but Settings didn't say so. Now it does.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.18.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.18.0">0.18.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/021c0976e29a3b6ad4f1f9f069b52ab1a0e3936b">021c097</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.18.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.17.0...v0.18.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: the pages look like an Amiga's desktop. Everything is in windows, and the Watch page has one with a clock. Long texts, such as what a show is about and the help in Settings, are in a plainer font.</li>
+<li>New: themes for the pages, under <strong>Settings &gt; These pages</strong>: <strong>Amiga</strong>, <strong>Hot Dog Stand</strong>, <strong>Satellite box</strong>, <strong>Web on TV</strong>, <strong>Early recorder</strong>, and <strong>Clean</strong>, which is close to how they looked before. You see one as soon as you choose it, and it stays for every device once you save.</li>
+<li>Changed: on a computer, the buttons for the picture are below it and always there, instead of over it. In full screen and on a phone they still come up over it.</li>
+<li>Changed: with a wide window, Settings, Recordings, Channels and My channels use the width, with windows side by side.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.17.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.17.0">0.17.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/6b0248fe1cf4109103b02acbc4363a6a85a29138">6b0248f</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.17.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.16.0...v0.17.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: a <strong>Guide</strong> page with all channels by time, up to two weeks ahead. Choose a show to read what it's about, and record it or every episode of it. What's planned is marked, and can be taken out there too.</li>
+<li>New: the same guide in the app for iPhone, iPad and Apple TV, with recording. For that, <strong>Let them change channels and recordings</strong> has to be on in the settings.</li>
+<li>New: the guide channel can have another look, chosen on the Settings page: <strong>Hot Dog Stand</strong>, <strong>Satellite box</strong> or one of the two new ones. It changes while someone watches.</li>
+<li>New: two looks, also for what's on over the picture: <strong>Web on TV</strong>, like the boxes that put the web on TVs around 2000, and <strong>Early recorder</strong>, like the first recorders with a hard disk.</li>
+<li>Fixed: on Apple TV, what a show is about could end after one line.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.16.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.16.0">0.16.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/86f9c5ff747d853bf13a3de7a5c867b68210a858">86f9c5f</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.16.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.15.2...v0.16.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: <strong>Hot Dog Stand</strong>, a fourth look for what's on over the picture, in the red, yellow and black of Windows 3.1. It's in the browser and the Apple TV app, and is chosen on the Settings page.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.15.2">
+    <div class="rail"><div>
+        <h2><a href="#v0.15.2">0.15.2</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/e839b34e8b35d6e67f8e4c9b53a2051a7bacb6e9">e839b34</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.15.2">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.15.1...v0.15.2">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Changed: the Amiga window with what's on is centered.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.15.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.15.1">0.15.1</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/14af012ed758590952d227578a7848bf0bd50eeb">14af012</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.15.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.15.0...v0.15.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: <strong>Info</strong>, or the <code>i</code> key, brings up what's on in full screen, with what it's about, and puts it away again. On Apple TV, <strong>What's on</strong> in the player's bar does it.</li>
+<li>Changed: what's on takes less room. By itself it leaves out what it's about, and it waits while the controls are there.</li>
+<li>Changed: the controls take one row in full screen, where they fit.</li>
+<li>Fixed: the controls stayed over the picture after a click on one of them.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.15.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.15.0">0.15.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/9334c63af22a4add6e0ac610c80499256aca7066">9334c63</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.15.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.14.0...v0.15.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: three looks for what's on over the picture, chosen on the Settings page: <strong>Amiga</strong>, like the guide channel, <strong>Satellite box</strong> and <strong>Clean</strong>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.14.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.14.0">0.14.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/22d77a259210b4fd05a8e0ca19b79c846163071e">22d77a2</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.14.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.13.0...v0.14.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: the name and number of the episode, what it's about, its date, rating, genres and a picture, from Plex, <code>.nfo</code> files and your provider's guide. They're on the Watch page, in the app and in the guide for other players.</li>
+<li>New: in full screen and on Apple TV, they're shown over the picture when something begins.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.13.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.13.0">0.13.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/d00c69f0bf5d8f21fcc3b41c90af34c4c9b1e22c">d00c69f</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.13.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.12.0...v0.13.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: channels from files show VC-1. Files that were left out for it are looked at again.</li>
+<li>Fixed: damaged MPEG-4 could crash the program that reads it.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.12.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.12.0">0.12.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/603d1de1e409f9350052a16976af0122cf8a0bcb">603d1de</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.12.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.11.2...v0.12.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: channels from files show MPEG-4 (DivX and Xvid). Files that were left out for it are looked at again.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.11.2">
+    <div class="rail"><div>
+        <h2><a href="#v0.11.2">0.11.2</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/143684ffe84e5c4b3785555b22213deaeaf5972e">143684f</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.11.2">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.11.1...v0.11.2">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: channels from files play MP2 sound. Files that were left out for it are looked at again.</li>
+<li>Fixed: MP2 sound with a low bit rate was decoded wrongly.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.11.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.11.1">0.11.1</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/44484b5f420e180e39ed03c805aac7ed8c5a7935">44484b5</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.11.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.11.0...v0.11.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Changed: the sound decoders are packages of their own, <code>korotkoff</code> and <code>korotkoff_lgpl</code>. Nothing sounds different.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.11.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.11.0">0.11.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/10e5152e6371a299f4d7d6d9064a7a9fd67bcf10">10e5152</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.11.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.10.0...v0.11.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: a page for each category, with Plex's posters, filters by tag, tags of your own, and folders that you add by hand.</li>
+<li>New: programming blocks of several shows in an order of their own, with several episodes in a row.</li>
+<li>Changed: scans start where you ask for them, and each channel is saved by itself.</li>
+<li>Changed: the page says why files are left out, and a slow Plex server no longer counts against a file.</li>
+<li>Fixed: when someone else's server couldn't send a file, the guide named a show that wasn't the one playing.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.10.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.10.0">0.10.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/6c3c1aa1e5578b9c61d44bbafd21ea43c8fb47b5">6c3c1aa</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.10.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.9.0...v0.10.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: libraries that others share with you on Plex, once you pick them. What's shared is never recorded, and plays on one channel at a time.</li>
+<li>New: bars that show how far looking for titles is, and looking at the files of each channel.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.9.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.9.0">0.9.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/39965e127bd40154190f789f97f0f6d27c59ddbe">39965e1</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.9.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.8.0...v0.9.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: sign in with Plex, on Plex's own page. Your servers are found by themselves.</li>
+<li>New: what isn't on this computer plays straight from your Plex server.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.8.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.8.0">0.8.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/b560f494da8483fafe32fabd3c76e0231dd90f13">b560f49</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.8.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.7.0...v0.8.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: the page <strong>My channels</strong>, with what's coming up on all of them and the set times of the week.</li>
+<li>New: suggestions for channels by genre, network, decade and collection.</li>
+<li>New: channels of single films, and shows that take turns.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.7.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.7.0">0.7.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/55befb7b01109f7baea43b5030fa97d91ee98346">55befb7</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.7.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.6.0...v0.7.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: channels from folders can have several folders, set times, marathons and round starting times.</li>
+<li>New: ads and trailers between films and during them, and a logo in the corner.</li>
+<li>New: the guide channel has a live picture.</li>
+<li>Fixed: the guide channel left out the channels from folders.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.6.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.6.0">0.6.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/13593513cefb3822ffee1963396f585ca73c8825">1359351</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.6.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.5.1...v0.6.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: a folder with films or episodes is a channel that shows them round the clock.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.5.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.5.1">0.5.1</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/7119e121743c2fe2de58f678dc9be2c53a888b52">7119e12</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.5.1">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.5.0...v0.5.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Changed: the guide channel looks like an Amiga from 1987.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.5.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.5.0">0.5.0</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/9454a0b0e17721b59ac3c0044da707b73985705c">9454a0b</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.5.0">code</a> <a class="out" href="https://github.com/sithtoast/heparin/compare/v0.4.0...v0.5.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: a guide channel that shows what's on, as on old cable TV. It can play your own music.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.4.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.4.0">0.4.0</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/heparin/commit/c3ae3c0ba8da4e16d820e0d3a2c4b040589f7c91">c3ae3c0</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/heparin/tree/v0.4.0">code</a></p>
+    </div></div>
+    <div class="notes">
+<p>The first version with a number.</p>
+<ul><li>New: pause and go back in live TV.</li>
+<li>New: an app for iPhone, iPad and Apple TV.</li></ul>
+    </div>
+  </section>
+  <section class="version">
+    <div class="rail"><div>
+        <h2>Before that</h2>
+        <p>26 December 2026 to 27 December 2026</p>
+    </div></div>
+    <div class="notes">
+<ul><li>The program was called <code>station</code>, and then got the name Heparin.</li>
+<li>Recording by time and from the guide.</li>
+<li>Pages to watch, choose channels, change settings and read the log.</li>
+<li>Your provider's playlist and guide, with every channel kept going through outages.</li></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot">changelogs: <a href="../bloodamp/">bloodamp</a> · <span aria-current="page">heparin</span> · <a href="../ferritin/">ferritin</a> · <a href="../angiogram/">angiogram</a> · <a href="../korotkoff/">korotkoff</a> · <a href="../blibbed/">blibbed</a> · <a href="../palscape-blood/">palscape-blood</a> · <a href="../cannula/">cannula</a></footer>
+</body>
+</html>

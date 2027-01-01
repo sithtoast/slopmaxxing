@@ -1,6 +1,7 @@
 // Puts the newest released versions and the numbers of stars on the pages: `node .github/versions.mjs`.
 // It fills in what's marked with data-release or data-stars. All other words on the pages are written by hand.
 import { readFile, writeFile } from 'node:fs/promises'
+import { ask, dayInWords, get } from './github.mjs'
 
 const PROJECTS = [
   { name: 'Bloodamp', page: 'bloodamp/index.html', repo: 'sithtoast/bloodamp', changelog: 'CHANGELOG.md', newest: newestRelease },
@@ -14,18 +15,6 @@ const PROJECTS = [
 const PAGES = ['index.html', ...new Set(PROJECTS.map(p => p.page))]
 
 const root = new URL('../', import.meta.url)
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-
-async function get(url, headers = {}) {
-  const answer = await fetch(url, { headers: { 'User-Agent': 'site-versions', ...headers }, signal: AbortSignal.timeout(20_000) })
-  if (!answer.ok) throw new Error(`${url} answered ${answer.status}`)
-  return answer
-}
-
-async function ask(path) {
-  const token = process.env.GITHUB_TOKEN
-  return (await get(`https://api.github.com/repos/${path}`, token ? { Authorization: `Bearer ${token}` } : {})).json()
-}
 
 const last = names => names.filter(t => /^\d+\.\d+\.\d+$/.test(t)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true })).at(-1)
 
@@ -49,9 +38,9 @@ async function newestTag(repo) {
 async function dayOf({ repo, changelog }, version) {
   const text = await (await get(`https://raw.githubusercontent.com/${repo}/v${version}/${changelog}`)).text()
   const line = text.split('\n').find(l => l.startsWith(`## ${version} `))
-  const day = line?.match(/\b(\d{4})-(\d\d)-(\d\d)\b/)
-  if (!day || !MONTHS[day[2] - 1]) throw new Error(`${changelog} has no day for ${version}`)
-  return { iso: day[0], words: `${+day[3]} ${MONTHS[day[2] - 1]} ${day[1]}` }
+  const day = line?.match(/\b\d{4}-\d\d-\d\d\b/)?.[0]
+  if (!day) throw new Error(`${changelog} has no day for ${version}`)
+  return { iso: day, words: dayInWords(day) }
 }
 
 function fill(html, { repo, mark = '' }, version, files, day) {

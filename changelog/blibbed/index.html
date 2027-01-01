@@ -1,0 +1,499 @@
+<!doctype html>
+<!-- Made by .github/changelogs.mjs. Changes made here are lost. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blibbed changelog</title>
+<meta name="description" content="What's new in each version of blibbed. The latest is 0.28.0.">
+<link rel="canonical" href="https://slopmaxxing.pro/changelog/blibbed/">
+<meta property="og:title" content="blibbed changelog">
+<meta property="og:description" content="What's new in each version of blibbed. The latest is 0.28.0.">
+<meta property="og:url" content="https://slopmaxxing.pro/changelog/blibbed/">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/changelog.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <header class="top">
+    <div class="bar"><a class="name" href="https://github.com/sithtoast/blibbed"><span>blibbed</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/blibbed">github</a></nav></div>
+    <div class="title"><h1>changelog</h1><p>31 versions · latest <a href="#v0.28.0">0.28.0</a></p></div>
+    <p class="about">what's new in each version of blibbed, newest first. <span>it's written in <a href="https://github.com/sithtoast/blibbed/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.28.0">0.28.0</a></li><li><a href="#v0.27.1">0.27.1</a></li><li><a href="#v0.27.0">0.27.0</a></li><li><a href="#v0.26.1">0.26.1</a></li><li><a href="#v0.26.0">0.26.0</a></li><li><a href="#v0.25.1">0.25.1</a></li><li><a href="#v0.25.0">0.25.0</a></li><li><a href="#v0.24.0">0.24.0</a></li><li><a href="#v0.23.0">0.23.0</a></li><li><a href="#v0.22.0">0.22.0</a></li><li><a href="#v0.21.0">0.21.0</a></li><li><a href="#v0.20.0">0.20.0</a></li><li><a href="#v0.19.0">0.19.0</a></li><li><a href="#v0.18.0">0.18.0</a></li><li><a href="#v0.17.0">0.17.0</a></li><li><a href="#v0.16.0">0.16.0</a></li><li><a href="#v0.15.0">0.15.0</a></li><li><a href="#v0.14.0">0.14.0</a></li><li><a href="#v0.13.0">0.13.0</a></li><li><a href="#v0.12.0">0.12.0</a></li><li><a href="#v0.11.0">0.11.0</a></li><li><a href="#v0.10.0">0.10.0</a></li><li><a href="#v0.9.0">0.9.0</a></li><li><a href="#v0.8.0">0.8.0</a></li><li><a href="#v0.7.0">0.7.0</a></li><li><a href="#v0.6.0">0.6.0</a></li><li><a href="#v0.5.0">0.5.0</a></li><li><a href="#v0.4.0">0.4.0</a></li><li><a href="#v0.3.0">0.3.0</a></li><li><a href="#v0.2.0">0.2.0</a></li><li><a href="#v0.1.0">0.1.0</a></li></ul></nav>
+  </header>
+  <section class="version" id="v0.28.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.28.0">0.28.0</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/9c8343366ae2d531a34736aaf9d1b5f14b4e8900">9c83433</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.28.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.27.1...v0.28.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Blibbed plays Heretic too, from your own copy: the version for DOS, 1.3, which comes with Steam's Heretic + Hexen. It's in the picker, after the Doom games, and F10 and then C goes from one to the other while you play. It has Heretic's own rules, picture, menus, map, sounds, music, saved games and demos, and up to four can play it over a network. <a href="https://github.com/sithtoast/blibbed/blob/HEAD/docs/playing.md#heretic">How to play</a> has its keys. If you have Heretic, 3 on the picker's page of keys and options opens a second page for what only Heretic has: looking, flying and artifacts, with a key for each kind if you like.</li>
+<li>Heretic has no Crispy mode yet, and takes no add-ons or patches. The WAD of its newest version doesn't work here, and Blibbed says so.</li>
+<li><code>tools/heretic</code> compares Heretic with the C it was moved from, tic by tic, pixel by pixel, sample by sample and byte by byte. <code>tools/compare-net</code> and <code>tools/compare-change</code> play Heretic too.</li>
+<li><code>./blibbed --version</code> also says which versions of Ferritin and Blood it's made with, and on a Mac so does <strong>About Blibbed</strong>. The first line is as it was.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.27.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.27.1">0.27.1</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/4bdf4c3daed5a37a846b90836e8dc95a60685a9c">4bdf4c3</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.27.1">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.27.0...v0.27.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>The graphics chip's shaders are written once, for a Mac and for Windows. Ferritin 0.3.4 makes those for Vulkan from them when the chip is first wanted, so <code>src/chip_spirv.blood</code> and <code>tools/shaders</code> are gone, and changing the shaders no longer needs Python. What the chip draws stays the same.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.27.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.27.0">0.27.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/d3d74a75191f3763844e0d76a3d7f0fbd5877f88">d3d74a7</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.27.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.26.1...v0.27.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>A trial, on a Mac and on Windows: in Crispy mode, the graphics chip can draw the level, as finely as the window is. Alt+G switches between that and the processor while you play, and so do the page of Crispy mode's options and, on a Mac, <strong>Draw with Graphics Chip</strong> in the View menu. It's off until you turn it on, and kept for next time. Windows needs a driver with Vulkan 1.1 for it, and without one the processor goes on drawing. It uses <a href="https://github.com/sithtoast/ferritin">Ferritin</a>, which the first build fetches from GitHub. Other players' colours and all the extras show with it too. See-through fireballs and flames mix smoothly there, instead of with the nearest of the game's 256 colours.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.26.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.26.1">0.26.1</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/dc754b5925a5516db4153be52304485f8be8582d">dc754b5</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.26.1">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.26.0...v0.26.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>On a Mac, the menu bar has more: the keys and options, changing the game, playing with others, Crispy mode with a check mark, its options, a page about how to play, and which version this is. Doom's own menus are as they were.</li>
+<li><code>tools/compare-net</code> no longer reports an error when the last moves of a player who leaves get lost on a bad network. Those who stay must still agree about every tic.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.26.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.26.0">0.26.0</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/827f1edfbf7b088fd5e33f52fe2196f18fd27895">827f1ed</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.26.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.25.1...v0.26.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>You can play with others over a network, together or in a deathmatch, with two to four players. One opens a game with <code>--host</code>, and the others join it with <code>--join ADDRESS</code>. A page shows who is there, and the host starts the game with Enter. <a href="https://github.com/sithtoast/blibbed/blob/HEAD/docs/playing.md#play-with-others">How to play</a> says more.</li>
+<li>N in the picker opens a page for that, so you don't need the options. It has your name, the address to join, and for a game of your own the level, the difficulty, whether the players fight each other, and more. The host sees which addresses the others can use. If joining doesn't work, you're back on the page, which says why. F10 and then C goes to the picker from such a game too.</li>
+<li>Alt+X opens the page of Crispy mode's options while you play, and Esc goes back to the game. You don't have to leave through Quit Game for that any more. A game alone waits meanwhile, and one with others goes on.</li>
+<li>The window's title has the version, the build and the commit, after the game's name.</li>
+<li>It speaks Chocolate Doom's language, so players with Chocolate Doom 3.1.1 or Crispy Doom can join a game that Blibbed hosts, and Blibbed can join one on their server.</li>
+<li>If the players' games ever stop being the same, Blibbed says so and stops, as the original did. <code>tools/compare-net</code> plays games of up to four players over good and bad connections, and checks that every tic is the same for everyone.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.25.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.25.1">0.25.1</a></h2>
+        <p><time datetime="2026-12-26">26 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/17ce7eb3b210f484bcd05d0f842567634d71961a">17ce7eb</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.25.1">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.25.0...v0.25.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>On Windows, the game needs less of the processor, most of all at 35 frames a second: about 40% less on the PC where it was measured. It asked Windows how far the sound had played each time it looked at the clock, and now it only asks when the speakers can need more.</li>
+<li>The README is much shorter. How to play, the speed measurements, development and the changes to the engine have pages of their own in <code>docs/</code>.</li>
+<li>The chart of how much of the processor Blibbed, Chocolate Doom and Crispy Doom need has Windows too.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.25.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.25.0">0.25.0</a></h2>
+        <p><time datetime="2026-12-26">26 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/402946ebad13089a1a476abea81516c207ce3f1f">402946e</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.25.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.24.0...v0.25.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>Crispy mode has two more extras, which are off until you turn them on, as the others. With smooth light, the level gets darker bit by bit with distance, instead of in bands. With brightmaps, lamps, lit switches, exit signs, screens and some monsters' eyes shine in the dark. In <code>settings.json</code> they're <code>crispy_smooth_light</code> and <code>crispy_brightmaps</code>.</li>
+<li>On a Mac, the graphics chip turns the game's colours into the display's, instead of the processor. The game draws the same picture, and on the screen some colours differ by 1 in 255 from before, as the two round differently.</li>
+<li>The README compares how much of the processor Blibbed, Chocolate Doom and Crispy Doom need on a Mac, with a chart that <code>tools/charts</code> draws.</li>
+<li>Every system builds with the same version of Blood, 0.0.23, which <code>package.blood</code> names. Before, each had another one. If it isn't installed, the build stops instead of downloading it. <code>tools/try-blood</code> checks whether the game is the same with a newer one.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.24.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.24.0">0.24.0</a></h2>
+        <p><time datetime="2026-12-26">26 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/30296c4a3dfb19b9114ab6d79b93d6380559f223">30296c4</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.24.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.23.0...v0.24.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Crispy mode has eight extras. All are off until you turn them on, and none changes how the game plays.</p>
+<ul><li>A crosshair. Kills, items, secrets and time on the map. A message when you find a secret. Health, armor and ammo that change colour as they get low or high. Ammo, health, armor and keys without the status bar, when the view fills the screen.</li>
+<li>See-through fireballs, explosions and the like. Green blood for Barons and Hell Knights, and blue for Cacodemons. Monsters that sometimes fall the other way round.</li>
+<li>X in the picker opens a page for these and the rest of what Crispy mode does, which was on the page of keys and options before. While you play, press F10, then C and X. In <code>settings.json</code> they're <code>crispy_crosshair</code> and the seven after it.</li>
+<li><code>tools/compare-crispy</code>, <code>tools/compare-levels</code> and <code>tools/hashes</code> play Crispy mode with all of them.</li>
+<li>Drawing the level takes less than a third of the time it did, and less than a quarter in Crispy mode, and looks the same.</li>
+<li>Without smoother motion, each step of the game is drawn once instead of twice, which needs less of the processor. The shimmer of spectres, and of your weapon while you are partly invisible, is half as fast for it: 35 times a second, as in Chocolate Doom.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.23.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.23.0">0.23.0</a></h2>
+        <p><time datetime="2026-12-25">25 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/11092e4a0d282323a31533ce567b8282e7ee3e88">11092e4</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.23.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.22.0...v0.23.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Crispy mode fills wide windows. Without it, the game looks and plays as before.</p>
+<ul><li>In a wide window, or in full screen on a wide display, Crispy mode shows more of the level to the left and right instead of black bars, up to 32:9. What you see changes with the window's shape as you play.</li>
+<li>The map, the melt and the stories between levels fill the window too. Stone goes beside the status bar, as around a small view. Titles, help, status bars and other pictures made for wide screens, as in Steam's newer versions of the games, show all of themselves.</li>
+<li>With Crispy mode on, the window starts at 16:9 instead of 4:3.</li>
+<li>The page of keys and options, K in the picker, can turn this off. In <code>settings.json</code> it's <code>crispy_wide</code>.</li>
+<li>What you change in the picker, such as your keys, is kept at once. On a Mac it was lost if you then chose Quit in the Dock while the picker was open.</li>
+<li>The rabbit at the end of Doom's third episode no longer has a seam in its sky, with or without Crispy mode, in Steam's newer version of the game.</li>
+<li><code>tools/compare-crispy</code>, <code>tools/compare-levels</code> and <code>tools/hashes</code> play in wide windows too. In a replay, <code>window</code> sets the window's size.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.22.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.22.0">0.22.0</a></h2>
+        <p><time datetime="2026-12-25">25 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/258fb6da49deb7c301dd6c400383b8055b6e5ec4">258fb6d</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.22.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.21.0...v0.22.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Choose your own keys, record demos, and play Sigil and other add-ons with bigger levels or DeHackEd patches. Until you change something, the game plays as before.</p>
+<ul><li>K in the picker opens a page of keys and options. Each thing you do can have two keys, and the next and last weapon can have some too. While you play, press F10, then C and K. The keys are kept in <code>keys.json</code>, beside <code>settings.json</code>.</li>
+<li>2 on that page chooses W, A, S and D with the mouse, and 1 goes back to the keys of 1994.</li>
+<li>You can choose to always run, whether moving the mouse walks, and what Crispy mode does. That took editing <code>settings.json</code> before, or wasn't there.</li>
+<li><code>--record FILE</code> records a demo until you press Q or quit, and <code>--demo</code> plays files too. They're in the format of Doom 1.9.</li>
+<li><code>--fast</code>, <code>--respawn</code> and <code>--no-monsters</code> change the rules, also in the games that you start from the menu or load. The original forgot them in the first, and its <code>-fast</code> could hang in the second.</li>
+<li>DeHackEd patches work, which change monsters, weapons, items, sounds and texts. They're read from the add-ons that have them. Files ending in <code>.deh</code> or <code>.bex</code> can be add-ons too, in the picker and with <code>--add</code>. The parts that Boom added work as well. Patches for newer engines, with more things and frames than the original, don't.</li>
+<li>Sigil and Sigil II work, with their episodes in the menu, their skies, stories and music. The Ultimate Doom needs to be there too.</li>
+<li>Add-ons can say what their levels are called, which music, sky and pictures they have, what comes next and how they end, in <code>UMAPINFO</code>. No Rest for the Living and the Master Levels from Steam's newer versions do, so their own names show now. Doom II asks for the episode with those, as each brings one.</li>
+<li>Levels can be much bigger: twice as many lines, sides and corners, nodes in the newer formats of DeePBSP and ZDBSP, and no block map or one that's too big. In add-ons' levels, more walls, floors and sprites show at once, and more can move. Saved games can be of any size, where the original stopped.</li>
+<li>A level whose nodes are damaged stops the game with a message instead of crashing it.</li>
+<li>MIDI music in add-ons plays, on the same FM chip as the game's own.</li>
+<li><code>tools/compare-levels</code> checks that levels in those formats play the same.</li>
+<li>The game no longer crashes or hangs where a great many monsters or missiles stand in the way of one shot. It goes on, or stops with a message.</li>
+<li><code>tools/compare-dehacked</code> checks that patches made at random play the same as in the C engine.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.21.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.21.0">0.21.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/5ad8e40bbe65dd33618b7ab2728dc7b78c19ff7a">5ad8e40</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.21.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.20.0...v0.21.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Blibbed now runs on a Mac too, with Apple silicon and macOS 15 or later. Every frame, sound, demo and saved game that the tests compare is the same there as on Linux. The Mac version changes nothing on Linux and Windows.</p>
+<ul><li><code>tools/build-mac</code> makes <code>Blibbed.app</code>, to double-click, with an icon of its own. When something goes wrong there, it says so in a window, as on Windows. It isn't signed by a known developer, so macOS refuses to open it at first on a Mac other than the one that made it. README.md says what to do then.</li>
+<li>It has a window of its own, sharp on Retina displays, with the keys, the mouse and full screen. Alt is the Option key: Option+Enter fills the screen, and Option+C turns Crispy mode on and off, which shows as many frames as the display can.</li>
+<li>While you play, the game has the pointer, and the shortcuts of macOS rest, as Ctrl with an arrow would go to another desktop. They're back while you hold Command, so Command+Tab still works, and in the menu, when paused and in other programs.</li>
+<li>It plays sound through Core Audio. That goes on when you choose another output or unplug the headphones, and if there is no output, it says why and plays without.</li>
+<li>It finds the games you have from Steam, also in its libraries on other disks. Saved games and settings are in <code>~/Library/Application Support/Blibbed</code>, and WADs of your own go in <code>wads</code> there.</li>
+<li><code>tools/hashes</code> checks that the game is the same on two computers: it plays the scripts of <code>tools/compare</code> and saves the hashes to a file, to compare on the other one. <code>tools/build</code>, <code>tools/compare-crispy</code> and <code>tools/compare-change</code> work on a Mac too.</li>
+<li><code>tools/compare</code> works again with 0.18.0 and later as the older version. It looked for their saved games in the folder from before the new name.</li>
+<li>On Windows, the game no longer takes the mouse pointer or acts as if it had the keyboard when it starts behind another program's window. It takes them once its own window is in front.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.20.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.20.0">0.20.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/f886a8a5b1007f5025d1d9ccf7f9204f76520e63">f886a8a</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.20.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.19.0...v0.20.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Crispy mode: a sharper picture and smoother motion, when you want them. The game looks and plays as before until you turn it on.</p>
+<ul><li>Alt+C turns it on and off while you play. So does C in the picker, and <code>--crispy</code> starts with it on. It's kept for next time.</li>
+<li>The level is drawn at 640 by 400, twice as fine each way. The menus, the status bar and the messages keep their original look.</li>
+<li>Between the 35 steps a second that the game takes, it shows the ones in between, as many as your display can, up to 240 a second. If the display doesn't say, or says fewer than 35, as over Remote Desktop, it's 60.</li>
+<li><code>crispy_sharp</code> and <code>crispy_smooth</code> in <code>settings.json</code> turn off one of the two.</li>
+<li>The rules, demos and saved games are the same in both. <code>tools/compare-crispy</code> checks that on every level.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.19.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.19.0">0.19.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/ddbde3b789bf25fb06d0c85f7aedd8326aff3b9a">ddbde3b</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.19.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.18.0...v0.19.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>SDL2 is gone, and with it the last of the C. The window, the keys, the mouse and the speakers are now Blood too.</p>
+<ul><li>There is nothing to install or to keep beside the program: no <code>SDL2.dll</code> on Windows, and no SDL2 package on Linux. There it needs an X11 desktop, or Xwayland on a Wayland one, and PulseAudio or PipeWire for sound.</li>
+<li>On Windows, what the program prints now reaches a file or another program when you send it there from a command prompt, as in <code>blibbed --list &gt; wads.txt</code>. Before, the file stayed empty.</li>
+<li>If there is no display or no sound, it says why.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.18.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.18.0">0.18.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/3f47adc370f3f9a2b58e481e92ca5370d147aec1">3f47adc</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.18.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.17.0...v0.18.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Doom Blood is now called Blibbed: blood and gibbed.</p>
+<ul><li>The program is <code>blibbed</code>, or <code>blibbed.exe</code>.</li>
+<li>Your saved games, settings and WADs move with it. The first time you play, their folder gets the new name: <code>~/.local/share/blibbed</code>, or <code>%APPDATA%\Blibbed</code> on Windows. If it can't be renamed, because the old version is still running, it's used where it is until next time. Older versions won't find what is in the new folder.</li>
+<li>The variables for tests start with <code>BLIBBED_</code>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.17.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.17.0">0.17.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/c132852da08ed0f498d6f22bf04af242e54c2873">c132852</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.17.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.16.0...v0.17.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>You can now change to another game without quitting.</p>
+<ul><li>Quit Game now also offers to change game: press C there, and the picker opens. Esc in it goes back to the game you were in, and Enter starts what you picked, in the same window. It warns you if there's a game to lose.</li>
+<li>The picker shows the add-ons you chose last time, even when they're far down the list.</li>
+<li><code>tools/compare-change</code> checks that a game is the same after another one as it is on its own.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.16.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.16.0">0.16.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/dd7dab88ace9e150834b9ea53ac2dfe0c9ecd3ff">dd7dab8</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.16.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.15.0...v0.16.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>You can now pick what to play, and play add-ons.</p>
+<ul><li>A picker opens before the game when there's something to choose: the games you have, and the add-on WADs that go with each. It works with the keys and the mouse, and remembers what you picked.</li>
+<li>It finds Steam's games on Linux, also with Steam from Flatpak or Snap, and in every library folder that Steam lists, on Windows too. It finds Doom, TNT, Plutonia and the Master Levels as well as Doom II, and WADs of your own in a new folder, <code>wads</code>, next to the saved games.</li>
+<li><code>--add FILE</code> adds an add-on without the picker, <code>--list</code> lists the WADs it finds, and <code>--pick</code> always shows the picker.</li>
+<li>An add-on's sprites and floors take the places of the game's. When an add-on has no first level, New Game starts at the first it has.</li>
+<li>Steam's newer versions of the games (in its <code>rerelease</code> folder) work. Their title pictures, made for wide screens, used to stop the game.</li>
+<li>Each game has saved games of its own, and so does each set of add-ons with levels. Doom II's are where they were. If you saved in another game before, move those files from <code>.savegame</code> to <code>games/tnt/.savegame</code>, for example.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.15.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.15.0">0.15.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/80886d17a8972bfc45578c6871ec18465d0acfeb">80886d1</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/releases/tag/v0.15.0">release</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.14.0...v0.15.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The whole game is now Blood. The variables and structures its parts share, what joins the parts, and the replays and test tour have moved, and the folder of C engine code is gone. The only C left is the SDL2 layer: 200 lines for the window, the keys and mouse, and the speakers. It plays as it did in C, on Linux and on Windows.</p>
+<ul><li><code>tools/layout</code> no longer needs a C compiler, and its lists are now where the game's variables and structures are described.</li>
+<li><code>tools/compare</code> now compares with the tag <code>c-data</code>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.14.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.14.0">0.14.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/534e5b8085d491de5bb876285e3b960d61a9a156">534e5b8</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.14.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.13.0...v0.14.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The bottom layer of the engine is now Blood: its memory, drawing pictures on the screen, the tables of monsters, weapons, sounds and angles, the clock, the options, files and quitting. All of Doom's own code now runs as Blood. What is left in C is the memory its parts share, what joins them, and the SDL2 layer. It plays as it did in C, on Linux and on Windows.</p>
+<ul><li>The clock no longer starts again from 0 after the game has been running for 34 hours.</li>
+<li>The option <code>-gfxmode</code> is gone, as its only other choice garbled the window. <code>-scaling</code> takes 1 or 2, and anything else stops with a message, instead of writing over other memory. <code>-mb</code> takes 1 to 2047.</li>
+<li><code>tools/compare</code> has 27 more runs. They start the game with little memory, spoil pictures in a WAD, walk into places that aren't there, go past the limits that the original broke, with the options that say what it found there, and fail to save a demo. It now compares with the tag <code>c-core</code>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.13.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.13.0">0.13.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/ede9045c239740a72f297e4befbd3baaa123eed2">ede9045</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.13.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.12.0...v0.13.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The game itself is now Blood: starting, saving and loading games, the keys and the mouse, dying and coming back, and the loop that runs it all 35 times a second. It plays as it did in C, on Linux and on Windows.</p>
+<ul><li>The game no longer freezes after it has been running for 17 hours.</li>
+<li>A deathmatch demo where one of the first players is missing no longer crashes.</li>
+<li><code>tools/compare</code> has 58 more runs. They play with the keys and the mouse at random while the clock jumps, have players die and come back in every way there is, start games of every difficulty from each other, and load saved games that are spoilt or missing. It now compares with the tag <code>c-game</code>.</li>
+<li><code>tools/compare windows</code> no longer loses part of what the Windows program prints.</li>
+<li>Replays can stop the clock, kill and move players, block or turn their starts, and load any saved game.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.12.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.12.0">0.12.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/d4ebcf4c510e4c0fc4d20e7fbdd38437ead2d951">d4ebcf4</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.12.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.11.0...v0.12.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The melt from one screen to the next, the title screen, demos and start-up are now Blood. They look, sound and answer as they did in C, on Linux and on Windows.</p>
+<ul><li>Starting with a saved game that doesn't exist shows a message, instead of crashing.</li>
+<li>A demo that is cut short ends there, instead of reading on through memory. A lump that isn't a demo is refused.</li>
+<li><code>tools/compare</code> has 129 more runs. They leave the title screen of every game alone until it comes round again, open menus during the melt, record demos, play demos from other versions, and start the game with each of the original's options and with other games' WADs. It now compares what the game prints and the demos it records too.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.11.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.11.0">0.11.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/3fb7749e2396b0073c41b7c9fc736b4216cc06fe">3fb7749</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.11.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.10.0...v0.11.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The screens between levels and the endings are now Blood: the scores, the maps of each episode, the story after each chapter, the rabbit and Doom II's parade of monsters. They look, sound and answer as they did in C, on Linux and on Windows.</p>
+<ul><li><code>tools/compare</code> has 53 more runs. They play through all four episodes of Doom and all of Doom II, let the scores count up, tell every story in Doom, Doom II and Final Doom, and show the whole parade. Four players' scores are covered too, together and in deathmatches.</li>
+<li>Replays can end a level with a made-up score, with <code>finish</code>.</li>
+<li><code>tools/compare</code> no longer reports a false difference when whoever hurt the player last was in an earlier level.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.10.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.10.0">0.10.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/4a25f5ba8af7a1dc0581933ada9a2ca2f2a92e24">4a25f5b</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.10.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.9.0...v0.10.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The map, the messages at the top of the screen and the chat between players are now Blood. They look, sound and answer as they did in C, on Linux and on Windows.</p>
+<ul><li><code>tools/compare</code> has 34 more runs. They move, zoom and mark the map, open it on every level of every game, and have players talk to each other. It now compares with the tag <code>c-screens</code>, which can receive chat.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.9.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.9.0">0.9.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/98266588001bae29cf89d5f588f650505140321a">9826658</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.9.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.8.0...v0.9.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The menus, the status bar and the cheats are now Blood. They look, sound and answer as they did in C, on Linux and on Windows.</p>
+<ul><li><code>tools/compare</code> has 41 more runs, which go through every menu and question, name saved games, type the cheats, and press keys at random. They cover Doom, Doom II and Final Doom, and stand-ins for the shareware and three-episode versions of Doom.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.8.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.8.0">0.8.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/fa149042aec05b420807222410fdd73dde688a0e">fa14904</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.8.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.7.0...v0.8.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Doom Blood runs on Windows, without WSL.</p>
+<ul><li><code>tools/build-windows</code> makes <code>doom-blood.exe</code>. It plays the same as the Linux version: every frame, sound and saved game matches.</li>
+<li>The game keeps the pointer there, so you can turn as far as you like.</li>
+<li>Its saved games and settings are in <code>%APPDATA%\Doom Blood</code>.</li>
+<li>Started without a console, it shows errors in a box.</li>
+<li><code>tools/compare windows EXE</code> compares the Windows and Linux versions.</li>
+<li>The window is as sharp as the screen allows.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.7.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.7.0">0.7.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/ceb403ff8e560548f263101e56c67bc00c77ace7">ceb403f</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.7.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.6.0...v0.7.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>You can play with the mouse.</p>
+<ul><li>It turns, walks, fires, strafes and changes weapons. The menu's mouse speed works.</li>
+<li>The game keeps the pointer while you play, and lets go of it in the menu.</li>
+<li>Under WSL, where Windows won't let it keep the pointer, the game goes on turning at the edge of the window.</li>
+<li><code>mouse_walk</code> in <code>settings.json</code> stops the mouse from walking.</li>
+<li>Keys act up to one frame sooner.</li>
+<li>Replays can move the mouse.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.6.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.6.0">0.6.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/9c54cd3f1839bf7fdf0f8ff41ddce73ebc1e5a01">9c54cd3</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.6.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.5.0...v0.6.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The game keeps your settings, with Blood reading and writing them.</p>
+<ul><li>Volumes, messages, detail, screen size, mouse speed and brightness (F11) are as you left them. Each change is kept at once, so closing the window doesn't lose it.</li>
+<li>They are in <code>settings.json</code>, next to the saved games. If it's damaged, the game says so and uses the usual settings.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.5.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.5.0">0.5.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/cd61d603125c40521e2352e41788a9e7baf8677d">cd61d60</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.5.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.4.0...v0.5.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Doom has sound and music, all written in Blood.</p>
+<ul><li>Sounds get quieter with distance and come from the side they are on, by the same rules as the C engine.</li>
+<li>Music plays on a copy of the FM chip in a Sound Blaster, with the instruments in the WAD. It matches the C original to the last sample.</li>
+<li>The Sound Volume menu works. The volumes aren't kept when you quit.</li>
+<li>Quitting waits for the last sound.</li>
+<li>Without speakers, the game says so and plays on in silence.</li>
+<li><code>tools/compare</code> also compares every sound, and has a run that changes volumes and pauses.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.4.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.4.0">0.4.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/936ad60e23b317cf7b790344d174e53bae719973">936ad60</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.4.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.3.0...v0.4.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The game logic is now Blood: monsters, weapons, movement, doors and lifts, damage, items, level loading and saved games. Every frame matches the C version, and so does the state of the game behind it. Saved games from earlier versions still load.</p>
+<ul><li><code>--warp</code> takes an episode and a map for the first Doom, as in <code>--warp '1 8'</code>.</li>
+<li>The last boss of Doom II no longer crashes the game on a map with nowhere to send its monsters.</li>
+<li><code>tools/compare</code> also compares the state of the game and saved games, and sets off every kind of switch, monster, item and weapon.</li>
+<li><code>tools/layout</code> writes the code that joins the Blood and C halves.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.0">0.3.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/2ef4cb4351a1f90f6da8cc610b4697944e375fb9">2ef4cb4</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.3.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.2.0...v0.3.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The renderer is now Blood: walls, floors, sky, sprites, and the border around a small view. Every frame matches the C renderer.</p>
+<ul><li>Fixed stray pixels where a short texture meets a floor or ceiling.</li>
+<li><code>--version</code> shows a build number too, and this changelog is new.</li>
+<li><code>tools/build</code> builds the game.</li>
+<li><code>tools/compare</code> also checks every view size, low detail, power-ups and four players.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.2.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.2.0">0.2.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/cd3f5da4dbe1edf615c0778013aad74c89f8c9ff">cd3f5da</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.2.0">code</a> <a class="out" href="https://github.com/sithtoast/blibbed/compare/v0.1.0...v0.2.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Fixed-point maths and WAD loading are now Blood.</p>
+<ul><li><code>--demo NAME</code> plays a recorded demo.</li>
+<li>Fixed a crash when a demo ended.</li>
+<li>Fixed an error while quitting that repeated forever.</li>
+<li>Fixed the first screen melting from whatever was in memory.</li>
+<li>Fixed short wall textures flickering by a few pixels.</li>
+<li>Saved games no longer contain memory addresses.</li>
+<li><code>tools/compare</code> checks every frame against the C engine.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.1.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.1.0">0.1.0</a></h2>
+        <p><time datetime="2026-12-23">23 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/blibbed/commit/eca9fa80851e7de032b968727be8350ce16f89e6">eca9fa8</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/blibbed/tree/v0.1.0">code</a></p>
+    </div></div>
+    <div class="notes">
+<p>Doom II is playable, with a Blood program running the C engine.</p>
+<ul><li>Finds Steam's <code>DOOM2.WAD</code>, or takes <code>--wad</code> or <code>DOOM2_WAD</code>.</li>
+<li><code>--warp</code>, <code>--skill</code> and <code>--fullscreen</code>.</li>
+<li>Choosing Quit works, and strafing has keys again.</li></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot">changelogs: <a href="../bloodamp/">bloodamp</a> · <a href="../heparin/">heparin</a> · <a href="../ferritin/">ferritin</a> · <a href="../angiogram/">angiogram</a> · <a href="../korotkoff/">korotkoff</a> · <span aria-current="page">blibbed</span> · <a href="../palscape-blood/">palscape-blood</a> · <a href="../cannula/">cannula</a></footer>
+</body>
+</html>

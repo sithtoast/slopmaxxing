@@ -26,13 +26,17 @@
 .feature img { width: 100%; border-radius: 8px; }
 
 .more { border-top: 1px solid #2b2825; }
-.more a { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr) auto; column-gap: 24px; padding: .95em 0; border-bottom: 1px solid #2b2825; color: var(--soft); }
+.more li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; border-bottom: 1px solid #2b2825; }
+.more a { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr) auto; column-gap: 24px; padding: .95em 0; color: var(--soft); }
+.more .log { display: block; }
 .more b { font-weight: 500; color: var(--text); }
 .more i { font-style: normal; color: var(--faint); }
 .more a:hover b { color: var(--ink-text); }
 .more a:hover, .more a:hover i { color: var(--text); }
 @media (max-width: 760px) {
   .feature { grid-template-columns: minmax(0, 1fr); }
+  .more li { grid-template-columns: minmax(0, 1fr); }
   .more a { grid-template-columns: minmax(0, 1fr) auto; }
+  .more .log { justify-self: start; padding-top: 0; }
   .more span { grid-column: 1 / -1; grid-row: 2; }
 }

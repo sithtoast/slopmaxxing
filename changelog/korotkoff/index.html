@@ -1,0 +1,93 @@
+<!doctype html>
+<!-- Made by .github/changelogs.mjs. Changes made here are lost. -->
+<html lang="en" data-project="trinity">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korotkoff changelog</title>
+<meta name="description" content="What's new in each version of Korotkoff. The latest is 0.5.0.">
+<link rel="canonical" href="https://slopmaxxing.pro/changelog/korotkoff/">
+<meta property="og:title" content="Korotkoff changelog">
+<meta property="og:description" content="What's new in each version of Korotkoff. The latest is 0.5.0.">
+<meta property="og:url" content="https://slopmaxxing.pro/changelog/korotkoff/">
+<meta property="og:image" content="https://slopmaxxing.pro/trinity/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="../../trinity/media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/changelog.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <header class="top">
+    <div class="bar"><a class="name" href="../../trinity/#korotkoff"><span>Korotkoff</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/korotkoff">github</a></nav></div>
+    <div class="title"><h1>changelog</h1><p>4 versions · latest <a href="#v0.5.0">0.5.0</a></p></div>
+    <p class="about">what's new in each version of Korotkoff, newest first. <span>it's written in <a href="https://github.com/sithtoast/korotkoff/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
+    <p class="warn"><strong class="hot">breaking</strong> marks what programs that use it have to change.</p>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.5.0">0.5.0</a></li><li><a href="#v0.4.0">0.4.0</a></li><li><a href="#v0.3.0">0.3.0</a></li><li><a href="#v0.2.0">0.2.0</a></li></ul></nav>
+  </header>
+  <section class="version" id="v0.5.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.5.0">0.5.0</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/korotkoff/commit/b7e5b660ae4f211240658ccd6a3e1a4f68f4b2cd">b7e5b66</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/korotkoff/tree/v0.5.0">code</a> <a class="out" href="https://github.com/sithtoast/korotkoff/compare/v0.4.0...v0.5.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: an encoder for FLAC, <code>korotkoff.flac.encoder</code>, for 1 to 8 channels of 4 to 32 bits. <code>korotkoff.flac.file</code> makes a whole file at once, with tags, pictures and places to jump to.</li>
+<li>New: exact samples. <code>next_exact</code> gives the whole numbers in FLAC and WAV files, and <code>feed_exact</code> those in packets of FLAC and ALAC. Until now all sound came as <code>f32</code>, which can't hold 32 bits. <code>korotkoff.pcm.round</code> goes from floats to whole numbers.</li>
+<li>New: <code>korotkoff.tags.read</code> gives all tags and pictures of FLAC, Ogg, MP3, MP2 and WAV files by the same names, and <code>korotkoff.tags.write</code> changes them. The sound stays the same bit by bit. FLAC in Ogg can only be read.</li>
+<li>New: FLAC with 25 to 32 bits can be decoded.</li>
+<li>New: <code>sum_up</code> and <code>sum_fits</code> check a FLAC file's sound against the sum (MD5) in it, so missing pieces are found, too. The examples <code>decode</code> and <code>encode</code> say if it doesn't fit.</li>
+<li>New: <code>korotkoff.examples.encode</code> makes <code>.flac</code> files, too, and <code>korotkoff.examples.tags</code> shows and changes tags.</li>
+<li>The example <code>korotkoff.examples.decode</code> makes WAV files of whole numbers out of lossless files, and no longer of floats.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.4.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.4.0">0.4.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/korotkoff/commit/74a31bdc8fef8cc3ad9e19e5a5a8922b964d40f8">74a31bd</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/korotkoff/tree/v0.4.0">code</a> <a class="out" href="https://github.com/sithtoast/korotkoff/compare/v0.3.0...v0.4.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: an encoder for AAC, <code>korotkoff.aac.encoder</code>. It takes one or two channels, and makes AAC (Low Complexity) for MP4, MPEG-TS and <code>.aac</code> files.</li>
+<li>New: <code>korotkoff.examples.encode</code> turns sound files into <code>.aac</code>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.0">0.3.0</a> <span class="breaking">breaking</span></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/korotkoff/commit/dcdbb98bc5d2db68403c4e4932329da2534c697b">dcdbb98</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/korotkoff/tree/v0.3.0">code</a> <a class="out" href="https://github.com/sithtoast/korotkoff/compare/v0.2.0...v0.3.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<ul><li>New: ALAC (Apple Lossless), packet by packet: <code>korotkoff.alac</code>. It takes 16 to 32 bits and up to 8 channels.</li>
+<li>New: AAC with high tones (HE-AAC), and with both sides made from one channel (HE-AAC v2). Such sound was dull before.</li>
+<li>New: <code>aac.look</code> finds out from packets whether there are high tones, for radio stations and films that don't say so beforehand. Give it packets before any sound is decoded.</li>
+<li>New: the example <code>korotkoff.examples.decode</code> takes <code>.aac</code> files, too.</li>
+<li><strong class="hot">Breaking:</strong> HE-AAC usually comes with twice the sample rate of before, and 2048 frames in a packet instead of 1024. HE-AAC v2 comes with two channels. Go by <code>info</code> and by what <code>feed</code> answers, or by the new <code>Decoder.frames</code>, and not by <code>aac.FRAMES</code>.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.2.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.2.0">0.2.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/korotkoff/commit/f8dd39e5ea3b0f3f161a70b6ed5243a360b72438">f8dd39e</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/korotkoff/tree/v0.2.0">code</a></p>
+    </div></div>
+    <div class="notes">
+<p>The first version on GitHub.</p>
+<ul><li>Decoders for the sound of films, packet by packet: AAC (Low Complexity), AC-3, E-AC-3, FLAC, MP2, MP3, Opus and Vorbis.</li>
+<li><code>korotkoff.open</code> reads whole files: FLAC, MP2, MP3, Opus, Vorbis and WAV. It says how long they are and who they're by, and jumps to any place.</li></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot">changelogs: <a href="../bloodamp/">bloodamp</a> · <a href="../heparin/">heparin</a> · <a href="../ferritin/">ferritin</a> · <a href="../angiogram/">angiogram</a> · <span aria-current="page">korotkoff</span> · <a href="../blibbed/">blibbed</a> · <a href="../palscape-blood/">palscape-blood</a> · <a href="../cannula/">cannula</a></footer>
+</body>
+</html>

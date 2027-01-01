@@ -1,0 +1,177 @@
+<!doctype html>
+<!-- Made by .github/changelogs.mjs. Changes made here are lost. -->
+<html lang="en" data-project="bloodamp">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloodamp changelog</title>
+<meta name="description" content="What's new in each version of Bloodamp. The latest is 0.7.0.">
+<link rel="canonical" href="https://slopmaxxing.pro/changelog/bloodamp/">
+<meta property="og:title" content="Bloodamp changelog">
+<meta property="og:description" content="What's new in each version of Bloodamp. The latest is 0.7.0.">
+<meta property="og:url" content="https://slopmaxxing.pro/changelog/bloodamp/">
+<meta property="og:image" content="https://slopmaxxing.pro/bloodamp/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="../../bloodamp/media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/changelog.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <header class="top">
+    <div class="bar"><a class="name" href="../../bloodamp/"><span>Bloodamp</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/bloodamp">github</a></nav></div>
+    <div class="title"><h1>changelog</h1><p>8 versions · latest <a href="#v0.7.0">0.7.0</a></p></div>
+    <p class="about">what's new in each version of Bloodamp, newest first. <span>it's written in <a href="https://github.com/sithtoast/bloodamp/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.7.0">0.7.0</a></li><li><a href="#v0.6.0">0.6.0</a></li><li><a href="#v0.5.0">0.5.0</a></li><li><a href="#v0.4.0">0.4.0</a></li><li><a href="#v0.3.1">0.3.1</a></li><li><a href="#v0.3.0">0.3.0</a></li><li><a href="#v0.2.0">0.2.0</a></li><li><a href="#v0.1.0">0.1.0</a></li></ul></nav>
+  </header>
+  <section class="version" id="v0.7.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.7.0">0.7.0</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2027-01-01">1 January 2027</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/a27c6bb1b4a983e73edfe3370db18c7e41064a5a">a27c6bb</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.7.0">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.6.0...v0.7.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Pausing and jumping no longer skip pictures on Linux, and FLAC plays with up to 32 bits.</p>
+<ul><li>Pictures are decoded by <a href="https://github.com/sithtoast/angiogram">Angiogram</a> 0.10.0 now. That's for NVIDIA's chips on Windows: in Angiogram's own test, films in AV1 ended the program with a GeForce RTX 5090, and a rare kind, stored narrower than it's shown, looked wrong. Both are right now.</li>
+<li>MKV, WebM, MP4 and MOV files are opened by <a href="https://github.com/sithtoast/cannula">Cannula</a> 0.1.0 now, a package that began as the readers here. Films look and sound just as before. <code>i</code> in the window lists it, too.</li>
+<li>MPEG-4 films in MKV play under more of the names that old programs gave it, such as <code>M4S2</code> and <code>3IV2</code>.</li>
+<li>FLAC with 25 to 32 bits a sample plays, alone and in films. Sound is decoded by <a href="https://github.com/sithtoast/korotkoff">Korotkoff</a> 0.5.0 now, and all other sound is just as before.</li>
+<li><code>i</code> shows Angiogram, Korotkoff and Ferritin on top and in gold now, and a click on one opens its page on GitHub in your web browser. A click on the drop above them swaps the gold for red, and back. Bloodamp remembers which it was.</li>
+<li>The statistics of a film name the graphics chip that draws it, such as &quot;AMD Radeon RX 7900 XTX, with Vulkan&quot;.</li>
+<li>On Linux, pausing a film, going on, and jumping in it no longer leave out pictures. The clock that pictures follow stands still until the sound goes on, as on Mac and Windows since 0.6.0, and it's more exact.</li>
+<li>On Linux, a window that others cover, or that's minimized, no longer holds up the player for up to a second at a time, and what nobody could see there no longer counts as skipped. Once it's back, the film runs smoothly again after about half a second instead of two.</li>
+<li>Uses <a href="https://github.com/sithtoast/ferritin">Ferritin</a> 0.3.5.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.6.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.6.0">0.6.0</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/b51d0ae54f9adf0708684cb7200e2106515c8466">b51d0ae</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.6.0">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.5.0...v0.6.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The video chip decodes films on Windows, too.</p>
+<ul><li>On Windows, too, the video chip decodes H.264, H.265, VP9 and AV1 where it can, with AMD, Intel and probably NVIDIA, which wasn't tried. The label beside the controls, the statistics, <code>--chip</code> and <code>c</code> work as on Linux. Interlaced films stay with the processor. The <a href="https://github.com/sithtoast/bloodamp/blob/HEAD/README.md#the-video-chip">README</a> says what to watch for.</li>
+<li>Pictures are decoded by <a href="https://github.com/sithtoast/angiogram">Angiogram</a> 0.9.0 now. With AMD's and Intel's chips on Linux, very short pieces of a VP9 film, as in a small one where nothing moves, are no longer lost.</li>
+<li><code>c</code> no longer names and remembers a video chip that can't decode the film after all, such as an interlaced one, and no longer skips pictures then.</li>
+<li>On Mac and Windows, pausing a film could leave out a picture, most often on a Mac. The clock that pictures follow now stands still while it's paused, and goes on from there once the sound does. Several very quick pauses in a row can still leave out a picture or two.</li>
+<li>The tests also run on a computer without any fonts. Some of them stopped with an error there. Bloodamp itself always said that it needs a font.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.5.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.5.0">0.5.0</a></h2>
+        <p><time datetime="2026-12-30">30 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/183879ab2322b52b856759f698c2994f20f66aae">183879a</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.5.0">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.4.0...v0.5.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The video chip decodes films on Mac and Linux, films on slow disks and shares play without skipped pictures, and settings are remembered.</p>
+<ul><li>H.265, VP8, VP9 and AV1 are decoded by <a href="https://github.com/sithtoast/angiogram">Angiogram</a> 0.8.0 now, as all other pictures were already. They look just as before.</li>
+<li>The computer's video chip decodes films where it can, which leaves the processor with far less to do: H.264, H.265 and AV1 on a Mac, and H.264, H.265, VP9 and AV1 with NVIDIA, AMD and Intel on Linux. Fedora's own drivers for AMD and Intel leave out H.264 and H.265, and RPM Fusion's have them. On Windows it's the processor as before. If the chip fails, or a film is damaged, the processor goes on from the same picture.</li>
+<li>A label beside a film's controls says whose video chip decodes it: green for NVIDIA, red for AMD, blue for Intel and light grey for Apple, with the sign of a chip. There's none while the processor does it.</li>
+<li>With several video chips on Linux, <code>--chip amd</code>, <code>intel</code> or <code>nvidia</code> says which to begin with, and <code>c</code> changes to the next one while a film plays.</li>
+<li>Remembers the volume, the video chip that was chosen, whether the statistics are shown, and the last folder in the browser.</li>
+<li>Favorite folders: the star beside the path in the browser, or <code>*</code>, puts the folder in view among the buttons at the top.</li>
+<li>A folder on a slow disk or another computer no longer holds up the window and what's playing while the browser looks into it.</li>
+<li>The browser remembers what was in the last folders and shows them at once. The round arrow beside the star, or F5, reads the folder in view again, and one that was read more than five minutes ago is read again by itself.</li>
+<li>Films on a slow disk or another computer play on without skipped pictures when that takes a few seconds to answer: about the next 64 MB of a film are read ahead, as with films on the web. If even that isn't enough, the film waits instead of falling behind.</li>
+<li>The volume is even now: at 50% it sounds about half as loud as at 100%. It was much quieter than that before, and so was everything else between silence and 100%.</li>
+<li><code>t</code>, or a click on one of the labels beside a film's controls, shows all there is to say about a film while it plays: what its pictures and sound are, whether the video chip or the processor decodes it and why, how long a picture takes, and how many were skipped. On a Mac that's also Film Statistics in the View menu.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.4.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.4.0">0.4.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/585de0376e46e911b8f315952af675388345856d">585de03</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.4.0">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.3.1...v0.4.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Apple Lossless, AAC+, playlists, radio and HLS, and the graphics chip on Linux.</p>
+<ul><li>Plays ALAC (Apple Lossless) in M4A, MP4, QuickTime and Matroska files, with 16 to 32 bits and up to 8 channels.</li>
+<li>Plays HE-AAC (AAC+) with its high tones, in files, on the radio and in HLS, and version 2 of it in stereo. It sounded dull before.</li>
+<li>Opens playlists: M3U, PLS, and the XML that Apple's Music exports. <code>p</code> in the window saves the list as one, as does Save Playlist in the File menu on macOS.</li>
+<li>Plays radio stations on the web, MP3, MP2, AAC, AAC+, or Vorbis, Opus and FLAC in Ogg, and shows what they say is on. Very old SHOUTcast servers work too.</li>
+<li>Goes back in a station to what was just on, for as long as that's kept in memory, and forward again.</li>
+<li>Plays the sound of HLS streams, on the air or finished, and jumps anywhere in finished ones.</li>
+<li>Adds the songs of a playlist on the web to the list.</li>
+<li>On Linux the graphics chip can draw the window too, films included, as on macOS and Windows. It needs a driver with Vulkan 1.1, <code>libvulkan.so.1</code> and <code>libxcb.so.1</code>. Without those, or if the only driver draws with the processor, everything goes on as before. So far it was tried with one real chip, from NVIDIA.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.1">0.3.1</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/d6029539b39cb203bb4e8506a94f883c4ef885f1">d602953</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.3.1">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.3.0...v0.3.1">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Labels for what a film is, menus on macOS, folders by their path, and what Bloodamp is made with.</p>
+<ul><li>The controls of a film say whether it's SD, HD or UHD, whether it's HDR, and what its sound is, such as TrueHD 7.1.</li>
+<li><code>i</code> in the window says which version of Bloodamp this is, and which versions of Angiogram, Korotkoff and Ferritin it's made with, beside the packages' sign.</li>
+<li>The box for a web address at the top of the browser takes the path of a folder too, and goes there, or of a file.</li>
+<li>On Linux, what takes Shift can be typed into that box too, such as <code>~</code>, <code>:</code> and capitals.</li>
+<li>On Linux and macOS, folders that are links to other folders show up in the browser and open.</li>
+<li>On macOS the menu bar has File, Playback and View menus with what the keys do, and About Bloodamp.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.3.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.3.0">0.3.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/2f20dbc9b6fb088f8d34bc35004739b80c6e63d1">2f20dbc</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.3.0">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.2.0...v0.3.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>More kinds of films, interlaced ones without combs, and MP2.</p>
+<ul><li>Plays films with MPEG-4 (Xvid, DivX) and VC-1 pictures, in Matroska, MP4 and QuickTime files. Interlaced ones become whole pictures, twice as many a second.</li>
+<li>Interlaced H.264 films, as from TV, become whole pictures too, without combs at the edges of what moves.</li>
+<li>Plays MP2, in films and as files of its own (<code>.mp2</code>).</li>
+<li>The sound decoders are packages of their own now, <a href="https://github.com/sithtoast/korotkoff">Korotkoff</a> and <a href="https://github.com/sithtoast/korotkoff-lgpl">Korotkoff LGPL</a>. They sound just as before.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.2.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.2.0">0.2.0</a></h2>
+        <p><time datetime="2026-12-27">27 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/d16edd18f94ddb9dd613427bf85bde0cb4c715c8">d16edd1</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.2.0">release</a> <a class="out" href="https://github.com/sithtoast/bloodamp/compare/v0.1.0...v0.2.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Files from the web, films drawn by the graphics chip, and the first download for macOS.</p>
+<ul><li>Plays music and films from the web, by the address of the file: on the command line, typed at the top of the file browser (<code>u</code>), pasted into the window, or dropped on it as a link on Linux and macOS. Servers need TLS 1.3 for <code>https</code>. The <a href="https://github.com/sithtoast/bloodamp#from-the-web">README</a> says what else it takes.</li>
+<li>On macOS the graphics chip scales and colours films, with the same result as before. A 1080p film at 60 pictures a second takes less than a third of the processor time it did.</li>
+<li>On Windows it does too, through Vulkan. A 1080p VP9 film at 60 pictures a second takes half the processor time it did in a window, and less than a third on the whole screen. It takes more memory, for the graphics driver. Without Vulkan, or if the chip can't go on, films are drawn as before.</li>
+<li>A Mac app, <code>Bloodamp.app</code>, to double-click. It opens the window with the file browser, plays files that are opened with it in the Finder or dropped on its icon, and shows a box if it can't start. It needs Apple silicon and macOS 15 or later.</li>
+<li>Films need less of the processor where the chip doesn't draw them too: about an eighth less on Windows, and less for VP9 and AV1 on Linux.</li>
+<li>On Windows the window is dark from the start, and no longer white for a moment when it opens.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.1.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.1.0">0.1.0</a></h2>
+        <p><time datetime="2026-12-24">24 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/bloodamp/commit/23f61265d0679a0f97e5a0630bf8451bea34685a">23f6126</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/bloodamp/releases/tag/v0.1.0">release</a></p>
+    </div></div>
+    <div class="notes">
+<p>The first release, for Linux and Windows.</p>
+<ul><li>Plays music: WAV, FLAC, MP3, Opus, Ogg Vorbis, AAC in M4A files, and tracker music (MOD, S3M, XM and IT).</li>
+<li>Plays films: MP4, QuickTime, WebM and Matroska, with H.264, H.265, VP8, VP9 or AV1 pictures. Their sound can be AAC, MP3, FLAC, Vorbis, Opus, AC-3, E-AC-3, DTS, DTS-HD Master Audio, TrueHD or MLP, with up to 7.1 channels. HDR films are brought down to what a common screen shows.</li>
+<li>Shows text subtitles, from films and from <code>.srt</code> files, and lets you choose the audio track.</li>
+<li>Has a window with a spectrum, a list of songs, a file browser, drag and drop, and full screen. On Linux it plays in the terminal too.</li>
+<li>Every decoder is written in Blood, and there's no C code. Where official test files exist, they were compared with those. The <a href="https://github.com/sithtoast/bloodamp#readme">README</a> lists what isn't supported yet.</li></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot">changelogs: <span aria-current="page">bloodamp</span> · <a href="../heparin/">heparin</a> · <a href="../ferritin/">ferritin</a> · <a href="../angiogram/">angiogram</a> · <a href="../korotkoff/">korotkoff</a> · <a href="../blibbed/">blibbed</a> · <a href="../palscape-blood/">palscape-blood</a> · <a href="../cannula/">cannula</a></footer>
+</body>
+</html>
