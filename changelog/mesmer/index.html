@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mesmer changelog</title>
-<meta name="description" content="What's new in each version of Mesmer. The latest is 0.11.0.">
+<meta name="description" content="What's new in each version of Mesmer. The latest is 0.12.0.">
 <link rel="canonical" href="https://slopmaxxing.pro/changelog/mesmer/">
 <meta property="og:title" content="Mesmer changelog">
-<meta property="og:description" content="What's new in each version of Mesmer. The latest is 0.11.0.">
+<meta property="og:description" content="What's new in each version of Mesmer. The latest is 0.12.0.">
 <meta property="og:url" content="https://slopmaxxing.pro/changelog/mesmer/">
 <meta property="og:image" content="https://slopmaxxing.pro/mesmer/media/card.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,13 +25,28 @@
 <main>
   <header class="top">
     <div class="bar"><a class="name" href="../../mesmer/"><span>Mesmer</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/mesmer">github</a></nav></div>
-    <div class="title"><h1>changelog</h1><p>7 versions · latest <a href="#v0.11.0">0.11.0</a></p></div>
+    <div class="title"><h1>changelog</h1><p>8 versions · latest <a href="#v0.12.0">0.12.0</a></p></div>
     <p class="about">what's new in each version of Mesmer, newest first. <span>it's written in <a href="https://github.com/sithtoast/mesmer/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
-    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.11.0">0.11.0</a></li><li><a href="#v0.10.0">0.10.0</a></li><li><a href="#v0.9.0">0.9.0</a></li><li><a href="#v0.8.0">0.8.0</a></li><li><a href="#v0.7.1">0.7.1</a></li><li><a href="#v0.7.0">0.7.0</a></li><li><a href="#v0.6.0">0.6.0</a></li></ul></nav>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.12.0">0.12.0</a></li><li><a href="#v0.11.0">0.11.0</a></li><li><a href="#v0.10.0">0.10.0</a></li><li><a href="#v0.9.0">0.9.0</a></li><li><a href="#v0.8.0">0.8.0</a></li><li><a href="#v0.7.1">0.7.1</a></li><li><a href="#v0.7.0">0.7.0</a></li><li><a href="#v0.6.0">0.6.0</a></li></ul></nav>
   </header>
+  <section class="version" id="v0.12.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.12.0">0.12.0</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2027-01-02">2 January 2027</time></p>
+        <p>commit <a href="https://github.com/sithtoast/mesmer/commit/2fad016f7917957667c237111e4afdd74c9806e6">2fad016</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/mesmer/releases/tag/v0.12.0">release</a> <a class="out" href="https://github.com/sithtoast/mesmer/compare/v0.11.0...v0.12.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The Windows server takes the name Mesmer too.</p>
+<ul><li>On Windows, the folder in Program Files and the service are called Mesmer now, and no longer Blood Remote. <code>server.exe install</code> moves them and keeps the pairing. If the new service doesn't keep running, it goes back to the old one.<ul><li>Do this at the PC, as the connection ends meanwhile.</li>
+<li>An exclusion in Windows Defender for the old folder doesn't cover the new one.</li></ul></li>
+<li><code>server.exe uninstall</code> also removes the empty folder, unless it was started from there.</li>
+<li>Built with Blood 0.0.30. The programs are about a fifth smaller, and work as before.</li></ul>
+    </div>
+  </section>
   <section class="version" id="v0.11.0">
     <div class="rail"><div>
-        <h2><a href="#v0.11.0">0.11.0</a> <span class="stamp">latest</span></h2>
+        <h2><a href="#v0.11.0">0.11.0</a></h2>
         <p><time datetime="2027-01-01">1 January 2027</time></p>
         <p>commit <a href="https://github.com/sithtoast/mesmer/commit/de72d9881798c6eba816a37e7d8b329afe3c3114">de72d98</a></p>
         <p class="links"><a class="out" href="https://github.com/sithtoast/mesmer/releases/tag/v0.11.0">release</a> <a class="out" href="https://github.com/sithtoast/mesmer/compare/v0.10.0...v0.11.0">compare</a></p>
