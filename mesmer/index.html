@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-project="mesmer">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesmer: your Windows PC on your Mac, in HDR, written in Blood</title>
+<meta name="description" content="A remote desktop for seeing and controlling a Windows PC from a Mac, from its sign-in page on. With HDR, sound, files, games and Touch ID.">
+<link rel="canonical" href="https://slopmaxxing.pro/mesmer/">
+<meta property="og:title" content="Mesmer">
+<meta property="og:description" content="Your Windows PC on your Mac, in HDR. A remote desktop, written in Blood.">
+<meta property="og:url" content="https://slopmaxxing.pro/mesmer/">
+<meta property="og:image" content="https://slopmaxxing.pro/mesmer/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f0c19">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fascinate&family=Mystery+Quest&family=Spirax&family=Limelight&family=Elsie+Swash+Caps:wght@900&family=Emilys+Candy&family=Eagle+Lake&family=Federant&family=Risque&family=Gorditas:wght@700&text=Mesmr&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/mesmer.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <nav class="corner" aria-label="Site"><a class="home" href="../">slopmaxxing</a><a href="https://github.com/sithtoast/mesmer">github <span class="stars" data-stars="sithtoast/mesmer" hidden>0</span></a></nav>
+
+  <div class="hero gaze" id="gaze">
+    <div class="words">
+      <h1><button id="name" aria-label="Mesmer. Change its letters." title="change the letters">Mesmer</button></h1>
+      <p class="lede">named for a vampire's gaze: look into it once, and you stay. Mesmer puts your <a class="stamp" href="#more">Windows PC</a> on your Mac, in <a class="stamp" href="#hdr">HDR</a> and with a <a class="stamp" href="#speed">short delay</a>, to work on or to play. a remote desktop in the manner of Parsec, written in <a href="https://blood-lang.org">Blood</a>.</p>
+      <p class="status"><strong data-release="version">0.11.0</strong>, <time data-release="date" datetime="2027-01-01">1 January 2027</time>. free software, under the MIT licence.</p>
+      <div class="get">
+        <div class="halves">
+          <div><p class="half">1. the app, on your Mac</p>
+            <a class="grab" data-release="Mac.zip" href="https://github.com/sithtoast/mesmer/releases/download/v0.11.0/Mesmer-0.11.0-Mac.zip"><b>Mac</b><span>zip, 1.2 MB</span></a>
+            <p class="needs">needs Apple silicon. signed, and checked by Apple.</p></div>
+          <div><p class="half">2. the server, on the PC</p>
+            <a class="grab" data-release="Windows.zip" href="https://github.com/sithtoast/mesmer/releases/download/v0.11.0/Mesmer-0.11.0-Windows.zip"><b>Windows</b><span>zip, 0.8 MB</span></a>
+            <a class="grab" data-release="Linux-x86_64.tar.gz" href="https://github.com/sithtoast/mesmer/releases/download/v0.11.0/Mesmer-0.11.0-Linux-x86_64.tar.gz"><b>Linux, early</b><span>tar.gz, 0.6 MB</span></a>
+            <p class="needs">needs 64-bit Windows 10 or 11 and a graphics card that can encode video, or <a href="#linux">what Linux takes</a>. not signed.</p></div>
+        </div>
+        <p class="needs">use it only on your own network or a VPN: <a href="#safe">why</a>.</p>
+        <p class="also"><a class="out" href="https://github.com/sithtoast/mesmer/blob/main/remote/README.md">how to set it up</a><a class="out" href="https://github.com/sithtoast/mesmer/releases">all releases</a><a class="out" href="https://github.com/sithtoast/mesmer">source code</a></p>
+      </div>
+    </div>
+    <div class="scene">
+    <!-- The watch has the numbers of Mesmer's own icon, remote/icon/main.blood. -->
+    <svg viewBox="0 0 1000 1130" role="img" aria-label="Two eyes with red spirals in the dark. Below them a golden pocket watch swings on its chain, with the same spiral for a face.">
+      <defs>
+      <radialGradient id="m-red" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="215"><stop offset="0" stop-color="#d0142f"/><stop offset="0.25" stop-color="#c3132c"/><stop offset="0.5" stop-color="#b51129"/><stop offset="0.75" stop-color="#a50f26"/><stop offset="1" stop-color="#950d22"/></radialGradient>
+      <linearGradient id="m-gold" gradientUnits="userSpaceOnUse" x1="-178.600" y1="-178.600" x2="178.600" y2="178.600"><stop offset="0" stop-color="#ffe2a0"/><stop offset="0.25" stop-color="#efcc8b"/><stop offset="0.5" stop-color="#deb473"/><stop offset="0.75" stop-color="#cc9755"/><stop offset="1" stop-color="#b87420"/></linearGradient>
+      <path id="m-arms" d="M31.8 19.8L32.1 30.5L29.8 41.5L25.1 52.3L18 62.3L8.9 71.1L-2 78.4L-14.3 84.1L-27.8 87.8L-42.1 89.5L-56.9 89.2L-71.8 86.7L-86.7 82.1L-101.2 75.5L-115 67L-128 56.6L-139.8 44.4L-150.4 30.8L-159.6 15.7L-167.2 -0.5L-173.1 -17.8L-177.3 -35.9L-179.6 -54.6L-180 -73.8L-178.4 -93.3L-175 -112.7L-169.7 -132.1A215 215 0 0 1 132.1 -169.7L112.7 -175L93.3 -178.4L73.8 -180L54.6 -179.6L35.9 -177.3L17.8 -173.1L0.5 -167.2L-15.7 -159.6L-30.8 -150.4L-44.4 -139.8L-56.6 -128L-67 -115L-75.5 -101.2L-82.1 -86.7L-86.7 -71.8L-89.2 -56.9L-89.5 -42.1L-87.8 -27.8L-84.1 -14.3L-78.4 -2L-71.1 8.9L-62.3 18L-52.3 25.1L-41.5 29.8L-30.5 32.1L-19.8 31.8A37.5 37.5 0 0 0 31.8 19.8zM-31.8 -19.8L-32.1 -30.5L-29.8 -41.5L-25.1 -52.3L-18 -62.3L-8.9 -71.1L2 -78.4L14.3 -84.1L27.8 -87.8L42.1 -89.5L56.9 -89.2L71.8 -86.7L86.7 -82.1L101.2 -75.5L115 -67L128 -56.6L139.8 -44.4L150.4 -30.8L159.6 -15.7L167.2 0.5L173.1 17.8L177.3 35.9L179.6 54.6L180 73.8L178.4 93.3L175 112.7L169.7 132.1A215 215 0 0 1 -132.1 169.7L-112.7 175L-93.3 178.4L-73.8 180L-54.6 179.6L-35.9 177.3L-17.8 173.1L-0.5 167.2L15.7 159.6L30.8 150.4L44.4 139.8L56.6 128L67 115L75.5 101.2L82.1 86.7L86.7 71.8L89.2 56.9L89.5 42.1L87.8 27.8L84.1 14.3L78.4 2L71.1 -8.9L62.3 -18L52.3 -25.1L41.5 -29.8L30.5 -32.1L19.8 -31.8A37.5 37.5 0 0 0 -31.8 -19.8z"/>
+      <g id="m-eye"><path d="M-196-22C-96-74 84-58 196 62 96 118-96 104-196-22z" fill="#fff3e6"/></g>
+      <clipPath id="m-lids"><path d="M-196-22C-96-74 84-58 196 62 96 118-96 104-196-22z"/></clipPath>
+      </defs>
+      <g transform="translate(215 250)"><g class="lids"><use href="#m-eye"/><g clip-path="url(#m-lids)"><g><g class="iris"><g transform="translate(0 20)"><circle r="82" fill="#3c0410"/><g transform="scale(.35)"><g class="spin"><circle r="215" fill="#fff3e6"/><use href="#m-arms" fill="url(#m-red)"/></g></g><circle r="17" fill="#1a0a12"/></g></g></g></g><path d="M-196-22C-96-74 84-58 196 62 96 118-96 104-196-22z" fill="none" stroke="#1a0a12" stroke-width="14" stroke-linejoin="round"/></g></g>
+      <g transform="translate(785 250) scale(-1 1)"><g class="lids"><use href="#m-eye"/><g clip-path="url(#m-lids)"><g transform="scale(-1 1)"><g class="iris"><g transform="translate(0 20)"><circle r="82" fill="#3c0410"/><g transform="scale(.35)"><g class="spin"><circle r="215" fill="#fff3e6"/><use href="#m-arms" fill="url(#m-red)"/></g></g><circle r="17" fill="#1a0a12"/></g></g></g></g><path d="M-196-22C-96-74 84-58 196 62 96 118-96 104-196-22z" fill="none" stroke="#1a0a12" stroke-width="14" stroke-linejoin="round"/></g></g>
+      <g class="swing"><g transform="translate(500 850)"><path d="M0-422V-3200" stroke="#ffe2a0" stroke-width="42" stroke-linecap="round" stroke-dasharray=".1 65" fill="none"/>
+        <circle cy="-350" r="45" fill="none" stroke="#ffe2a0" stroke-width="25"/><path d="M-35-315h70v80h-70z" fill="url(#m-gold)"/>
+        <circle r="260" fill="url(#m-gold)"/>
+        <g class="spin"><circle r="215.500" fill="#fff3e6"/><use href="#m-arms" fill="url(#m-red)"/></g></g></g>
+    </svg>
+    <button id="hold" hidden>stop the watch</button>
+    </div>
+  </div>
+
+  <section class="band" id="hdr" aria-labelledby="h-hdr">
+    <header><h2 id="h-hdr">Brighter than white</h2><div><p>if the PC's screen is in HDR, Mesmer sends HDR and your Mac shows it. there's nothing to set up.</p></div></header>
+    <div class="parts">
+      <div><h3>White stays white</h3><p>plain white in Windows is plain white on the Mac. games and films go above that, as far as your Mac's screen can.</p></div>
+      <div><h3>Colours it has checked</h3><p>graphics cards differ in how they make HDR video. so the PC first sends known colours through each way, and takes one that gets them right.</p></div>
+      <div><h3>No HDR on your Mac?</h3><p>then the PC turns it into proper plain colour, not the washed-out kind.</p></div>
+    </div>
+    <p class="note">needs a card in the PC that can encode HEVC with 10 bits. Stats for Nerds says how bright each screen can go.</p>
+  </section>
+
+  <section class="band" id="speed" aria-labelledby="h-speed">
+    <header><h2 id="h-speed">A picture's way to you</h2><div><p>15 thousandths of a second from when Windows draws it to when the Mac has drawn it, over Wi-Fi. 99 of 100 pictures took less than 21.</p></div></header>
+    <div>
+      <dl class="way" style="--all:14.9">
+        <div style="--from:0;--n:5.9"><dt>the PC's graphics card packs it</dt><dd><span>5.9 ms</span></dd></div>
+        <div style="--from:5.9;--n:5.3"><dt>it goes through the air</dt><dd><span>5.3 ms</span></dd></div>
+        <div style="--from:11.2;--n:2.3"><dt>the Mac's video chip unpacks it</dt><dd><span>2.3 ms</span></dd></div>
+        <div style="--from:13.5;--n:1.4"><dt>the Mac draws it</dt><dd><span>1.4 ms</span></dd></div>
+      </dl>
+      <p class="note">the middle of half an hour of pictures, measured on 24 December 2026 with a Radeon RX 7900 XTX in the PC, and with the radio link for AirDrop turned off on the Mac. until the picture is on the Mac's screen, macOS takes about 20 ms more. a wired network isn't measured yet. <a class="out" href="https://github.com/sithtoast/mesmer/blob/main/PLAN.md#milestone-1-status-24-december-2026">all the measurements</a></p>
+    </div>
+  </section>
+
+  <section class="band" id="more" aria-labelledby="h-more">
+    <header><h2 id="h-more">Bells and whistles</h2><div><p>you see the PC from its sign-in page on, and Windows Hello can stay as strict as it is.</p></div></header>
+    <div class="parts">
+      <div><h3>Unlock with Touch ID</h3><p>touch the Mac's sensor, and Mesmer types the PIN on the PC. it's off until you want it, and the PIN stays on your Mac, locked by its Secure Enclave.</p></div>
+      <div><h3>Copy here, paste there</h3><p>text, pictures, files and folders, both ways. what a password manager marks as private stays where it is.</p></div>
+      <div><h3>Sound</h3><p>what the PC plays comes out of your Mac. the PC's own speakers can keep quiet meanwhile.</p></div>
+      <div><h3>Games</h3><p>when a game hides the pointer, it gets the mouse by itself. in the game's menus the pointer is back.</p></div>
+      <div><h3>Controllers</h3><p>an Xbox controller or a DualSense on the Mac shows up on the PC, without a driver there. so far that's only tested in a virtual machine.</p></div>
+      <div><h3>A control strip</h3><p>like the one in Mac OS 9, drawn dot by dot. it has everything you'd switch, and Stats for Nerds with the delay of each step.</p></div>
+      <div><h3>The right size</h3><p>the PC can take a resolution and a zoom that suit your Mac, and goes back to its own afterwards. or pinch to magnify, up to 8 times.</p></div>
+      <div><h3>Several PCs</h3><p>up to eight, each with its own settings. one touch when you open Mesmer is enough for all of them.</p></div>
+      <div><h3>Bad Wi-Fi</h3><p>the PC sends spare packets for those that get lost, and less detail while there's too little room.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="linux" aria-labelledby="h-linux">
+    <header><h2 id="h-linux">A Linux PC, too</h2><div><p>this one is early. it has only run on one PC so far, with Fedora 45, GNOME and a Radeon RX 7900 XTX.</p></div></header>
+    <div class="parts">
+      <div><h3>What it takes</h3><p>64-bit Linux and a graphics card that can encode AV1. and a Mac with an M3 or later, as older ones have no chip for AV1.</p></div>
+      <div><h3>What works</h3><p>the picture, also of the lock screen, the keyboard and the mouse. with GNOME also the resolution, and copying text, pictures and files. copying hasn't been tried with a real GNOME yet.</p></div>
+      <div><h3>What doesn't</h3><p>sound, HDR, controllers, zoom and Touch ID. it doesn't start with the PC either: you run it when you want it.</p></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-call">
+    <header><h2 id="h-call">Don't call it</h2><div><p>the PC calls the Mac, not the other way round, so Windows' firewall can stay as it is. until it does, a red phone waits with you. look at its dial, or let it ring.</p></div></header>
+    <figure class="phone" id="phone">
+      <!-- As in Mesmer itself: the shapes and the movements are those of remote/viewer/phone.blood. -->
+      <button aria-label="A red telephone with a golden dial, and the watch's spiral in the middle of it. Let it ring." title="let it ring">
+        <svg viewBox="-190 -165 380 345" aria-hidden="true">
+          <defs><linearGradient id="p-gold" gradientUnits="userSpaceOnUse" x1="-62.5" y1="-62.5" x2="62.5" y2="62.5"><stop offset="0" stop-color="#ffe2a0"/><stop offset="0.25" stop-color="#efcc8b"/><stop offset="0.5" stop-color="#deb473"/><stop offset="0.75" stop-color="#cc9755"/><stop offset="1" stop-color="#b87420"/></linearGradient><linearGradient id="p-dial" gradientUnits="userSpaceOnUse" x1="-62.5" y1="-8.5" x2="62.5" y2="116.5"><stop offset="0" stop-color="#ffe2a0"/><stop offset="0.25" stop-color="#efcc8b"/><stop offset="0.5" stop-color="#deb473"/><stop offset="0.75" stop-color="#cc9755"/><stop offset="1" stop-color="#b87420"/></linearGradient><linearGradient id="p-red" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-50" y2="170"><stop offset="0" stop-color="#f0384e"/><stop offset="0.25" stop-color="#d93145"/><stop offset="0.5" stop-color="#be283b"/><stop offset="0.75" stop-color="#a01d2f"/><stop offset="1" stop-color="#7a0a1e"/></linearGradient><linearGradient id="p-held" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-124" y2="-36"><stop offset="0" stop-color="#f0384e"/><stop offset="0.25" stop-color="#d93145"/><stop offset="0.5" stop-color="#be283b"/><stop offset="0.75" stop-color="#a01d2f"/><stop offset="1" stop-color="#7a0a1e"/></linearGradient>
+          <linearGradient id="p-edge" x2="0" y2="1"><stop stop-color="#ff7f8c"/><stop offset=".7" stop-color="#ff7f8c" stop-opacity="0"/></linearGradient>
+          <radialGradient id="p-face" gradientUnits="userSpaceOnUse" cx="0" cy="54" r="73"><stop offset="0" stop-color="#fff3e6"/><stop offset="0.25" stop-color="#faecdd"/><stop offset="0.5" stop-color="#f5e5d4"/><stop offset="0.75" stop-color="#efdeca"/><stop offset="1" stop-color="#ead6c0"/></radialGradient><clipPath id="p-eye"><circle r="192.500"/></clipPath></defs>
+          <rect x="-64" y="-96" width="20" height="72" rx="6" fill="url(#p-gold)"/><rect x="44" y="-96" width="20" height="72" rx="6" fill="url(#p-gold)"/>
+          <path d="M138.7 130L141.1 136.7L141.2 143L138.7 148.4L134 152.5L127.2 155.1L119.1 156L104.2 156L89.3 156L74.4 156L59.5 156L44.7 156L29.8 156L14.9 156L0 156L-14.9 156L-29.8 156L-44.7 156L-59.5 156L-74.4 156L-89.3 156L-104.2 156L-119.1 156L-127.2 155.1L-134 152.5L-138.7 148.4L-141.2 143L-141.1 136.7L-138.7 130L-134.2 121L-129.6 112L-125.1 103L-120.7 94L-116.3 85L-112.1 76L-108.1 67L-104.2 58L-100.6 49L-97.1 40L-93.9 31L-91 22L-88.4 13L-86 4L-84.1 -5L-82.4 -14L-80.9 -20.7L-78.5 -27L-75.3 -32.4L-71.5 -36.5L-67.2 -39.1L-62.7 -40L-54.9 -40L-47 -40L-39.2 -40L-31.4 -40L-23.5 -40L-15.7 -40L-7.8 -40L0 -40L7.8 -40L15.7 -40L23.5 -40L31.4 -40L39.2 -40L47 -40L54.9 -40L62.7 -40L67.2 -39.1L71.5 -36.5L75.3 -32.4L78.5 -27L80.9 -20.7L82.4 -14L84.1 -5L86 4L88.4 13L91 22L93.9 31L97.1 40L100.6 49L104.2 58L108.1 67L112.1 76L116.3 85L120.7 94L125.1 103L129.6 112L134.2 121z" fill="url(#p-red)"/><path d="M138.7 130L141.1 136.7L141.2 143L138.7 148.4L134 152.5L127.2 155.1L119.1 156L104.2 156L89.3 156L74.4 156L59.5 156L44.7 156L29.8 156L14.9 156L0 156L-14.9 156L-29.8 156L-44.7 156L-59.5 156L-74.4 156L-89.3 156L-104.2 156L-119.1 156L-127.2 155.1L-134 152.5L-138.7 148.4L-141.2 143L-141.1 136.7L-138.7 130L-134.2 121L-129.6 112L-125.1 103L-120.7 94L-116.3 85L-112.1 76L-108.1 67L-104.2 58L-100.6 49L-97.1 40L-93.9 31L-91 22L-88.4 13L-86 4L-84.1 -5L-82.4 -14L-80.9 -20.7L-78.5 -27L-75.3 -32.4L-71.5 -36.5L-67.2 -39.1L-62.7 -40L-54.9 -40L-47 -40L-39.2 -40L-31.4 -40L-23.5 -40L-15.7 -40L-7.8 -40L0 -40L7.8 -40L15.7 -40L23.5 -40L31.4 -40L39.2 -40L47 -40L54.9 -40L62.7 -40L67.2 -39.1L71.5 -36.5L75.3 -32.4L78.5 -27L80.9 -20.7L82.4 -14L84.1 -5L86 4L88.4 13L91 22L93.9 31L97.1 40L100.6 49L104.2 58L108.1 67L112.1 76L116.3 85L120.7 94L125.1 103L129.6 112L134.2 121z" fill="url(#p-edge)"/><path d="M133.7 130L135.5 135.6L135.5 140.8L133.5 145.3L129.5 148.7L124 150.9L117.3 151.6L102.7 151.6L88 151.6L73.3 151.6L58.7 151.6L44 151.6L29.3 151.6L14.7 151.6L0 151.6L-14.7 151.6L-29.3 151.6L-44 151.6L-58.7 151.6L-73.3 151.6L-88 151.6L-102.7 151.6L-117.3 151.6L-124 150.9L-129.5 148.7L-133.5 145.3L-135.5 140.8L-135.5 135.6L-133.7 130L-129.2 121L-124.8 112L-120.5 103L-116.2 94L-112.1 85L-108 76L-104.1 67L-100.4 58L-96.9 49L-93.6 40L-90.5 31L-87.7 22L-85.1 13L-82.9 4L-81 -5L-79.4 -14L-78.1 -19.6L-76.1 -24.8L-73.4 -29.3L-70.2 -32.7L-66.6 -34.9L-62.8 -35.6L-55 -35.6L-47.1 -35.6L-39.3 -35.6L-31.4 -35.6L-23.6 -35.6L-15.7 -35.6L-7.9 -35.6L0 -35.6L7.9 -35.6L15.7 -35.6L23.6 -35.6L31.4 -35.6L39.3 -35.6L47.1 -35.6L55 -35.6L62.8 -35.6L66.6 -34.9L70.2 -32.7L73.4 -29.3L76.1 -24.8L78.1 -19.6L79.4 -14L81 -5L82.9 4L85.1 13L87.7 22L90.5 31L93.6 40L96.9 49L100.4 58L104.1 67L108 76L112.1 85L116.2 94L120.5 103L124.8 112L129.2 121z" fill="url(#p-red)"/>
+          <rect x="-160" y="151" width="320" height="18" rx="9" fill="#3a0410"/>
+          <circle cy="54" r="80" fill="url(#p-dial)"/><circle cy="54" r="73" fill="url(#p-face)"/><g fill="#4a0512"><circle cx="34.8" cy="97.9" r="10.4"/><circle cx="8.4" cy="109.4" r="10.4"/><circle cx="-20.2" cy="106.2" r="10.4"/><circle cx="-43.5" cy="89.3" r="10.4"/><circle cx="-55.3" cy="63" r="10.4"/><circle cx="-52.4" cy="34.4" r="10.4"/><circle cx="-35.7" cy="10.9" r="10.4"/><circle cx="-9.6" cy="-1.2" r="10.4"/><circle cx="19.1" cy="1.3" r="10.4"/><circle cx="42.7" cy="17.8" r="10.4"/></g><circle cy="54" r="39" fill="url(#p-dial)"/>
+          <g transform="translate(0 54) scale(.1818)"><g class="spin" clip-path="url(#p-eye)"><circle r="193" fill="#fff3e6"/><use href="#m-arms" fill="url(#m-red)"/></g></g>
+          <g class="receiver"><path d="M140 -89.3L139.5 -85.3L137.9 -81.8L135.3 -79L132 -77.2L128.1 -76.4L124 -76.7L108.5 -79.6L93 -82.1L77.5 -84.2L62 -85.9L46.5 -87.3L31 -88.2L15.5 -88.8L0 -89L-15.5 -88.8L-31 -88.2L-46.5 -87.3L-62 -85.9L-77.5 -84.2L-93 -82.1L-108.5 -79.6L-124 -76.7L-128.1 -76.4L-132 -77.2L-135.3 -79L-137.9 -81.8L-139.5 -85.3L-140 -89.3L-140 -89.4L-140 -89.6L-140 -89.7L-140 -89.8L-140 -89.9L-140 -90.1L-140 -90.2L-140 -90.3L-140 -90.4L-140 -90.6L-140 -90.7L-140 -90.8L-140 -90.9L-140 -91.1L-140 -91.2L-140 -91.3L-139.5 -95.6L-137.9 -99.8L-135.3 -103.7L-132 -106.9L-128.1 -109.3L-124 -110.7L-108.5 -113.6L-93 -116.1L-77.5 -118.2L-62 -119.9L-46.5 -121.3L-31 -122.2L-15.5 -122.8L0 -123L15.5 -122.8L31 -122.2L46.5 -121.3L62 -119.9L77.5 -118.2L93 -116.1L108.5 -113.6L124 -110.7L128.1 -109.3L132 -106.9L135.3 -103.7L137.9 -99.8L139.5 -95.6L140 -91.3L140 -91.2L140 -91.1L140 -90.9L140 -90.8L140 -90.7L140 -90.6L140 -90.4L140 -90.3L140 -90.2L140 -90.1L140 -89.9L140 -89.8L140 -89.7L140 -89.6L140 -89.4z" fill="url(#p-held)"/><rect x="-158" y="-95" width="68" height="46" rx="14" fill="url(#p-held)"/><rect x="90" y="-95" width="68" height="46" rx="14" fill="url(#p-held)"/><path d="M120 -103.5L119.9 -102.8L119.7 -102.2L119.2 -101.8L118.7 -101.5L118.1 -101.3L117.4 -101.4L102.7 -104L88.1 -106.2L73.4 -108.1L58.7 -109.6L44 -110.8L29.4 -111.7L14.7 -112.2L0 -112.4L-14.7 -112.2L-29.4 -111.7L-44 -110.8L-58.7 -109.6L-73.4 -108.1L-88.1 -106.2L-102.7 -104L-117.4 -101.4L-118.1 -101.3L-118.7 -101.5L-119.2 -101.8L-119.7 -102.2L-119.9 -102.8L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-120 -103.5L-119.9 -104.2L-119.7 -104.9L-119.2 -105.5L-118.7 -106L-118.1 -106.4L-117.4 -106.6L-102.7 -109.2L-88.1 -111.4L-73.4 -113.3L-58.7 -114.8L-44 -116L-29.4 -116.9L-14.7 -117.4L0 -117.6L14.7 -117.4L29.4 -116.9L44 -116L58.7 -114.8L73.4 -113.3L88.1 -111.4L102.7 -109.2L117.4 -106.6L118.1 -106.4L118.7 -106L119.2 -105.5L119.7 -104.9L119.9 -104.2L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5L120 -103.5z" fill="#ff9aa4"/><rect x="-161" y="-56.6" width="74" height="11.2" rx="4" fill="url(#p-gold)"/><rect x="87" y="-56.6" width="74" height="11.2" rx="4" fill="url(#p-gold)"/></g>
+        </svg>
+      </button>
+      <figcaption><b>Waiting for PC 1 to call</b><span>It calls this Mac by itself once it runs</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="band" id="safe" aria-labelledby="h-safe">
+    <header><h2 id="h-safe">It has to be invited in</h2><div><p>as vampires do. you pair the two once: both show a code of six digits, and you say yes on both.</p></div></header>
+    <div>
+      <div class="parts">
+        <div><h3>Strangers get no answer</h3><p>everything is encrypted, with the Noise protocol. the Mac's key opens with Touch ID or your password.</p></div>
+        <div><h3>In separate parts</h3><p>what sees the PC's screen never touches the network. what talks to the network can't see the screen or write files.</p></div>
+      </div>
+      <ul class="nope wary">
+        <li><strong>use it only on your own network or a VPN.</strong> it can control the whole PC, and nobody has audited Blood's cryptography.</li>
+        <li><strong>Windows Defender may remove it from the PC.</strong> it's a new, unsigned program that runs as a service with full rights. <a class="out" href="https://github.com/sithtoast/mesmer/blob/main/remote/README.md#set-up-the-pc-once">what allowing it means</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-in">
+    <header><h2 id="h-in">What's in it</h2><div><p>one package from <a href="../trinity/">the holy trinity</a>. the rest is Mesmer's own, and what macOS, Windows and Linux bring.</p></div></header>
+    <div class="parts">
+      <div><h3><a href="../trinity/#angiogram">Angiogram</a></h3><p>has the Mac's video chip decode the pictures, in plain colour and in HDR. it hands them over without copying them. for a Linux PC, it also has the graphics card encode them.</p></div>
+      <div><h3>Its own pictures</h3><p>the icon, the phone and the strip are drawn by Blood code. there are no image files.</p></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-not">
+    <header><h2 id="h-not">Not yet</h2><div><p><a class="out" href="https://github.com/sithtoast/mesmer/blob/main/remote/README.md">the guide</a> says more about what works.</p></div></header>
+    <ul class="nope">
+      <li>seeing a PC from Linux. that's begun, and has no window yet.</li>
+      <li>more than one of the PC's screens. you see the main one, and windows from the others come there.</li>
+      <li>the Mac's microphone, and a controller's rumble</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot"><a href="../">slopmaxxing</a> · <a href="https://github.com/sithtoast/mesmer">github</a> · <a href="https://github.com/sithtoast/mesmer/issues">report a problem</a> · <a href="https://github.com/sithtoast/mesmer/blob/main/LICENSE">MIT</a></footer>
+<script src="../js/mesmer.js"></script>
+</body>
+</html>

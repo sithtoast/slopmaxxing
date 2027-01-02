@@ -1,0 +1,52 @@
+/* the night of the icon, where the watch hangs */
+body { background: radial-gradient(90rem 62rem at 78% -6rem, #3b1530, #1f0c19 48%, transparent 100%) no-repeat var(--ground); overflow-x: clip; }
+.corner { position: relative; z-index: 1; }
+
+.gaze { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 40px clamp(32px, 6vw, 96px); align-items: start; }
+/* every kind of letters gets its own size, so that the name stays about as wide, and the page below it stays put */
+h1 { display: flex; align-items: center; height: 1.1em; font-size: clamp(5.4rem, 12.5vw, 10.5rem); font-weight: 400; color: #ffe2a0; }
+h1 button { font: 400 .83em/1 "Fascinate", Impact, sans-serif; white-space: nowrap; }
+.lede { margin-top: 2em; }
+.halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8em 24px; }
+.half { color: var(--soft); }
+.halves .grab { width: 100%; margin-top: .7em; justify-content: space-between; padding: 1em 1.1em; column-gap: .6em; }
+.scene { position: relative; text-align: center; }
+.scene svg { display: block; width: 100%; height: auto; overflow: visible; pointer-events: none; }
+
+/* the chain is fixed far above the page. a pendulum is slowest at its ends. */
+.swing { transform-origin: 500px -1300px; animation: swing 2.6s cubic-bezier(.37, 0, .63, 1) infinite alternate; }
+.spin { animation: spin 16s linear infinite; }
+.iris { transform: translate(var(--x, 0), var(--y, 0)); transition: transform .3s ease-out; }
+.lids { transform-origin: 0 20px; animation: blink 7s infinite; }
+@keyframes swing { from { transform: rotate(5deg); } to { transform: rotate(-5deg); } }
+@keyframes spin { to { transform: rotate(-360deg); } }
+@keyframes blink { 0%, 95.500%, 100% { transform: none; } 97.500% { transform: scaleY(.06); } }
+body:has(.held) :is(.swing, .spin, .lids) { animation-play-state: paused; }
+.scene button { position: relative; margin-top: 1.6em; padding: .5em .4em; min-height: 40px; color: var(--soft); border-bottom: 1px solid var(--rule); }
+.scene button:hover { color: var(--text); border-color: var(--soft); }
+
+/* each step begins where the one before it ends */
+.way { border-top: 1px solid #2b2825; }
+.way > div { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); column-gap: 24px; align-items: center; padding: .7em 0; border-bottom: 1px solid #2b2825; }
+.way dd { display: flex; align-items: center; gap: .8em; color: var(--ink-text); white-space: nowrap; }
+.way dd::before { content: ""; flex: none; height: 14px; margin-left: calc((100% - 5.4em) * var(--from) / var(--all)); width: calc((100% - 5.4em) * var(--n) / var(--all)); background: var(--ink); }
+
+.phone { text-align: center; font-family: -apple-system, system-ui, sans-serif; }
+.phone button { display: block; width: min(300px, 70vw); margin-inline: auto; }
+.phone svg { display: block; width: 100%; height: auto; overflow: visible; }
+.phone b { display: block; margin-top: 1.2em; font-size: 1.3em; font-weight: 600; }
+.phone span { color: var(--faint); }
+.phone .spin { animation-duration: 7s; }
+.receiver { transform-origin: 0 -86px; }
+.ringing .receiver { animation: rattle .045s linear infinite alternate, hop .07s linear infinite alternate; }
+@keyframes rattle { from { rotate: -.05rad; } to { rotate: .05rad; } }
+@keyframes hop { from { translate: 0 -4px; } to { translate: 0 -10px; } }
+.wary { margin-top: 2.6em; }
+.wary strong { font-weight: 500; color: var(--text); }
+
+@media (max-width: 900px) {
+  .gaze { grid-template-columns: minmax(0, 1fr); padding-top: 12px; }
+  .scene { order: -1; width: min(58vw, 300px); margin-inline: auto; }
+}
+@media (max-width: 560px) { .halves { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) { .way > div { grid-template-columns: minmax(0, 1fr); row-gap: .2em; } }
