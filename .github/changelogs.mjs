@@ -10,6 +10,7 @@ const PROJECTS = [
   { name: 'Angiogram', page: 'trinity/#angiogram', look: 'trinity', font: 'Jacquard+24' },
   { name: 'Korotkoff', page: 'trinity/#korotkoff', look: 'trinity', font: 'Jacquard+24' },
   { name: 'Blibbed', page: 'blibbed/', look: 'blibbed', sign: 'blibbed/media/name.png' },
+  { name: 'Mesmer', page: 'mesmer/', look: 'mesmer', font: 'Fascinate' },
   { name: 'palscape-blood' },
   { name: 'cannula' },
 ].map(p => ({ file: 'CHANGELOG.md', ...p, slug: p.name.toLowerCase(), repo: `sithtoast/${p.name.toLowerCase()}` }))

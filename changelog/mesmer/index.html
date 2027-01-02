@@ -1,0 +1,145 @@
+<!doctype html>
+<!-- Made by .github/changelogs.mjs. Changes made here are lost. -->
+<html lang="en" data-project="mesmer">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesmer changelog</title>
+<meta name="description" content="What's new in each version of Mesmer. The latest is 0.11.0.">
+<link rel="canonical" href="https://slopmaxxing.pro/changelog/mesmer/">
+<meta property="og:title" content="Mesmer changelog">
+<meta property="og:description" content="What's new in each version of Mesmer. The latest is 0.11.0.">
+<meta property="og:url" content="https://slopmaxxing.pro/changelog/mesmer/">
+<meta property="og:image" content="https://slopmaxxing.pro/mesmer/media/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="../../mesmer/media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fascinate&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/changelog.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><filter id="ink" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".045 .11" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main>
+  <header class="top">
+    <div class="bar"><a class="name" href="../../mesmer/"><span>Mesmer</span></a><nav class="corner" aria-label="Site"><a href="../../">slopmaxxing</a><a class="out" href="https://github.com/sithtoast/mesmer">github</a></nav></div>
+    <div class="title"><h1>changelog</h1><p>7 versions · latest <a href="#v0.11.0">0.11.0</a></p></div>
+    <p class="about">what's new in each version of Mesmer, newest first. <span>it's written in <a href="https://github.com/sithtoast/mesmer/blob/HEAD/CHANGELOG.md">CHANGELOG.md</a>, and this page follows within about an hour.</span></p>
+    <nav class="versions" aria-labelledby="h-versions"><h2 id="h-versions">versions</h2><ul><li><a href="#v0.11.0">0.11.0</a></li><li><a href="#v0.10.0">0.10.0</a></li><li><a href="#v0.9.0">0.9.0</a></li><li><a href="#v0.8.0">0.8.0</a></li><li><a href="#v0.7.1">0.7.1</a></li><li><a href="#v0.7.0">0.7.0</a></li><li><a href="#v0.6.0">0.6.0</a></li></ul></nav>
+  </header>
+  <section class="version" id="v0.11.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.11.0">0.11.0</a> <span class="stamp">latest</span></h2>
+        <p><time datetime="2027-01-01">1 January 2027</time></p>
+        <p>commit <a href="https://github.com/sithtoast/mesmer/commit/de72d9881798c6eba816a37e7d8b329afe3c3114">de72d98</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/mesmer/releases/tag/v0.11.0">release</a> <a class="out" href="https://github.com/sithtoast/mesmer/compare/v0.10.0...v0.11.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>The first version to download: an app for the Mac, a server for Windows, and an early server for Linux.</p>
+<ul><li>New: a server for Linux, as an early version. It sends the picture in AV1, also of the lock screen, and takes the keyboard and the mouse. With GNOME, the Mac can also choose the PC's resolution, and text, pictures and files can be copied both ways.<ul><li>It needs a graphics card that can encode AV1, and a Mac with an M3 or later.</li>
+<li>Sound, HDR, controllers, zoom and unlocking with Touch ID don't work there yet, and it doesn't start with the PC by itself.</li>
+<li>It has only run on one PC so far, with Fedora 45, GNOME and a Radeon RX 7900 XTX. Copying was only tested without a real GNOME.</li></ul></li>
+<li>Stats for Nerds says whether the picture is in HDR, and how bright the PC's screen and the Mac's can go.</li>
+<li>The Mac app is signed, and checked by Apple. The programs for Windows and Linux aren't signed.</li>
+<li>Uses <a href="https://github.com/sithtoast/angiogram">Angiogram</a> 0.8.0.</li>
+<li>The server for Windows works as in 0.10.0.</li>
+<li>Mesmer is free software now, under the MIT License.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.10.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.10.0">0.10.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/mesmer/commit/d19dd85e4a6e2b98471f86a8a3fd909f21c81a97">d19dd85</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/mesmer/tree/v0.10.0">code</a> <a class="out" href="https://github.com/sithtoast/mesmer/compare/v0.9.0...v0.10.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Unlock the PC with Touch ID.</p>
+<ul><li>New: if you keep the PC's PIN on the Mac, a touch unlocks the PC. Click the lock in the control strip, or press Control-Option-Command-U. It's off until you turn it on.<ul><li>The PIN is stored only on the Mac, encrypted to its Secure Enclave. It's sent only while Windows asks for it, and once for each touch. If Windows doesn't accept it, Mesmer deletes it.</li>
+<li>Both sides need this version.</li></ul></li>
+<li>Fixed: if a viewer came back at once, the PC could be left with the zoom of a borrowed resolution instead of its own.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.9.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.9.0">0.9.0</a></h2>
+        <p><time datetime="2026-12-29">29 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/mesmer/commit/bf01368e11bf7b31b50058b0d538a91414b32a7b">bf01368</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/mesmer/tree/v0.9.0">code</a> <a class="out" href="https://github.com/sithtoast/mesmer/compare/v0.8.0...v0.9.0">compare</a></p>
+    </div></div>
+    <div class="notes">
+<p>Magnify the picture, and see how long each step takes.</p>
+<ul><li>New: magnify a part of the picture, up to 8 times. Pinch, double-tap with two fingers, or hold Control-Option-Command and press plus or minus, or scroll. The part follows the mouse.</li>
+<li>New: Stats for Nerds, a small window on the control strip. It has the numbers that were in the title bar, also in games and in full screen. The title bar has the PC's name now.</li>
+<li>New: a red phone waits with you until the PC calls, and its receiver rattles when it does.</li>
+<li>Windows' zoom is in the control strip, too.</li>
+<li>Fixed: letting go of Command last, after one of Mesmer's own shortcuts, opened the Start menu.</li>
+<li>The server works as in 0.8.0.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.8.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.8.0">0.8.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+        <p>commit <a href="https://github.com/sithtoast/mesmer/commit/8e5f0043d11787999cbe7948fd5e23f34afd228f">8e5f004</a></p>
+        <p class="links"><a class="out" href="https://github.com/sithtoast/mesmer/tree/v0.8.0">code</a></p>
+    </div></div>
+    <div class="notes">
+<p>Several PCs, and a watch for an icon.</p>
+<ul><li>New: the Mac remembers up to 8 PCs, each with a name and settings of its own. One Touch ID is enough for all of them. Switch in the PC menu or in the control strip.</li>
+<li>New: an icon, a watch with a spiral for a face.</li>
+<li>Pairing, naming and forgetting PCs are in one window now, and so is the list of them. Before, the one for pairing came up empty and cut off.</li>
+<li>About Mesmer shows which version of Blood built it, and which packages are in it.</li>
+<li>The video is decoded with <a href="https://github.com/sithtoast/angiogram">Angiogram</a> 0.3.1 instead of Mesmer's own code. The pictures are the same, and it takes as long as before.</li>
+<li>Fixed: macOS could give the keyboard to another app right after Mesmer opened, so that the PC got no keys until a click.</li>
+<li>The server works as in 0.7.1. To build it, the PC needs neither git nor the internet now.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.7.1">
+    <div class="rail"><div>
+        <h2><a href="#v0.7.1">0.7.1</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+    </div></div>
+    <div class="notes">
+<p>HDR on AMD's graphics cards, and the control strip.</p>
+<ul><li>New: a control strip like the one in Mac OS 9, at the bottom left of the picture. Each icon shows how something is, and has a menu. The picture goes on while one is open.</li>
+<li>Fixed: with AMD's cards, a PC in HDR was shown in plain color, as no way to HDR video got the colors right. Now there's one that does.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.7.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.7.0">0.7.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+    </div></div>
+    <div class="notes">
+<p>HDR.</p>
+<ul><li>New: if the PC's screen is in HDR, the Mac shows it in HDR. What's plain white in Windows is the Mac's plain white. It needs this version on both sides, a card in the PC that can encode HEVC with 10 bits, and a Mac screen that can show HDR.</li>
+<li>Fixed: a PC in HDR looked washed out. Without HDR on the Mac, it's turned into proper plain color now.</li>
+<li><code>server.exe check</code> measures the colors of each way to HDR video on the PC's graphics card.</li></ul>
+    </div>
+  </section>
+  <section class="version" id="v0.6.0">
+    <div class="rail"><div>
+        <h2><a href="#v0.6.0">0.6.0</a></h2>
+        <p><time datetime="2026-12-28">28 December 2026</time></p>
+    </div></div>
+    <div class="notes">
+<p>The first version with a number.</p>
+<ul><li>Both programs have the same version now, and a build number. About Mesmer shows the Mac's and the PC's, and the Mac says so if they differ.</li></ul>
+    </div>
+  </section>
+  <section class="version">
+    <div class="rail"><div>
+        <h2>Before that</h2>
+        <p>24 December 2026 to 27 December 2026</p>
+    </div></div>
+    <div class="notes">
+<p>Mesmer was called Blood Remote until 27 December. By then it had the live picture from the sign-in page on, the keyboard and the mouse, Game Mode, sound, game controllers, copying of text, pictures and files, the choice of resolution, and a way through bad networks.</p>
+    </div>
+  </section>
+</main>
+<footer class="foot">changelogs: <a href="../bloodamp/">bloodamp</a> · <a href="../heparin/">heparin</a> · <a href="../ferritin/">ferritin</a> · <a href="../angiogram/">angiogram</a> · <a href="../korotkoff/">korotkoff</a> · <a href="../blibbed/">blibbed</a> · <span aria-current="page">mesmer</span> · <a href="../palscape-blood/">palscape-blood</a> · <a href="../cannula/">cannula</a></footer>
+</body>
+</html>
