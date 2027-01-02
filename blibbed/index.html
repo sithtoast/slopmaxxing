@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blibbed: a stupidly fast Doom engine, written in Blood</title>
-<meta name="description" content="A free engine for Doom, Doom II, Final Doom and Heretic on macOS, Linux and Windows. It was moved from C to Blood piece by piece, until no C was left.">
+<meta name="description" content="A free engine for Doom, Doom II, Final Doom, Heretic and Hexen on macOS, Linux and Windows. It was moved from C to Blood piece by piece, until no C was left.">
 <link rel="canonical" href="https://slopmaxxing.pro/blibbed/">
 <meta property="og:title" content="Blibbed">
 <meta property="og:description" content="A stupidly fast Doom engine, written in Blood. For macOS, Linux and Windows.">
@@ -26,7 +26,7 @@
 
   <div class="hero">
     <h1 class="wordmark"><button id="melt" aria-label="Blibbed. Melt it." title="melt it"><img src="media/name.png" width="183" height="54" alt="Blibbed"></button></h1>
-    <p class="lede">blood and gibbed: a stupidly <a class="stamp" href="#speed">fast</a> Doom engine, written in <a href="https://blood-lang.org">Blood</a>.<br>it plays <a class="stamp" href="#games">Doom</a>, Doom II, Final Doom and <a class="stamp" href="#games">Heretic</a> from your own copy, <a class="stamp" href="#looks">as in 1994</a> or crisper.</p>
+    <p class="lede">blood and gibbed: a stupidly <a class="stamp" href="#speed">fast</a> Doom engine, written in <a href="https://blood-lang.org">Blood</a>.<br>it plays <a class="stamp" href="#games">Doom</a>, Doom II, Final Doom, <a class="stamp" href="#raven">Heretic</a> and <a class="stamp" href="#raven">Hexen</a> from your own copy, <a class="stamp" href="#looks">as in 1994</a> or crisper.</p>
     <p class="status"><strong data-release="version">0.30.1</strong>, <time data-release="date" datetime="2027-01-02">2 January 2027</time>. free software, under the GPL. it comes without any games: you bring those.</p>
 
     <div class="get" id="download">
@@ -94,28 +94,38 @@
   <section class="band" id="games" aria-labelledby="h-games">
     <header><h2 id="h-games">What it plays</h2><div><p>it finds the games you have from Steam and lets you pick one. WADs of your own go in a folder.</p></div></header>
     <div>
-      <ul class="kinds"><li>Doom</li><li>Doom II</li><li>TNT: Evilution<small>Final Doom</small></li><li>The Plutonia Experiment<small>Final Doom</small></li><li>Heretic<small>1.3, for DOS</small></li><li>Sigil</li><li>Sigil II</li><li>DeHackEd patches</li><li>your own levels<small>for the original Doom and Doom II</small></li></ul>
-      <p class="note">add-ons that need a newer engine, such as Legacy of Rust, don't work. Heretic takes no add-ons yet.</p>
+      <ul class="kinds"><li>Doom</li><li>Doom II</li><li>TNT: Evilution<small>Final Doom</small></li><li>The Plutonia Experiment<small>Final Doom</small></li><li>Heretic<small>1.3, for DOS</small></li><li>Hexen<small>1.1, for DOS</small></li><li>Sigil</li><li>Sigil II</li><li>DeHackEd patches<small>for Doom and Heretic</small></li><li>your own levels<small>for the original Doom, Doom II and Heretic</small></li></ul>
+      <p class="note">add-ons that need a newer engine, such as Legacy of Rust, don't work. Hexen takes no add-ons or patches yet.</p>
+    </div>
+  </section>
+
+  <section class="band" id="raven" aria-labelledby="h-raven">
+    <header><h2 id="h-raven">Heretic and Hexen</h2><div><p>both come with Steam's Heretic + Hexen, and both have Crispy mode. each has its own rules, menus, music, saved games and <a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/playing.md#heretic">keys</a>.</p></div></header>
+    <div class="parts">
+      <div><h3>Hexen</h3><p>you play as the fighter, the cleric or the mage. its hubs, its scripts and the walls that swing and slide all work. up to four can play together, each as the class they choose.</p></div>
+      <div><h3>Add-ons for Heretic</h3><p>levels, pictures, sounds and music. they can bring episodes, stories and endings of their own, too.</p></div>
+      <div><h3>Patches for Heretic</h3><p>DeHackEd patches, also called HHE, for versions 1.0, 1.2 and 1.3. it works out which version a patch is for, and you can say it if it gets that wrong.</p></div>
     </div>
   </section>
 
   <section class="band" aria-labelledby="h-more">
     <header><h2 id="h-more">What else it does</h2><div><p>at first everything is as in 1994. the rest is there when you want it.</p></div></header>
     <div class="parts">
-      <div><h3>Plays with others</h3><p>two to four, together or against each other. players with Chocolate Doom and Crispy Doom can join, too. what you send isn't encrypted, so play with people you trust.</p></div>
-      <div><h3>Ten extras</h3><p>in Crispy mode: a crosshair, see-through fireballs, lamps that shine in the dark, Barons that bleed green, and six more. seven of the ten work in Heretic, too.</p></div>
-      <div><h3>The graphics chip</h3><p>a trial: in Crispy mode it can draw the level as fine as your window is, in Doom and in Heretic. <kbd>Alt</kbd> <kbd>G</kbd> goes there and back.</p></div>
+      <div><h3>Plays with others</h3><p>two to four, together or against each other. in Doom, players with Chocolate Doom and Crispy Doom can join, too. what you send isn't encrypted, so play with people you trust.</p></div>
+      <div><h3>Ten extras</h3><p>in Crispy mode: a crosshair, see-through fireballs, lamps that shine in the dark, Barons that bleed green, and six more. all ten work in Heretic, and nine in Hexen.</p></div>
+      <div><h3>The graphics chip</h3><p>a trial: in Crispy mode it can draw the level as fine as your window is, in Doom, Heretic and Hexen. <kbd>Alt</kbd> <kbd>G</kbd> goes there and back.</p></div>
       <div><h3>Your keys</h3><p>those of 1994 at first. one key changes them to <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> and the mouse, or you choose each yourself.</p></div>
-      <div><h3>Demos</h3><p>it records what you do, and plays it again. the files are those of Doom 1.9 and Heretic 1.3.</p></div>
+      <div><h3>Demos</h3><p>it records what you do, and plays it again. the files are those of Doom 1.9, Heretic 1.3 and Hexen 1.1.</p></div>
       <div><h3>Another game</h3><p><kbd>F10</kbd> and then <kbd>C</kbd> goes from one game to another while you play. save first.</p></div>
     </div>
   </section>
 
   <section class="band" aria-labelledby="h-moved">
     <header><h2 id="h-moved">No C left</h2><div><p>it began as the C of the real engine. that was moved to Blood piece by piece, and after each piece, every frame had to match the C.</p></div></header>
-    <div class="parts">
+    <div class="parts four">
       <div><h3>Doom</h3><p>the demos, and scripts that open every menu, play level after level and press keys at random. every picture, and the state of every monster and door, came out the same.</p></div>
       <div><h3>Heretic</h3><p>480 scripted games. every picture, sound, saved game and demo came out the same as the original's.</p></div>
+      <div><h3>Hexen</h3><p>scripted games in all 31 levels, and every level started in 40 ways. pictures, sounds, saved games and demos are held against the original's here, too.</p></div>
       <div><h3>The music</h3><p>all 137 songs of Doom, Doom II and Final Doom, four minutes of each, the same to the last sample. the FM chip that plays them is Blood, too.</p></div>
     </div>
     <p class="note">the window, the mouse and the sound are Blood as well. it needs no SDL and no other game library. <a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/development.md">how it was moved</a></p>
@@ -124,10 +134,10 @@
   <section class="band" aria-labelledby="h-not">
     <header><h2 id="h-not">Not yet</h2><div><p><a class="out" href="https://github.com/sithtoast/blibbed/blob/main/docs/playing.md">how to play</a> says more about what works.</p></div></header>
     <ul class="nope">
-      <li>add-ons for Heretic</li>
+      <li>add-ons and patches for Hexen, and Deathkings of the Dark Citadel</li>
       <li>the graphics chip on Linux with AMD's or Intel's own drivers. that hasn't been tried. so far it was played with one card, from NVIDIA.</li>
       <li>levels made for Boom, and those in the formats of Hexen and UDMF</li>
-      <li>the newest version of Heretic's WAD</li>
+      <li>the newest versions of Heretic's and Hexen's WADs</li>
       <li>games with others that real people have tried over the Internet. so far it was scripts.</li>
     </ul>
   </section>
